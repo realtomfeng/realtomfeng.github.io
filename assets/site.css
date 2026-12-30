@@ -144,10 +144,12 @@ video { height: auto; }
 .nb { white-space: nowrap; }
 
 /* Links. The underline is always there and only its color changes, so it can fade. These rules
-   have the specificity of a bare element (or none), so any component class overrides them. */
+   have the specificity of a bare element (or none), so any component class overrides them.
+   Line and color are set separately: Safari drops the two-value text-decoration shorthand. */
 a {
   color: inherit;
-  text-decoration: underline transparent;
+  text-decoration: underline;
+  text-decoration-color: transparent;
   text-underline-offset: .2em;
   transition: color .2s ease, text-decoration-color .2s ease;
 }
@@ -324,10 +326,12 @@ a:hover { text-decoration-color: currentColor; }
   white-space: nowrap;
 }
 
+/* 4px gaps at 375px wide, where the name just fits beside the links; each px of width past that
+   is split between the two gaps, up to 32px (reached at 431px). */
 .nav {
   display: flex;
   flex: none;
-  gap: var(--spacing-4);
+  gap: clamp(var(--spacing-4), 50vw - 183.5px, var(--spacing-32));
 }
 
 .nav a {
@@ -341,8 +345,6 @@ a:hover { text-decoration-color: currentColor; }
 .site-header .btn { display: none; }
 
 @media (min-width: 720px) {
-  .nav { gap: var(--spacing-32); }
-
   .site-header .btn { display: inline-flex; }
 }
 

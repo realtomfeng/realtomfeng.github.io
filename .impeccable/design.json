@@ -533,7 +533,7 @@
       {
         "name": "columns",
         "value": "min-width: 720px",
-        "purpose": "Card grid two across, header button shown and nav gap 32px, banner in a row, footer four columns, screenshots 240px."
+        "purpose": "Card grid two across, header button shown, banner in a row, footer four columns, screenshots 240px."
       },
       {
         "name": "split",
