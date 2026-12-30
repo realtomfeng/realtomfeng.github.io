@@ -7,88 +7,28 @@ related_targets: []
 
 # Homepage (index.html)
 
-Mode: Persuade. Scope: the whole single-page site of Made of Stardust.
+Mode: Persuade. Scope: the studio's index page. Code-led; no comp of its own.
 
-- Audience: Pokémon/TCG collectors deciding whether a raw card is worth the grading fee; secondarily anyone checking who makes the app.
-- Job: understand what Grade Expectations does, see it is coming soon, see who makes it.
-- Action: "Email the studio" (mailto). There is no store link yet.
-- Proof: the measurement shown on a sample card (authored demonstration, captioned "Sample card"). No ratings, counts, pricing, dates or grade guarantees.
-- Sections: hero/Apps (nav "Apps"; the wordmark is the page h1; the app title, now h2, carries the byline "An iOS app by Made of Stardust" directly below it), About (Tom Feng, iOS developer, New York City, founder), Contact (email), footer "© 2026 Made of Stardust LLC · Not affiliated with PSA, BGS or CGC".
-- Approved comp: `.impeccable/mocks/decision/assigned.png` (chosen in the comp round over `.impeccable/mocks/comp-2-planisphere.png` and `.impeccable/mocks/comp-3-plate-detail.png`).
-- Not to be literalized from the comp: the About sentence in the image is placeholder; the sample card's name and text are demonstration content.
-- Memorable moment: dragging the blue guides on the card and watching the ratios change.
-- Unresolved: real app icon and screenshots (owner to supply in `assets/img/`); privacy and support pages.
+- Request (owner's words, 2026-12-29): "it should be a new app page but now currently is in the home page. move all relevant information to the new page". The chart hero and measurement figure that used to open this page now open grade-expectations.html; that page's brief carries the approved comp and the motion thesis.
+- Audience: anyone checking who makes the apps (collectors, App Store reviewers, press, people who use Social Medium), and visitors on their way to one app's page.
+- Job: see that Made of Stardust is a one-person app studio in New York City, find its two apps and reach each app's page, see who is behind them, find the email address.
+- Action: follow an app's name to its page; "Email the studio" (mailto).
+- Proof: the apps themselves, each with its real icon, its approved one-sentence description and, for Grade Expectations, the open-ring "Coming soon to the App Store" mark. No ratings, counts, pricing, dates or grade guarantees.
+- Sections: hero; Grade Expectations entry (id `apps`, the nav's "Apps" target); Social Medium entry; About (Tom Feng, iOS developer, New York City, founder; the planet limb sits flush at its foot); Contact (email); footer "© 2026 Made of Stardust LLC · Not affiliated with PSA, BGS or CGC · Grade Expectations (Support · Privacy) · Social Medium (Privacy)".
+- The wordmark is the page h1; the hero's display line is a paragraph.
+- Leave room for a third app: an app is one more entry between the hero and About.
+- Unresolved: none.
 
 ## Direction contract
 
-THESIS: The studio's site is one printed star-chart plate on which a trading card is measured like a plotted star; the measurement is demonstrated, not described. It refuses the white app-studio page with a phone mockup and a row of feature cards.
+THESIS: The studio's page is the index plate of the atlas: the studio's own star plotted in a compass, then each app entered under it like a catalogued body, with the way to its own plate. It refuses the app-studio grid of feature cards and the logo wall.
 
-OWN-WORLD: Black printed ground carrying engraved night-sky material (stars, constellation lines, cloud, galaxy and planet-limb engravings, printed neutral). Chalk-white italic atlas serif for all type. Fine white coordinate ticks, degree labels and hairline rules. Colour by role, from the iOS app's palette: Kenobi blue for the measurement guides and crosshair, Sith red for the card's corner marks, Jedi blue for the outlined primary button, focus and the reading mark, and on each readout the colour of its verdict (crawl gold only at 50/50). Plotted marks carry state: open circle for coming soon, filled star for released.
+OWN-WORLD: Inherited from DESIGN.md unchanged: black printed ground with the star texture, chalk Poltawski Nowy, the masthead rule, the declination spine with ticks, section rules that meet the spine with a ring, upright reference prose with margin labels. The hero is the product-page pattern first built for social-medium.html (a figure inside the dotted compass diagram beside a display line, an italic lead and the outlined button), with the studio's four-point star where a product has its icon. The two app icons are the only colour on the page besides control blue on the button, focus and the reading mark.
 
-STORY: The visitor sees a card being measured, reads that the app reports left/right and top/bottom centering against PSA, BGS and CGC standards, learns it is coming soon from a one-person New York studio, and emails the studio.
+STORY: The visitor reads that this is a one-person app studio in New York City, sees its two apps, follows one to its own page or reads who makes them, and can email the studio.
 
-FIRST VIEWPORT: A header rule with a star mark and the wordmark "Made of Stardust" at top left, and "Apps", "About", "Contact" at top right; the wordmark is the page h1. A declination axis (+90° to −90°) runs down the left edge. Left third: the sample card under blue dashed crosshair guides, "T/B 50/50" above it, "L/R 50/50" to its right, caption "Sample card". Right: "Grade Expectations" (h2) at display size, the byline "An iOS app by Made of Stardust" beneath it, the description, an open-circle "Coming soon to the App Store", and the blue-outlined "Email the studio" button. A curved horizon scale closes the viewport and About begins beneath it. From 561 to 860px (tablet) the plate is re-set on a 640-unit artboard: single column to 640px, and from 641px the figure sits left with the title, byline, description, status and button stacked right, the title's cap line on the card's top edge.
+FIRST VIEWPORT: The shared masthead, with the wordmark as h1. Left: the compass diagram with the chalk four-point star at its centre. Right: "A one-person app studio in New York City" at display size on three lines, the italic lead "Building Grade Expectations for trading card centering and Social Medium, an unofficial Instagram client for iPhone.", and the blue-outlined "Email the studio" button. Under the first rule the Grade Expectations entry begins: its icon and underlined name in the label column, the approved description and the open-ring "Coming soon to the App Store" beside it. On portrait the compass sits above the display line and the entries stack icon-and-name over text.
 
-FORM: Star-atlas plate, candidate 7 of 7 on the grounded list; seed:7294e77365596c64. Signature interaction: the four blue guides drag and the readouts recompute. Motion grammar (revised 2026-12-07 on the owner's request, "make this a polished website with animations and thought out design"; replaces "the chart is still until the visitor touches it"; revised again 2026-12-08 on the owner's request, "it doesnt really feel polished. the website feels static. Make it more animated, responsive."): the plate develops and the instrument takes its reading, under a living sky that answers the pointer. See Motion thesis below.
+FORM: seed:7294e77365596c64, the site's rolled direction (the star-atlas plate), inherited unchanged; this page adds no world of its own. The owner asked for the app's content to leave the home page ("move all relevant information to the new page"). What replaced it, the product-page pattern already approved for social-medium.html with app entries in the reference pages' section pattern, was chosen during the build and is awaiting the owner's approval. Signature interaction: none of its own; the measuring instrument is on the app's page. Motion grammar: the reference-page set only (ambient sky, pointer depth on the plate, section rings plotted on the spine as they scroll in, the reading mark, the page cross-fade, link feedback, the button wipe, the status ring's ripple); no load choreography.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
-
-## Motion thesis
-
-- Focal moment (homepage, once per load, about 2.5s): the plate develops, then the instrument takes its reading.
-  - The chart rings spread from the card's centre, ring by ring (0.8s each, 90ms apart, expo out). They arrive near full chalk and settle to their rest opacity over 2.6s.
-  - The card develops from 0.96 scale (0.5s).
-  - The title is ruled in left to right by a clip (0.6s, from 120ms). The byline, description, status and button then fade in 70ms apart (0.5s each, from 200ms).
-  - The constellations, galaxy and clouds fade in one after another (0.8s each, from 300ms to 1.05s). The horizon is drawn arc first, ticks after.
-  - Once the card has loaded, developed and is on screen, the four blue guides sweep in over the card like calipers (280ms) and draw back onto its printed border (800ms). The readouts recompute live and settle on L/R 50/50 and T/B 50/50.
-  - Then a narrow chalk band of light, edged in the card's own ink so it also reads on the pale paper, sweeps the card face (700ms).
-  - A guide the visitor grabs mid-sweep leaves the sequence and follows the hand.
-- Ambient (nothing moves the layout):
-  - The chart rings turn once every 150s.
-  - Up to 28 four-point chalk stars twinkle over periods of 2.5 to 7s. Each is 10 to 20 units at peak and fades almost out in its trough. They are seeded per page and kept clear of every word and of the instrument, so they read apart from the printed stars.
-  - About every 7 to 16s (the first at 2.5 to 4s) a meteor streaks across open sky. It flies only while the chart is at least 40% in view, never below the chart, and never over the card, the masthead or the hero's lettering.
-  - The status ring sends out a ripple every 3s.
-  - Until the visitor first takes or focuses a guide, a control-blue ring ripples off one knob at a time: left, top, right, bottom. Each ripple runs 1.2s to 2.8 times the knob, 0.8s apart, in a 4.4s round.
-  - The clouds drift 20 units back and forth over 30s.
-  - Nothing runs while the tab is hidden.
-- Response, fine hover pointer (a mouse or trackpad), at every width:
-  - The plates sit at depth and shift against the pointer, eased over 0.6s: rings 3 units, sky 5, constellations 14, clouds 22, galaxy 30.
-  - On the tablet plate (641 to 860px) the constellations shift 7 and the galaxy 20, so they stay clear of the masthead rule and the lettering with the pointer in a window corner. Below 641px the clouds, and below 561px also the galaxy, stay put: they nestle against the copy at rest.
-  - The planet limb stays put, because it sits flush on the band rule and the sheet edge.
-  - The card figure tilts up to 8° toward the pointer, with a chalk light under it (no card-ink ring: on the pale text box it read as a grey smudge).
-  - It settles flat in 120ms while a guide is hovered or focused, and at once while one is dragged, so measuring stays exact.
-- Response, touch and every other input without fine hover, at every width:
-  - No pointer tilt. The figure is flat at the top of the page; as it scrolls up and out it tips back up to 6°.
-  - No scroll-linked glint: the band rests off the face. The light is only the timed sweep, once after the reading and again each time the figure comes back into view, never while a guide is held.
-  - Holding or focusing a guide drops the tip at once, so a drag tracks the finger 1:1 at any scroll position.
-- On the portrait and tablet plates, for any input, the constellations, galaxy and clouds lag 12 to 22 units behind the hero as it leaves. The lag is on `transform`, so it adds to a fine pointer's depth shift on `translate`.
-- Response, everywhere: "Email the studio" fills with control blue by a left-to-right wipe (0.22s, expo out), and the label turns ink along the same edge.
-- Scroll (CSS scroll timelines; absent where unsupported):
-  - On landscape the constellations and galaxy lag behind the hero as it leaves.
-  - On the homepage each band finishes by the time it is wholly in view, so a stopped scroll never leaves half a word or dim copy. Its rule is ruled out from the spine, its spine ring is plotted, the heading is ruled in, then the text fades in, and the planet limb rises into About.
-  - Portrait plots the ring beside the band.
-- Continuity and feedback unchanged: the 0.22s page cross-fade, the reading mark on the spine, the hover grammar of the wordmark, navigation and links, and the gliding reset and Home/End.
-- Budget:
-  - Transform, opacity, clip-path and registered custom properties; plain JS, no libraries, no canvas.
-  - The button wipe (on hover) and the light band's position (the timed sweeps only) run on the main thread.
-  - Pointer depth is written at most every 100ms, on the moving layers only.
-  - At 4x CPU throttle:
-
-    | Condition | Main thread per frame | Max frame |
-    |---|---|---|
-    | Idle | about 0.1 to 0.2ms | under 16ms in steady state |
-    | Pointer over the card | about 4.3ms | under 16ms |
-    | Scrolling on a phone | about 4.5ms | under 16ms |
-
-- Reduced motion:
-  - None of the following: entrance, sweep, glint, ring spread, turn or glow, meteors, twinkle, ripples, cloud drift, depth, tilt, scroll tip, or scroll-linked motion.
-  - Bands are whole at every scroll position.
-  - The stars stay as still points at 0.6 opacity.
-  - Guides start at rest and reset without gliding.
-  - The button changes state without a wipe.
-  - Cross-fades and colour or weight feedback stay.
-- Reference pages (privacy, support, 404):
-  - They share the sky: twinkling stars in the head and margin, and pointer depth.
-  - A meteor flies only while the page head is in view, never below it.
-  - Each section's ring is plotted on the spine as it scrolls in.
-  - No load choreography beyond that.

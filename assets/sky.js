@@ -32,7 +32,7 @@
   // Where the sky is not clear, in sheet px: lettering, the instrument and the constellations, padded.
   // Reference pages keep the whole prose column clear below the head: stars sit in the head and the margin
   // (the portrait margin is 20px, so there they may also sit in the gaps between sections, clear of text).
-  const AVOID = '.axis, .masthead, h1, h2, p, li, figcaption, .measure, .horizon, .cta, .status-ring, .constellation-a, .constellation-b';
+  const AVOID = '.axis, .masthead, h1, h2, p, li, figcaption, .measure, .horizon, .cta, .status-ring, .constellation-a, .constellation-b, .hero-figure, video, .shots';
   const blocked = (pad, avoid = AVOID) => {
     const s = sheet.getBoundingClientRect();
     const box = (r) => ({ l: r.left - s.left - pad, t: r.top - s.top - pad, r: r.right - s.left + pad, b: r.bottom - s.top + pad });
@@ -112,7 +112,7 @@
     const u = unit();
     const s = sheet.getBoundingClientRect();
     const floor = region ? region.getBoundingClientRect().bottom - s.top : Infinity;
-    const rects = blocked(16 * u, '.masthead, .measure, .chart h2, .chart p, .cta, .policy-title, .policy-meta, .policy-lead');
+    const rects = blocked(16 * u, '.masthead, .measure, .chart .app-title, .chart p, .cta, .policy-title, .policy-meta, .policy-lead');
     const pinned = o.x != null && o.y != null;
     for (let i = 0; i < (pinned ? 1 : 40); i++) {
       const a = ((o.angle ?? 20 + Math.random() * 15) * Math.PI) / 180;

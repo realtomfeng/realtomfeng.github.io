@@ -18,7 +18,7 @@ Secondary: sports card collectors with the same question; people checking who is
 
 ## Product Purpose
 
-This is the website of Made of Stardust LLC, a one-person app studio run by Tom Feng. It presents the studio, the apps it makes (today one: Grade Expectations), and the person behind it. Success: a visitor understands what Grade Expectations does, sees that it is coming soon, knows who makes it, and can reach the studio by email.
+This is the website of Made of Stardust LLC, a one-person app studio run by Tom Feng. It presents the studio, the apps it makes (today two: Grade Expectations and Social Medium), and the person behind it. Success: a visitor understands what Grade Expectations does, sees that it is coming soon, knows who makes it, and can reach the studio by email.
 
 ## Positioning
 
@@ -32,12 +32,12 @@ Collectors check centering at a desk or table with the card in a sleeve or top l
 
 - Grade Expectations is an iOS app. Status: coming soon. There is no App Store link yet.
 - Flow: take or pick a photo → automatic edge and border detection → optional manual adjustment → left/right and top/bottom centering ratios → comparison with PSA, BGS and CGC standards.
-- It is one app the studio makes, and the only one on the site today. The studio, not the app, owns the site: the app appears as an entry under Apps. Earlier apps (MTG Trade, Mapthegram, SweatrWeathr) are retired and must not appear.
+- The studio, not an app, owns the site. The home page (`index.html`) is the studio's index: each app is an entry under Apps that links to its own page. Grade Expectations lives at `grade-expectations.html` (moved off the home page 2026-12-29) and Social Medium at `social-medium.html`. Earlier apps (MTG Trade, Mapthegram, SweatrWeathr) are retired and must not appear.
 - No resume or employment history on the site.
 - Contact is one email link. No phone number, contact form, map, or social links.
-- Data practices (owner, 2026-12-07): card photos are processed on the device and never uploaded; no account, saved results stay on the device; ads through Google AdMob with Apple's App Tracking Transparency prompt (personalized if allowed, not if declined); no other analytics or crash-reporting SDKs; purchases through Apple, including a remove-ads purchase; permissions are camera, photo library (read) and add to Photos. The policy lives at `privacy.html` (contact address, children's clause and effective date confirmed by the owner 2026-12-07).
+- Data practices (owner's draft of 2026-12-12 in the app repository, `docs/pregradeprivacy.html`, checked against the app's source 2026-12-29): card photos, sessions and settings stay on the device; no account and no server; the free version shows ads through Google AdMob, with Google's User Messaging Platform and Apple's App Tracking Transparency prompt; no ads are requested or shown while Pro is active; no analytics or crash-reporting SDKs of the studio's own; purchases through Apple (Pro monthly, Pro yearly, Lifetime Pro); Import from Link downloads straight from the linked site, including eBay listings; access to the camera, the photo picker, add to Photos and the clipboard. The policy lives at `grade-expectations-privacy.html`; `privacy.html` redirects to it.
 - Support lives at `support.html`: the email address plus short answers drawn only from the facts above. It promises no response time and names no restore-purchases control, versions or supported devices.
-- Undecided: release date, pricing beyond the remove-ads purchase, iPad support, and a consent message for EEA/UK users (Google requires one for AdMob there).
+- Undecided: release date, prices and iPad support. The app is not offered in the EEA, the UK or Switzerland, where Google requires an ad consent message.
 
 ## Brand Commitments
 
@@ -49,7 +49,7 @@ Collectors check centering at a desk or table with the card in a sleeve or top l
 
 ## Evidence on Hand
 
-- App icon and screenshots: to be supplied by the owner in `assets/img/` (`app-icon.png`, `screenshot-1.png`, …). Until they exist, any app imagery is authored demonstration material and labeled as sample.
+- Supplied by the owner (2026-12-26, in the app repository's `Design/` folder) and published in `assets/grade-expectations/`: the app icon, three App Store preview recordings (Curved Edges, Border Precision, Surface Assist) with poster frames, and ten iPhone App Store screenshots. The card in them, Sunfall, is an original generated sample. The sample card in the app page's hero (Moonridge Drake) is authored demonstration material and stays labeled as sample.
 - None of the following exist and none may be invented: ratings, reviews, testimonials, download or user counts, pricing, a release date, press, grade guarantees, or accuracy figures.
 
 ## Product Principles

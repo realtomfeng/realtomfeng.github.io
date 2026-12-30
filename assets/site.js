@@ -1,7 +1,7 @@
 // Draggable centering guides, and the reading they take on load. Without this file the figure is a static diagram.
 (() => {
   // Section rules already in view at load are drawn, never left part-ruled (site.css: rule-out).
-  for (const el of document.querySelectorAll('.band, .colophon')) {
+  for (const el of document.querySelectorAll('.band, .policy-section, .colophon')) {
     if (el.getBoundingClientRect().top < innerHeight) el.classList.add('is-ruled');
   }
 

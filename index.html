@@ -15,32 +15,13 @@
   <link rel="preload" href="assets/fonts/poltawski-nowy/poltawski-nowy-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/poltawski-nowy/poltawski-nowy-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/hero.css">
   <script src="assets/sky.js" defer></script>
 </head>
 <body id="top">
   <div class="page">
-    <div class="sheet">
-      <div class="axis" aria-hidden="true">
-        <span class="axis-label" style="--i: 0">+90°</span>
-        <span class="axis-label" style="--i: 1">+75°</span>
-        <span class="axis-label" style="--i: 2">+60°</span>
-        <span class="axis-label" style="--i: 3">+45°</span>
-        <span class="axis-label" style="--i: 4">+30°</span>
-        <span class="axis-label" style="--i: 5">+15°</span>
-        <span class="axis-label" style="--i: 6">0°</span>
-        <span class="axis-label" style="--i: 7">−15°</span>
-        <span class="axis-label" style="--i: 8">−30°</span>
-        <span class="axis-label" style="--i: 9">−45°</span>
-        <span class="axis-label" style="--i: 10">−60°</span>
-        <span class="axis-label" style="--i: 11">−75°</span>
-        <span class="axis-label axis-label--end">−90°</span>
-        <span class="axis-ring" style="--i: 6"></span>
-        <span class="axis-ring axis-ring--social" style="--i: 11"></span>
-        <span class="axis-ring axis-ring--about" style="--i: calc(40 / 3)"></span>
-        <span class="axis-ring axis-ring--contact" style="--i: calc(47 / 3)"></span>
-        <span class="axis-ring axis-ring--colophon" style="--i: 18"></span>
-      </div>
+    <div class="sheet sheet--policy sheet--home">
+      <div class="axis" aria-hidden="true"></div>
 
       <header class="masthead">
         <h1 class="masthead-title"><a class="wordmark" href="#top">
@@ -55,95 +36,73 @@
       </header>
 
       <main>
-        <section id="apps" class="chart" aria-label="Apps">
-          <div class="chart-rings" aria-hidden="true"><div class="chart-rings-drift">
-            <svg class="chart-rings-turn" viewBox="-848.5 -814.5 2336 2336" focusable="false">
-              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.5 5" stroke-linecap="round" vector-effect="non-scaling-stroke">
-                <circle cx="319.5" cy="353.5" r="225" style="--n: 0"/>
-                <circle cx="319.5" cy="353.5" r="310" style="--n: 1"/>
-                <circle cx="319.5" cy="353.5" r="520" style="--n: 2"/>
-                <circle cx="319.5" cy="353.5" r="760" style="--n: 3"/>
-                <circle cx="319.5" cy="353.5" r="1000" style="--n: 4"/>
-                <path d="M537 412L1768 742M479 513L1380 1414M378 571L708 1802M261 571L-69 1802M160 513L-741 1414M102 412L-1129 742M102 295L-1129 -35M160 194L-741 -707M261 136L-69 -1095M378 136L708 -1095M479 194L1380 -707M537 295L1768 -35" style="--n: 5"/>
+        <div class="policy-head hero">
+          <figure class="hero-figure">
+            <svg class="hero-diagram" viewBox="0 0 540 540" aria-hidden="true" focusable="false">
+              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.5 5" stroke-linecap="round" opacity=".6">
+                <circle cx="270" cy="270" r="186"/>
+                <circle cx="270" cy="270" r="222"/>
+                <path d="M270 16V524M16 270H524M90 90L450 450M90 450L450 90"/>
+              </g>
+              <g fill="none" stroke="currentColor" stroke-width="1" opacity=".8">
+                <circle cx="270" cy="270" r="244"/>
+                <path d="M270 26V40M270 500V514M26 270H40M500 270H514M97.5 97.5L104.6 104.6M435.4 435.4L442.5 442.5M97.5 442.5L104.6 435.4M435.4 104.6L442.5 97.5M148 58.7L152 65.6M388 474.4L392 481.3M58.7 148L65.6 152M474.4 388L481.3 392M58.7 392L65.6 388M474.4 152L481.3 148M148 481.3L152 474.4M388 65.6L392 58.7"/>
+              </g>
+              <g fill="var(--ink)" stroke="currentColor" stroke-width="1.5">
+                <circle cx="270" cy="48" r="4"/>
+                <circle cx="492" cy="270" r="4"/>
+                <circle cx="270" cy="492" r="4"/>
+                <circle cx="48" cy="270" r="4"/>
               </g>
             </svg>
-          </div></div>
-
-          <img class="plate constellation-a" src="assets/plates/constellation-a.png" width="400" height="196" alt="">
-          <img class="plate constellation-b" src="assets/plates/constellation-b.png" width="256" height="272" alt="">
-          <img class="plate clouds" src="assets/plates/clouds.png" width="424" height="564" alt="">
-          <img class="plate galaxy" src="assets/plates/galaxy.png" width="508" height="352" alt="">
-
-          <figure class="measure">
-            <img class="plate sample-card" src="assets/plates/sample-card.png" width="668" height="952" alt="Sample trading card: Moonridge Drake, an engraved dragon on a rock before a full moon">
-            <span class="card-glint" aria-hidden="true"><span class="card-glint-edge"></span></span>
-            <svg class="measure-marks" viewBox="0 0 415 560" aria-hidden="true" focusable="false">
-              <g fill="none" stroke="currentColor" stroke-width="2.5">
-                <path class="crosshair" stroke-dasharray="10 6" d="M210.5 8V545M3 267.5H407"/>
-                <circle cx="210.5" cy="267.5" r="12"/>
-                <path class="corner-marks" d="M44.14 12V46M44.14 510.5V552M378.11 12V46M378.11 510.5V552M7 39.05H50.14M372.11 39.05H415M7 517.4H50.14M372.11 517.4H415"/>
-              </g>
-              <g fill="currentColor">
-                <path d="M210.5 0l-5 11h10zM415 267.5l-11 -5v10z"/>
-              </g>
-            </svg>
-            <div class="guide guide--left"><span class="knob-ring" aria-hidden="true"></span></div>
-            <div class="guide guide--right"><span class="knob-ring" aria-hidden="true"></span></div>
-            <div class="guide guide--top"><span class="knob-ring" aria-hidden="true"></span></div>
-            <div class="guide guide--bottom"><span class="knob-ring" aria-hidden="true"></span></div>
-            <p class="readout readout--tb">T/B <output id="tb-readout">50/50</output></p>
-            <p class="readout readout--lr">L/R <output id="lr-readout">50/50</output></p>
-            <p class="readout readout--grade"><output id="grade-readout"><span class="grade-label">Centering</span> <span class="grade">PSA 10</span> <span class="grade">BGS 10</span> <span class="grade">CGC 10</span></output></p>
-            <figcaption class="caption">Sample card<span class="caption-hint" aria-hidden="true">: drag the guides</span></figcaption>
+            <svg class="hero-star" viewBox="0 0 50 46" aria-hidden="true" focusable="false"><polygon points="25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97"/></svg>
           </figure>
+          <div class="hero-intro">
+            <p class="policy-title hero-title">A one-person app studio in New York City</p>
+            <p class="policy-lead hero-lead">Building Grade Expectations for trading card centering and Social Medium, an unofficial Instagram client for iPhone.</p>
+            <a class="cta hero-cta" href="mailto:realtomfeng@gmail.com" data-label="Email the studio">Email the studio</a>
+          </div>
+        </div>
 
-          <h2 class="app-title">Grade Expectations</h2>
-          <p class="app-byline">An iOS app by Made of Stardust</p>
-          <p class="description">Measure left/right and top/bottom centering on&nbsp;Pokémon, sports and TCG cards and see how it&nbsp;stacks up against PSA, BGS and CGC standards before you send it in.</p>
-          <p class="status"><span class="status-ring" aria-hidden="true"></span>Coming soon to the App Store</p>
-          <a class="cta" href="mailto:realtomfeng@gmail.com" data-label="Email the studio">Email the studio</a>
-
-          <svg class="horizon" viewBox="0 0 1440 100" aria-hidden="true" focusable="false">
-            <g fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke">
-              <path class="horizon-arc" pathLength="1" d="M0 85.2 A3000 3000 0 0 1 1440 100.5" stroke-opacity=".6"/>
-              <path class="horizon-ticks" d="M1.0 85.0l-2.75 -11.68M28.0 78.7l-1.32 -5.85M55.0 72.8l-1.27 -5.86M82.0 67.0l-1.21 -5.88M109.0 61.6l-1.16 -5.89M136.0 56.4l-2.21 -11.79M163.0 51.5l-1.05 -5.91M190.0 46.8l-1.00 -5.92M217.0 42.4l-0.94 -5.93M244.0 38.2l-0.89 -5.93M271.0 34.3l-1.67 -11.88M297.6 30.6l-0.78 -5.95M324.2 27.3l-0.73 -5.96M350.8 24.1l-0.68 -5.96M377.4 21.2l-0.62 -5.97M404.0 18.6l-1.14 -11.95M431.4 16.1l-0.52 -5.98M458.8 13.8l-0.46 -5.98M486.2 11.9l-0.41 -5.99M513.6 10.1l-0.35 -5.99M541.0 8.7l-0.59 -11.99M568.0 7.4l-0.24 -6.00M595.0 6.5l-0.19 -6.00M622.0 5.7l-0.13 -6.00M649.0 5.3l-0.08 -6.00M676.0 5.0l-0.05 -12.00M702.8 5.0l0.03 -6.00M729.6 5.3l0.08 -6.00M756.4 5.8l0.13 -6.00M783.2 6.5l0.19 -6.00M810.0 7.4l0.48 -11.99M838.2 8.7l0.30 -5.99M866.4 10.2l0.35 -5.99M894.6 12.1l0.41 -5.99M922.8 14.1l0.47 -5.98M951.0 16.5l1.05 -11.95M978.2 19.0l0.58 -5.97M1005.4 21.7l0.63 -5.97M1032.6 24.7l0.69 -5.96M1059.8 28.0l0.74 -5.95M1087.0 31.5l1.59 -11.89M1112.6 35.1l0.85 -5.94M1138.2 38.8l0.90 -5.93M1163.8 42.8l0.95 -5.92M1189.4 47.0l1.00 -5.92M1215.0 51.5l2.10 -11.81M1240.6 56.1l1.10 -5.90M1266.2 61.1l1.15 -5.89M1291.8 66.2l1.21 -5.88M1317.4 71.6l1.26 -5.87M1343.0 77.2l2.62 -11.71M1368.6 83.0l1.36 -5.84M1394.2 89.1l1.41 -5.83M1419.8 95.4l1.46 -5.82" stroke-opacity=".6"/>
-            </g>
-            <g class="horizon-labels" fill="currentColor" text-anchor="middle">
-              <text x="136" y="78.4">300°</text>
-              <text x="271" y="56.3">315°</text>
-              <text x="404" y="40.6">330°</text>
-              <text x="541" y="30.7">345°</text>
-              <text x="676" y="27.0">0°</text>
-              <text x="810" y="29.4">15°</text>
-              <text x="951" y="38.5">30°</text>
-              <text x="1087" y="53.5">45°</text>
-              <text x="1215" y="73.5">60°</text>
-            </g>
-          </svg>
+        <section id="apps" class="policy-section app-section" aria-labelledby="grade-expectations-title">
+          <h2 id="grade-expectations-title"><a class="app-band-link" href="grade-expectations.html">
+            <img class="app-band-icon" src="assets/grade-expectations/icon.jpg" width="512" height="512" alt="">
+            <span>Grade Expectations</span>
+          </a></h2>
+          <div class="policy-text">
+            <p>Measure left/right and top/bottom centering on Pokémon, sports and TCG cards and see how it stacks up against PSA, BGS and CGC standards before you send it in.</p>
+            <p class="app-status"><span class="status-ring" aria-hidden="true"></span>Coming soon to the App Store</p>
+          </div>
         </section>
 
-        <section id="social-medium" class="band app-band" aria-labelledby="social-medium-title">
-          <h2 id="social-medium-title" class="band-heading"><a class="app-band-link" href="social-medium.html">
+        <section id="social-medium" class="policy-section app-section" aria-labelledby="social-medium-title">
+          <h2 id="social-medium-title"><a class="app-band-link" href="social-medium.html">
             <img class="app-band-icon" src="assets/social-medium-icon.jpg" width="1024" height="1024" alt="" loading="lazy">
             <span>Social Medium</span>
           </a></h2>
-          <p class="band-text">An unofficial Instagram client for iPhone. Read your messages and see posts from people you follow, newest first, in a feed that ends when you catch up.</p>
+          <div class="policy-text">
+            <p>An unofficial Instagram client for iPhone. Read your messages and see posts from people you follow, newest first, in a feed that ends when you catch up.</p>
+          </div>
         </section>
 
-        <section id="about" class="band">
-          <h2 class="band-heading">About</h2>
-          <p class="band-text about-text">I’m Tom Feng, an iOS developer in <span class="nb">New York City</span>. Made of Stardust is my one-person app studio, where I’m building Grade Expectations and Social Medium.</p>
+        <section id="about" class="policy-section">
+          <h2>About</h2>
+          <div class="policy-text">
+            <p>I’m Tom Feng, an iOS developer in <span class="nb">New York City</span>. Made of Stardust is my one-person app studio, where I’m building Grade Expectations and Social Medium.</p>
+          </div>
           <img class="plate planet-limb" src="assets/plates/planet-limb.png" width="672" height="224" alt="">
         </section>
 
-        <section id="contact" class="band">
-          <h2 class="band-heading">Contact</h2>
-          <p class="band-text">Questions about an app or the studio? Write to <a class="email" href="mailto:realtomfeng@gmail.com">realtomfeng@gmail.com</a>.</p>
+        <section id="contact" class="policy-section">
+          <h2>Contact</h2>
+          <div class="policy-text">
+            <p>Questions about an app or the studio? Write to <a class="email" href="mailto:realtomfeng@gmail.com">realtomfeng@gmail.com</a>.</p>
+          </div>
         </section>
       </main>
 
       <footer class="colophon">
-        <p>© 2026 Made of Stardust LLC · Not affiliated with PSA, BGS or CGC · Grade Expectations (<a href="support.html" aria-label="Support for Grade Expectations">Support</a> · <a href="privacy.html" aria-label="Privacy policy for Grade Expectations">Privacy</a>) · Social Medium (<a href="social-medium-privacy.html" aria-label="Privacy policy for Social Medium">Privacy</a>)</p>
+        <p>© 2026 Made of Stardust LLC&nbsp;· Not affiliated with PSA, BGS or CGC&nbsp;· <a href="grade-expectations.html">Grade Expectations</a> (<a href="support.html" aria-label="Support for Grade Expectations">Support</a>&nbsp;· <a href="grade-expectations-privacy.html" aria-label="Privacy policy for Grade Expectations">Privacy</a>)&nbsp;· <a href="social-medium.html">Social Medium</a> (<a href="social-medium-privacy.html" aria-label="Privacy policy for Social Medium">Privacy</a>)</p>
       </footer>
     </div>
   </div>

@@ -1,5 +1,5 @@
-/* The product plate uses the reference pages' flowing bands and spine. */
-.social-hero {
+/* The hero shared by the home page and the product pages, on the reference pages' flowing bands and spine. */
+.hero {
   display: grid;
   grid-template-columns: minmax(0, 500fr) minmax(0, 650fr);
   align-items: center;
@@ -7,7 +7,7 @@
   padding: calc(120 * var(--u)) calc(90 * var(--u)) calc(58 * var(--u)) calc(146 * var(--u));
 }
 
-.social-figure {
+.hero-figure {
   position: relative;
   display: grid;
   place-items: center;
@@ -15,7 +15,7 @@
   aspect-ratio: 1;
 }
 
-.social-diagram {
+.hero-diagram {
   display: block;
   position: absolute;
   inset: 0;
@@ -24,7 +24,7 @@
   pointer-events: none;
 }
 
-.social-icon {
+.hero-icon {
   position: relative;
   display: block;
   width: 61%;
@@ -33,24 +33,24 @@
   box-shadow: 0 0 0 1px #fff3;
 }
 
-.social-intro {
+.hero-intro {
   min-width: 0;
 }
 
-.social-title {
+.hero-title {
   font-size: calc(84 * var(--u));
   line-height: 1.06;
   text-wrap: balance;
 }
 
-.social-byline {
+.hero-byline {
   margin-top: calc(12 * var(--u));
   font-size: max(16px, calc(22 * var(--u)));
   font-style: normal;
   letter-spacing: 0;
 }
 
-.social-lead {
+.hero-lead {
   width: auto;
   margin: calc(24 * var(--u)) 0 0;
   max-width: 24em;
@@ -60,7 +60,7 @@
   letter-spacing: -0.015em;
 }
 
-.social-cta {
+.hero-cta {
   position: relative;
   left: auto;
   top: auto;
@@ -69,21 +69,21 @@
 }
 
 @media (max-width: 1059px) {
-  .social-hero {
+  .hero {
     gap: calc(18 * var(--u));
     padding: calc(24 * var(--u)) var(--pad-r) calc(36 * var(--u)) var(--pad-l);
   }
 
-  .social-title {
+  .hero-title {
     font-size: max(40px, calc(46 * var(--u)));
   }
 
-  .social-byline {
+  .hero-byline {
     margin-top: calc(6 * var(--u));
     font-size: max(16px, calc(14 * var(--u)));
   }
 
-  .social-lead {
+  .hero-lead {
     margin-top: calc(12 * var(--u));
     max-width: 25em;
     font-size: max(17px, calc(17 * var(--u)));
@@ -91,63 +91,63 @@
     letter-spacing: -0.005em;
   }
 
-  .social-cta {
+  .hero-cta {
     margin-top: calc(18 * var(--u));
   }
 }
 
 @media (max-width: 640px) {
-  .social-hero {
+  .hero {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .social-figure {
+  .hero-figure {
     width: min(100%, 340px);
     margin-inline: auto;
   }
 }
 
 @media (min-width: 641px) and (max-width: 1059px) {
-  .social-title {
+  .hero-title {
     font-size: max(40px, calc(38.5 * var(--u)));
   }
 
-  .social-byline {
+  .hero-byline {
     font-size: max(16px, calc(11 * var(--u)));
   }
 
-  .social-lead {
+  .hero-lead {
     font-size: max(19px, calc(14 * var(--u)));
   }
 }
 
 @media print {
-  .social-hero {
+  .hero {
     display: grid;
     grid-template-columns: 110px minmax(0, 1fr);
     gap: 18px;
     padding: 24px 0;
   }
 
-  .social-diagram {
+  .hero-diagram {
     display: none;
   }
 
-  .social-icon {
+  .hero-icon {
     width: 100%;
   }
 
-  .social-title {
+  .hero-title {
     font-size: 28pt;
   }
 
-  .social-byline,
-  .social-lead {
+  .hero-byline,
+  .hero-lead {
     font-size: 11.5pt;
   }
 
-  .social-cta,
-  .social-cta::after {
+  .hero-cta,
+  .hero-cta::after {
     display: block;
     width: auto;
     height: auto;
@@ -158,11 +158,94 @@
     font-size: 11.5pt;
   }
 
-  .social-cta::after {
+  .hero-cta::after {
     content: " (realtomfeng@gmail.com)";
     position: static;
     display: inline;
     clip-path: none;
     color: inherit;
+  }
+}
+
+/* ================= home page only (index.html) ================= */
+
+/* the studio's star, where a product page has its icon */
+.hero-star {
+  position: relative;
+  display: block;
+  width: 40%;
+  height: auto;
+  fill: var(--chalk);
+}
+
+/* app entries: icon and upright name in the 318u label column. On landscape the icon sits
+   above the name, so the name keeps the section labels' 40u. */
+.app-section h2 {
+  font-style: normal;
+  line-height: 1.08;
+}
+
+.app-section .app-band-link {
+  gap: calc(12 * var(--u));
+  vertical-align: top; /* no descender gap under the icon */
+}
+
+/* the plotted status mark, in line: DESIGN.md's 29u ring on 33u type, as ems */
+.app-status {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  font-size: 1.18em; /* 20px, the status floor, on 17px prose */
+  font-style: italic;
+  letter-spacing: -0.015em;
+}
+
+.app-status .status-ring {
+  --rw: .076em;
+  position: relative;
+  left: auto;
+  top: auto;
+  flex: none;
+  width: .88em;
+  height: .88em;
+  transform: none;
+}
+
+@media (max-width: 1059px) {
+  .app-section h2 {
+    font-size: max(27px, calc(32 * var(--u)));
+  }
+
+  .app-section .app-band-link {
+    gap: calc(16 * var(--u));
+  }
+
+  .app-section .policy-text {
+    margin-top: calc(14 * var(--u));
+  }
+}
+
+@media (min-width: 1060px) {
+  .app-section .app-band-link {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* About's prose stops 20u short of the planet limb, where its 17px floor would reach it */
+  .sheet--home #about .policy-text {
+    max-width: calc(716 * var(--u));
+  }
+}
+
+/* level with About and Contact, a clear step under the title */
+@media (min-width: 561px) and (max-width: 1059px) {
+  .app-section h2 {
+    font-size: max(27px, calc(24 * var(--u)));
+  }
+}
+
+@media print {
+  .hero-star {
+    width: 100%;
   }
 }
