@@ -1,0 +1,383 @@
+{
+  "regions": [
+    {
+      "id": "star-mark",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 52,
+        "y": 14,
+        "w": 50,
+        "h": 46
+      },
+      "note": "small four-point star glyph that sits before the wordmark"
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "pixelBox": {
+        "x": 122,
+        "y": 10,
+        "w": 356,
+        "h": 50
+      },
+      "note": "wordmark Made of Stardust in white italic serif"
+    },
+    {
+      "id": "nav-app",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1138,
+        "y": 16,
+        "w": 62,
+        "h": 38
+      },
+      "note": "navigation link App"
+    },
+    {
+      "id": "nav-about",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1252,
+        "y": 16,
+        "w": 88,
+        "h": 34
+      },
+      "note": "navigation link About"
+    },
+    {
+      "id": "nav-contact",
+      "kind": "text",
+      "pixelBox": {
+        "x": 1390,
+        "y": 16,
+        "w": 110,
+        "h": 34
+      },
+      "note": "navigation link Contact"
+    },
+    {
+      "id": "header-rule",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 78,
+        "y": 66,
+        "w": 1458,
+        "h": 8
+      },
+      "note": "hairline white rule under the header"
+    },
+    {
+      "id": "axis",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 0,
+        "y": 60,
+        "w": 96,
+        "h": 964
+      },
+      "note": "vertical ruled axis line with tick marks and degree labels from +90 to -90 and two open ring markers"
+    },
+    {
+      "id": "readout-tb",
+      "kind": "text",
+      "pixelBox": {
+        "x": 344,
+        "y": 114,
+        "w": 146,
+        "h": 38
+      },
+      "note": "yellow readout T/B 50/50 above the card"
+    },
+    {
+      "id": "readout-lr",
+      "kind": "text",
+      "pixelBox": {
+        "x": 630,
+        "y": 386,
+        "w": 82,
+        "h": 62
+      },
+      "note": "yellow two-line readout L/R 52/48 right of the card"
+    },
+    {
+      "id": "sample-card",
+      "kind": "plate",
+      "pixelBox": {
+        "x": 250,
+        "y": 198,
+        "w": 334,
+        "h": 476
+      },
+      "note": "engraved trading card illustration: a dragon on a rock before a moon, with title bar Moonridge Drake, type line, flavour text and 4/4 box"
+    },
+    {
+      "id": "guide-left",
+      "kind": "control",
+      "pixelBox": {
+        "x": 230,
+        "y": 172,
+        "w": 18,
+        "h": 546
+      },
+      "note": "yellow vertical guide line at the card's left edge with end ticks"
+    },
+    {
+      "id": "guide-right",
+      "kind": "control",
+      "pixelBox": {
+        "x": 586,
+        "y": 172,
+        "w": 18,
+        "h": 546
+      },
+      "note": "yellow vertical guide line at the card's right edge with end ticks"
+    },
+    {
+      "id": "guide-top",
+      "kind": "control",
+      "pixelBox": {
+        "x": 212,
+        "y": 184,
+        "w": 408,
+        "h": 14
+      },
+      "note": "yellow horizontal guide line at the card's top edge"
+    },
+    {
+      "id": "guide-bottom",
+      "kind": "control",
+      "pixelBox": {
+        "x": 212,
+        "y": 674,
+        "w": 408,
+        "h": 16
+      },
+      "note": "yellow horizontal guide line at the card's bottom edge"
+    },
+    {
+      "id": "crosshair-h",
+      "kind": "control",
+      "pixelBox": {
+        "x": 205,
+        "y": 420,
+        "w": 400,
+        "h": 16
+      },
+      "note": "yellow dashed horizontal centre line across the card"
+    },
+    {
+      "id": "crosshair-v",
+      "kind": "control",
+      "pixelBox": {
+        "x": 407,
+        "y": 160,
+        "w": 18,
+        "h": 560
+      },
+      "note": "yellow dashed vertical centre line across the card with arrow ends"
+    },
+    {
+      "id": "card-caption",
+      "kind": "text",
+      "pixelBox": {
+        "x": 350,
+        "y": 712,
+        "w": 142,
+        "h": 32
+      },
+      "note": "italic caption Sample card under the card"
+    },
+    {
+      "id": "app-title",
+      "kind": "text",
+      "pixelBox": {
+        "x": 738,
+        "y": 188,
+        "w": 584,
+        "h": 156
+      },
+      "note": "two-line display heading Card Centering Pre Grade in white serif"
+    },
+    {
+      "id": "description",
+      "kind": "text",
+      "pixelBox": {
+        "x": 752,
+        "y": 364,
+        "w": 634,
+        "h": 144
+      },
+      "note": "four-line italic description of what the app measures"
+    },
+    {
+      "id": "status-mark",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 756,
+        "y": 542,
+        "w": 32,
+        "h": 32
+      },
+      "note": "open white ring marking the coming soon status"
+    },
+    {
+      "id": "status",
+      "kind": "text",
+      "pixelBox": {
+        "x": 806,
+        "y": 538,
+        "w": 414,
+        "h": 40
+      },
+      "note": "status line Coming soon to the App Store"
+    },
+    {
+      "id": "cta",
+      "kind": "control",
+      "pixelBox": {
+        "x": 754,
+        "y": 612,
+        "w": 324,
+        "h": 72
+      },
+      "note": "yellow outlined rounded button Email the studio"
+    },
+    {
+      "id": "horizon-scale",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 96,
+        "y": 756,
+        "w": 1440,
+        "h": 100
+      },
+      "note": "shallow curved arc line with tick marks and degree labels from 300 to 60"
+    },
+    {
+      "id": "section-rule",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 78,
+        "y": 856,
+        "w": 1458,
+        "h": 8
+      },
+      "note": "hairline white rule that opens the About section"
+    },
+    {
+      "id": "about-heading",
+      "kind": "text",
+      "pixelBox": {
+        "x": 146,
+        "y": 892,
+        "w": 180,
+        "h": 66
+      },
+      "note": "italic section heading About"
+    },
+    {
+      "id": "about-divider",
+      "kind": "chrome",
+      "pixelBox": {
+        "x": 420,
+        "y": 892,
+        "w": 8,
+        "h": 96
+      },
+      "note": "short vertical hairline between the About heading and its text"
+    },
+    {
+      "id": "about-text",
+      "kind": "text",
+      "pixelBox": {
+        "x": 462,
+        "y": 902,
+        "w": 636,
+        "h": 72
+      },
+      "note": "two-line italic About sentence"
+    },
+    {
+      "id": "constellation-a",
+      "kind": "plate",
+      "pixelBox": {
+        "x": 1200,
+        "y": 88,
+        "w": 200,
+        "h": 98
+      },
+      "note": "small engraved constellation: five stars joined by thin white lines"
+    },
+    {
+      "id": "constellation-b",
+      "kind": "plate",
+      "pixelBox": {
+        "x": 1146,
+        "y": 592,
+        "w": 128,
+        "h": 136
+      },
+      "note": "small engraved constellation: four stars joined by thin white lines"
+    },
+    {
+      "id": "clouds",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": {
+        "x": 1324,
+        "y": 212,
+        "w": 212,
+        "h": 282
+      },
+      "note": "engraved cloud bank in pale blue line work running off the right edge"
+    },
+    {
+      "id": "galaxy",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": {
+        "x": 1282,
+        "y": 552,
+        "w": 254,
+        "h": 176
+      },
+      "note": "engraved spiral galaxy in pale line work running off the right edge"
+    },
+    {
+      "id": "planet-limb",
+      "kind": "plate",
+      "bleed": true,
+      "pixelBox": {
+        "x": 1200,
+        "y": 912,
+        "w": 336,
+        "h": 112
+      },
+      "note": "engraved curved limb of a planet rising from the bottom right corner"
+    },
+    {
+      "id": "sky-texture",
+      "kind": "texture",
+      "pixelBox": {
+        "x": 620,
+        "y": 520,
+        "w": 120,
+        "h": 90
+      },
+      "note": "ultramarine printed ground with fine grain and a few small white stars"
+    },
+    {
+      "id": "chart-rings",
+      "kind": "chrome",
+      "container": true,
+      "pixelBox": {
+        "x": 96,
+        "y": 74,
+        "w": 1440,
+        "h": 682
+      },
+      "note": "faint concentric circles and radial hairlines of the chart grid behind the hero, CSS borders at low opacity",
+      "codeDrawn": true
+    }
+  ]
+}

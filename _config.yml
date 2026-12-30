@@ -1,0 +1,5 @@
+# Exists only to keep internal record files off the published GitHub Pages site.
+exclude:
+  - DESIGN.md
+  - PRODUCT.md
+  - README.md

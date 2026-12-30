@@ -1,0 +1,2106 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-07T04:10:59.014Z",
+  "comp": ".impeccable/mocks/decision/assigned.png",
+  "warnings": [
+    "region clouds: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region galaxy: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region planet-limb: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region chart-rings: \"codeDrawn\": true set in the regions file (the painted-material refusal is overridden: code draws this region)",
+    "region chart-rings: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+  ],
+  "uncoveredInkCells": [
+    "B8",
+    "B9"
+  ],
+  "compSize": {
+    "width": 1536,
+    "height": 1024
+  },
+  "aspect": 1.5,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#081455",
+      "coverage": 0.8911
+    },
+    {
+      "hex": "#26336a",
+      "coverage": 0.0395
+    },
+    {
+      "hex": "#d3cac9",
+      "coverage": 0.035
+    },
+    {
+      "hex": "#ada6b7",
+      "coverage": 0.0187
+    },
+    {
+      "hex": "#797c9e",
+      "coverage": 0.0157
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0235,
+      "strength": 0.2513
+    },
+    {
+      "y": 0.0471,
+      "strength": 0.3199
+    },
+    {
+      "y": 0.0706,
+      "strength": 0.2763
+    },
+    {
+      "y": 0.2118,
+      "strength": 0.497
+    },
+    {
+      "y": 0.2471,
+      "strength": 0.4412
+    },
+    {
+      "y": 0.3294,
+      "strength": 0.2098
+    },
+    {
+      "y": 0.3647,
+      "strength": 0.2246
+    },
+    {
+      "y": 0.4,
+      "strength": 0.2241
+    },
+    {
+      "y": 0.4235,
+      "strength": 0.228
+    },
+    {
+      "y": 0.5294,
+      "strength": 0.3302
+    },
+    {
+      "y": 0.5529,
+      "strength": 0.2382
+    },
+    {
+      "y": 0.6471,
+      "strength": 0.2789
+    },
+    {
+      "y": 0.8471,
+      "strength": 0.4126
+    },
+    {
+      "y": 0.8941,
+      "strength": 0.3609
+    }
+  ],
+  "regions": [
+    {
+      "id": "star-mark",
+      "kind": "chrome",
+      "note": "small four-point star glyph that sits before the wordmark",
+      "grid": null,
+      "box": {
+        "x": 0.0339,
+        "y": 0.0137,
+        "w": 0.0326,
+        "h": 0.0449
+      },
+      "px": {
+        "x": 52,
+        "y": 14,
+        "w": 50,
+        "h": 46
+      },
+      "aspect": 1.087,
+      "palette": [
+        {
+          "hex": "#08134e",
+          "coverage": 0.8817
+        },
+        {
+          "hex": "#f4f2f4",
+          "coverage": 0.042
+        },
+        {
+          "hex": "#282f5d",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#6f6d91",
+          "coverage": 0.0267
+        },
+        {
+          "hex": "#484b75",
+          "coverage": 0.0229
+        }
+      ],
+      "detail": {
+        "energy": 10.9647
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "wordmark",
+      "kind": "text",
+      "note": "wordmark Made of Stardust in white italic serif",
+      "grid": null,
+      "box": {
+        "x": 0.0794,
+        "y": 0.0098,
+        "w": 0.2318,
+        "h": 0.0488
+      },
+      "px": {
+        "x": 122,
+        "y": 10,
+        "w": 356,
+        "h": 50
+      },
+      "aspect": 7.12,
+      "palette": [
+        {
+          "hex": "#081353",
+          "coverage": 0.7946
+        },
+        {
+          "hex": "#ebe5e7",
+          "coverage": 0.1477
+        },
+        {
+          "hex": "#243360",
+          "coverage": 0.0212
+        },
+        {
+          "hex": "#525c7f",
+          "coverage": 0.0207
+        },
+        {
+          "hex": "#aaaabc",
+          "coverage": 0.0157
+        }
+      ],
+      "detail": {
+        "energy": 76.3148
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 14,
+          "capHeightPx": 33.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6418,
+          "advTall": 0.6567,
+          "advX": 0.597,
+          "gap": 0.1194,
+          "xRatio": 0.6269,
+          "stemW": 0.1333,
+          "contrast": 1.6627,
+          "serif": 0.49,
+          "densTall": 0.3663,
+          "densX": 0.4371,
+          "weight": 0.3663
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "nav-app",
+      "kind": "text",
+      "note": "navigation link App",
+      "grid": null,
+      "box": {
+        "x": 0.7409,
+        "y": 0.0156,
+        "w": 0.0404,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 1138,
+        "y": 16,
+        "w": 62,
+        "h": 38
+      },
+      "aspect": 1.6316,
+      "palette": [
+        {
+          "hex": "#08114d",
+          "coverage": 0.8226
+        },
+        {
+          "hex": "#f2f0f2",
+          "coverage": 0.0717
+        },
+        {
+          "hex": "#5f6283",
+          "coverage": 0.0528
+        },
+        {
+          "hex": "#383a6a",
+          "coverage": 0.0302
+        },
+        {
+          "hex": "#0b1333",
+          "coverage": 0.0226
+        }
+      ],
+      "detail": {
+        "energy": 18.036
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 3,
+          "capHeightPx": 20.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.9961,
+          "advTall": 0.9961,
+          "advX": null,
+          "gap": 0.0996,
+          "xRatio": 0.6752,
+          "stemW": 0.1418,
+          "contrast": 1.5128,
+          "serif": null,
+          "densTall": 0.297,
+          "densX": null,
+          "weight": 0.297
+        },
+        "widthClass": "wide",
+        "weightClass": "light"
+      }
+    },
+    {
+      "id": "nav-about",
+      "kind": "text",
+      "note": "navigation link About",
+      "grid": null,
+      "box": {
+        "x": 0.8151,
+        "y": 0.0156,
+        "w": 0.0573,
+        "h": 0.0332
+      },
+      "px": {
+        "x": 1252,
+        "y": 16,
+        "w": 88,
+        "h": 34
+      },
+      "aspect": 2.5882,
+      "palette": [
+        {
+          "hex": "#08124e",
+          "coverage": 0.8333
+        },
+        {
+          "hex": "#2c3665",
+          "coverage": 0.0537
+        },
+        {
+          "hex": "#f3f3f3",
+          "coverage": 0.0537
+        },
+        {
+          "hex": "#d8d0e2",
+          "coverage": 0.0452
+        },
+        {
+          "hex": "#9292a8",
+          "coverage": 0.0141
+        }
+      ],
+      "detail": {
+        "energy": 26.0726
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 21.2,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6602,
+          "advTall": 0.7781,
+          "advX": 0.672,
+          "gap": 0.1061,
+          "xRatio": 0.6521,
+          "stemW": 0.1344,
+          "contrast": 1.531,
+          "serif": 1.9489,
+          "densTall": 0.3553,
+          "densX": 0.4415,
+          "weight": 0.3553
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "nav-contact",
+      "kind": "text",
+      "note": "navigation link Contact",
+      "grid": null,
+      "box": {
+        "x": 0.9049,
+        "y": 0.0156,
+        "w": 0.0716,
+        "h": 0.0332
+      },
+      "px": {
+        "x": 1390,
+        "y": 16,
+        "w": 110,
+        "h": 34
+      },
+      "aspect": 3.2353,
+      "palette": [
+        {
+          "hex": "#081250",
+          "coverage": 0.8523
+        },
+        {
+          "hex": "#f6f5f5",
+          "coverage": 0.0614
+        },
+        {
+          "hex": "#b7b6c6",
+          "coverage": 0.0545
+        },
+        {
+          "hex": "#283564",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#080d2d",
+          "coverage": 0.0068
+        }
+      ],
+      "detail": {
+        "energy": 31.3937
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 20.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.596,
+          "advTall": 0.894,
+          "advX": 0.6333,
+          "gap": 0.1242,
+          "xRatio": 0.6787,
+          "stemW": 0.142,
+          "contrast": 1.4762,
+          "serif": 1.7767,
+          "densTall": 0.3001,
+          "densX": 0.4597,
+          "weight": 0.3001
+        },
+        "widthClass": "normal",
+        "weightClass": "light"
+      }
+    },
+    {
+      "id": "header-rule",
+      "kind": "chrome",
+      "note": "hairline white rule under the header",
+      "grid": null,
+      "box": {
+        "x": 0.0508,
+        "y": 0.0645,
+        "w": 0.9492,
+        "h": 0.0078
+      },
+      "px": {
+        "x": 78,
+        "y": 66,
+        "w": 1458,
+        "h": 8
+      },
+      "aspect": 182.25,
+      "palette": [
+        {
+          "hex": "#081453",
+          "coverage": 0.8029
+        },
+        {
+          "hex": "#d2d3eb",
+          "coverage": 0.0864
+        },
+        {
+          "hex": "#535d8f",
+          "coverage": 0.0425
+        },
+        {
+          "hex": "#a3a5ce",
+          "coverage": 0.0397
+        },
+        {
+          "hex": "#1b3165",
+          "coverage": 0.0286
+        }
+      ],
+      "detail": {
+        "energy": 36.4036
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "axis",
+      "kind": "chrome",
+      "note": "vertical ruled axis line with tick marks and degree labels from +90 to -90 and two open ring markers",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0.0586,
+        "w": 0.0625,
+        "h": 0.9414
+      },
+      "px": {
+        "x": 0,
+        "y": 60,
+        "w": 96,
+        "h": 964
+      },
+      "aspect": 0.0996,
+      "palette": [
+        {
+          "hex": "#081156",
+          "coverage": 0.9101
+        },
+        {
+          "hex": "#091141",
+          "coverage": 0.0373
+        },
+        {
+          "hex": "#3f4578",
+          "coverage": 0.0208
+        },
+        {
+          "hex": "#7e7da0",
+          "coverage": 0.0207
+        },
+        {
+          "hex": "#e5e2ec",
+          "coverage": 0.0111
+        }
+      ],
+      "detail": {
+        "energy": 13.1975
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "readout-tb",
+      "kind": "text",
+      "note": "yellow readout T/B 50/50 above the card",
+      "grid": null,
+      "box": {
+        "x": 0.224,
+        "y": 0.1113,
+        "w": 0.0951,
+        "h": 0.0371
+      },
+      "px": {
+        "x": 344,
+        "y": 114,
+        "w": 146,
+        "h": 38
+      },
+      "aspect": 3.8421,
+      "palette": [
+        {
+          "hex": "#08104d",
+          "coverage": 0.8151
+        },
+        {
+          "hex": "#f8ea12",
+          "coverage": 0.0924
+        },
+        {
+          "hex": "#0e1737",
+          "coverage": 0.037
+        },
+        {
+          "hex": "#e5d01a",
+          "coverage": 0.0353
+        },
+        {
+          "hex": "#74672c",
+          "coverage": 0.0202
+        }
+      ],
+      "detail": {
+        "energy": 36.8143
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 22.1,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.6324,
+          "advTall": 0.6324,
+          "advX": null,
+          "gap": 0.1807,
+          "xRatio": null,
+          "stemW": 0.1616,
+          "contrast": 1.2197,
+          "serif": null,
+          "densTall": 0.4782,
+          "densX": null,
+          "weight": 0.4782
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "readout-lr",
+      "kind": "text",
+      "note": "yellow two-line readout L/R 52/48 right of the card",
+      "grid": null,
+      "box": {
+        "x": 0.4102,
+        "y": 0.377,
+        "w": 0.0534,
+        "h": 0.0605
+      },
+      "px": {
+        "x": 630,
+        "y": 386,
+        "w": 82,
+        "h": 62
+      },
+      "aspect": 1.3226,
+      "palette": [
+        {
+          "hex": "#081249",
+          "coverage": 0.7928
+        },
+        {
+          "hex": "#f6eb13",
+          "coverage": 0.0829
+        },
+        {
+          "hex": "#0b1937",
+          "coverage": 0.0584
+        },
+        {
+          "hex": "#6e6c2a",
+          "coverage": 0.0339
+        },
+        {
+          "hex": "#eed015",
+          "coverage": 0.032
+        }
+      ],
+      "detail": {
+        "energy": 21.8614
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 8,
+          "capHeightPx": 19.7,
+          "inkIsDark": false,
+          "allCaps": true,
+          "advance": 0.6934,
+          "advTall": 0.6934,
+          "advX": null,
+          "gap": 0.1261,
+          "xRatio": null,
+          "stemW": 0.1728,
+          "contrast": 1.1575,
+          "serif": 2.1865,
+          "densTall": 0.425,
+          "densX": null,
+          "weight": 0.425
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "sample-card",
+      "kind": "plate",
+      "note": "engraved trading card illustration: a dragon on a rock before a moon, with title bar Moonridge Drake, type line, flavour text and 4/4 box",
+      "grid": null,
+      "box": {
+        "x": 0.1628,
+        "y": 0.1934,
+        "w": 0.2174,
+        "h": 0.4648
+      },
+      "px": {
+        "x": 250,
+        "y": 198,
+        "w": 334,
+        "h": 476
+      },
+      "aspect": 0.7017,
+      "palette": [
+        {
+          "hex": "#15225c",
+          "coverage": 0.3591
+        },
+        {
+          "hex": "#cbc0c0",
+          "coverage": 0.3209
+        },
+        {
+          "hex": "#6b6e8e",
+          "coverage": 0.1087
+        },
+        {
+          "hex": "#9d98a7",
+          "coverage": 0.1058
+        },
+        {
+          "hex": "#3f4a7a",
+          "coverage": 0.1055
+        }
+      ],
+      "detail": {
+        "energy": 75.9404
+      },
+      "medium": "raster",
+      "plate": "assets/plates/sample-card.png",
+      "text": null
+    },
+    {
+      "id": "guide-left",
+      "kind": "control",
+      "note": "yellow vertical guide line at the card's left edge with end ticks",
+      "grid": null,
+      "box": {
+        "x": 0.1497,
+        "y": 0.168,
+        "w": 0.0117,
+        "h": 0.5332
+      },
+      "px": {
+        "x": 230,
+        "y": 172,
+        "w": 18,
+        "h": 546
+      },
+      "aspect": 0.033,
+      "palette": [
+        {
+          "hex": "#0b1249",
+          "coverage": 0.579
+        },
+        {
+          "hex": "#0f1a3a",
+          "coverage": 0.2071
+        },
+        {
+          "hex": "#f6ea0d",
+          "coverage": 0.1668
+        },
+        {
+          "hex": "#080858",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#d7c419",
+          "coverage": 0.0216
+        }
+      ],
+      "detail": {
+        "energy": 4.8696
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "guide-right",
+      "kind": "control",
+      "note": "yellow vertical guide line at the card's right edge with end ticks",
+      "grid": null,
+      "box": {
+        "x": 0.3815,
+        "y": 0.168,
+        "w": 0.0117,
+        "h": 0.5332
+      },
+      "px": {
+        "x": 586,
+        "y": 172,
+        "w": 18,
+        "h": 546
+      },
+      "aspect": 0.033,
+      "palette": [
+        {
+          "hex": "#0b144b",
+          "coverage": 0.501
+        },
+        {
+          "hex": "#1a2444",
+          "coverage": 0.2403
+        },
+        {
+          "hex": "#f6ec12",
+          "coverage": 0.1329
+        },
+        {
+          "hex": "#a79c2d",
+          "coverage": 0.092
+        },
+        {
+          "hex": "#39382d",
+          "coverage": 0.0337
+        }
+      ],
+      "detail": {
+        "energy": 4.856
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "guide-top",
+      "kind": "control",
+      "note": "yellow horizontal guide line at the card's top edge",
+      "grid": null,
+      "box": {
+        "x": 0.138,
+        "y": 0.1797,
+        "w": 0.2656,
+        "h": 0.0137
+      },
+      "px": {
+        "x": 212,
+        "y": 184,
+        "w": 408,
+        "h": 14
+      },
+      "aspect": 29.1429,
+      "palette": [
+        {
+          "hex": "#0d134a",
+          "coverage": 0.4392
+        },
+        {
+          "hex": "#152042",
+          "coverage": 0.2548
+        },
+        {
+          "hex": "#626d69",
+          "coverage": 0.116
+        },
+        {
+          "hex": "#a9972e",
+          "coverage": 0.1027
+        },
+        {
+          "hex": "#b09f5d",
+          "coverage": 0.0875
+        }
+      ],
+      "detail": {
+        "energy": 75.0793
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "guide-bottom",
+      "kind": "control",
+      "note": "yellow horizontal guide line at the card's bottom edge",
+      "grid": null,
+      "box": {
+        "x": 0.138,
+        "y": 0.6582,
+        "w": 0.2656,
+        "h": 0.0156
+      },
+      "px": {
+        "x": 212,
+        "y": 674,
+        "w": 408,
+        "h": 16
+      },
+      "aspect": 25.5,
+      "palette": [
+        {
+          "hex": "#101740",
+          "coverage": 0.6295
+        },
+        {
+          "hex": "#f1d618",
+          "coverage": 0.1617
+        },
+        {
+          "hex": "#696426",
+          "coverage": 0.0873
+        },
+        {
+          "hex": "#080f50",
+          "coverage": 0.0715
+        },
+        {
+          "hex": "#e3b81c",
+          "coverage": 0.0501
+        }
+      ],
+      "detail": {
+        "energy": 70.2211
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "crosshair-h",
+      "kind": "control",
+      "note": "yellow dashed horizontal centre line across the card",
+      "grid": null,
+      "box": {
+        "x": 0.1335,
+        "y": 0.4102,
+        "w": 0.2604,
+        "h": 0.0156
+      },
+      "px": {
+        "x": 205,
+        "y": 420,
+        "w": 400,
+        "h": 16
+      },
+      "aspect": 25,
+      "palette": [
+        {
+          "hex": "#182660",
+          "coverage": 0.5673
+        },
+        {
+          "hex": "#101156",
+          "coverage": 0.1579
+        },
+        {
+          "hex": "#3e4a7c",
+          "coverage": 0.1053
+        },
+        {
+          "hex": "#2a3650",
+          "coverage": 0.0975
+        },
+        {
+          "hex": "#6e6540",
+          "coverage": 0.0721
+        }
+      ],
+      "detail": {
+        "energy": 89.7823
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "crosshair-v",
+      "kind": "control",
+      "note": "yellow dashed vertical centre line across the card with arrow ends",
+      "grid": null,
+      "box": {
+        "x": 0.265,
+        "y": 0.1563,
+        "w": 0.0117,
+        "h": 0.5469
+      },
+      "px": {
+        "x": 407,
+        "y": 160,
+        "w": 18,
+        "h": 560
+      },
+      "aspect": 0.0321,
+      "palette": [
+        {
+          "hex": "#0f1a54",
+          "coverage": 0.437
+        },
+        {
+          "hex": "#d3c6c1",
+          "coverage": 0.2699
+        },
+        {
+          "hex": "#354279",
+          "coverage": 0.1208
+        },
+        {
+          "hex": "#131e70",
+          "coverage": 0.0951
+        },
+        {
+          "hex": "#f6de1d",
+          "coverage": 0.0771
+        }
+      ],
+      "detail": {
+        "energy": 6.605
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "card-caption",
+      "kind": "text",
+      "note": "italic caption Sample card under the card",
+      "grid": null,
+      "box": {
+        "x": 0.2279,
+        "y": 0.6953,
+        "w": 0.0924,
+        "h": 0.0313
+      },
+      "px": {
+        "x": 350,
+        "y": 712,
+        "w": 142,
+        "h": 32
+      },
+      "aspect": 4.4375,
+      "palette": [
+        {
+          "hex": "#08114b",
+          "coverage": 0.7833
+        },
+        {
+          "hex": "#f2f2f4",
+          "coverage": 0.0934
+        },
+        {
+          "hex": "#333d6c",
+          "coverage": 0.0537
+        },
+        {
+          "hex": "#9a9bb4",
+          "coverage": 0.0358
+        },
+        {
+          "hex": "#c9c7d7",
+          "coverage": 0.0338
+        }
+      ],
+      "detail": {
+        "energy": 48.8688
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 20.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5828,
+          "advTall": 0.5828,
+          "advX": 0.5828,
+          "gap": 0.0971,
+          "xRatio": 0.6444,
+          "stemW": 0.1285,
+          "contrast": 1.2037,
+          "serif": 1.4231,
+          "densTall": 0.3661,
+          "densX": 0.485,
+          "weight": 0.3661
+        },
+        "widthClass": "condensed",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "app-title",
+      "kind": "text",
+      "note": "two-line display heading Card Centering Pre Grade in white serif",
+      "grid": null,
+      "box": {
+        "x": 0.4805,
+        "y": 0.1836,
+        "w": 0.3802,
+        "h": 0.1523
+      },
+      "px": {
+        "x": 738,
+        "y": 188,
+        "w": 584,
+        "h": 156
+      },
+      "aspect": 3.7436,
+      "palette": [
+        {
+          "hex": "#081656",
+          "coverage": 0.802
+        },
+        {
+          "hex": "#e4dedd",
+          "coverage": 0.1617
+        },
+        {
+          "hex": "#b5b4c4",
+          "coverage": 0.0147
+        },
+        {
+          "hex": "#797d9a",
+          "coverage": 0.0117
+        },
+        {
+          "hex": "#203062",
+          "coverage": 0.0099
+        }
+      ],
+      "detail": {
+        "energy": 62.0331
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 19,
+          "capHeightPx": 59.9,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6481,
+          "advTall": 0.8621,
+          "advX": 0.6306,
+          "gap": 0.0639,
+          "xRatio": 0.6696,
+          "stemW": 0.1487,
+          "contrast": 1.9024,
+          "serif": 1.3016,
+          "densTall": 0.3459,
+          "densX": 0.4555,
+          "weight": 0.3459
+        },
+        "widthClass": "normal",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Poltawski Nowy",
+          "weight": 400,
+          "fontSizePx": 84,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 13,
+            "capHeightPx": 60.2,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6226,
+            "advTall": 0.7637,
+            "advX": 0.6143,
+            "gap": 0.0913,
+            "xRatio": 0.6348,
+            "stemW": 0.1473,
+            "contrast": 1.8775,
+            "serif": 2.3098,
+            "densTall": 0.3631,
+            "densX": 0.4749,
+            "weight": 0.3631
+          },
+          "stamp": "b95c42af66af"
+        }
+      }
+    },
+    {
+      "id": "description",
+      "kind": "text",
+      "note": "four-line italic description of what the app measures",
+      "grid": null,
+      "box": {
+        "x": 0.4896,
+        "y": 0.3555,
+        "w": 0.4128,
+        "h": 0.1406
+      },
+      "px": {
+        "x": 752,
+        "y": 364,
+        "w": 634,
+        "h": 144
+      },
+      "aspect": 4.4028,
+      "palette": [
+        {
+          "hex": "#081552",
+          "coverage": 0.8492
+        },
+        {
+          "hex": "#f4f2f4",
+          "coverage": 0.0622
+        },
+        {
+          "hex": "#c1bed0",
+          "coverage": 0.0347
+        },
+        {
+          "hex": "#2b3665",
+          "coverage": 0.0312
+        },
+        {
+          "hex": "#8183a1",
+          "coverage": 0.0227
+        }
+      ],
+      "detail": {
+        "energy": 69.2311
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 121,
+          "capHeightPx": 21.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6,
+          "advTall": 0.6445,
+          "advX": 0.5969,
+          "gap": 0.1174,
+          "xRatio": 0.6501,
+          "stemW": 0.1319,
+          "contrast": 1.3339,
+          "serif": 1.5716,
+          "densTall": 0.3879,
+          "densX": 0.479,
+          "weight": 0.3879
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "status-mark",
+      "kind": "chrome",
+      "note": "open white ring marking the coming soon status",
+      "grid": null,
+      "box": {
+        "x": 0.4922,
+        "y": 0.5293,
+        "w": 0.0208,
+        "h": 0.0313
+      },
+      "px": {
+        "x": 756,
+        "y": 542,
+        "w": 32,
+        "h": 32
+      },
+      "aspect": 1,
+      "palette": [
+        {
+          "hex": "#091852",
+          "coverage": 0.7395
+        },
+        {
+          "hex": "#8282a2",
+          "coverage": 0.084
+        },
+        {
+          "hex": "#f6f6f8",
+          "coverage": 0.0672
+        },
+        {
+          "hex": "#4a5478",
+          "coverage": 0.0672
+        },
+        {
+          "hex": "#3e3e6b",
+          "coverage": 0.042
+        }
+      ],
+      "detail": {
+        "energy": 14.3706
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "status",
+      "kind": "text",
+      "note": "status line Coming soon to the App Store",
+      "grid": null,
+      "box": {
+        "x": 0.5247,
+        "y": 0.5254,
+        "w": 0.2695,
+        "h": 0.0391
+      },
+      "px": {
+        "x": 806,
+        "y": 538,
+        "w": 414,
+        "h": 40
+      },
+      "aspect": 10.35,
+      "palette": [
+        {
+          "hex": "#081452",
+          "coverage": 0.8302
+        },
+        {
+          "hex": "#f4f2f3",
+          "coverage": 0.0825
+        },
+        {
+          "hex": "#c6c2d1",
+          "coverage": 0.0328
+        },
+        {
+          "hex": "#1b234d",
+          "coverage": 0.0301
+        },
+        {
+          "hex": "#8b8eab",
+          "coverage": 0.0243
+        }
+      ],
+      "detail": {
+        "energy": 82.0143
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 23,
+          "capHeightPx": 23,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6295,
+          "advTall": 0.6729,
+          "advX": 0.6295,
+          "gap": 0.1085,
+          "xRatio": 0.6416,
+          "stemW": 0.1337,
+          "contrast": 1.4695,
+          "serif": 1.693,
+          "densTall": 0.3847,
+          "densX": 0.4591,
+          "weight": 0.3847
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "cta",
+      "kind": "control",
+      "note": "yellow outlined rounded button Email the studio",
+      "grid": null,
+      "box": {
+        "x": 0.4909,
+        "y": 0.5977,
+        "w": 0.2109,
+        "h": 0.0703
+      },
+      "px": {
+        "x": 754,
+        "y": 612,
+        "w": 324,
+        "h": 72
+      },
+      "aspect": 4.5,
+      "palette": [
+        {
+          "hex": "#08134e",
+          "coverage": 0.7542
+        },
+        {
+          "hex": "#f8f214",
+          "coverage": 0.0835
+        },
+        {
+          "hex": "#e6ca21",
+          "coverage": 0.0719
+        },
+        {
+          "hex": "#0e1b3d",
+          "coverage": 0.0527
+        },
+        {
+          "hex": "#080b5c",
+          "coverage": 0.0377
+        }
+      ],
+      "detail": {
+        "energy": 59.2435
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "horizon-scale",
+      "kind": "chrome",
+      "note": "shallow curved arc line with tick marks and degree labels from 300 to 60",
+      "grid": null,
+      "box": {
+        "x": 0.0625,
+        "y": 0.7383,
+        "w": 0.9375,
+        "h": 0.0977
+      },
+      "px": {
+        "x": 96,
+        "y": 756,
+        "w": 1440,
+        "h": 100
+      },
+      "aspect": 14.4,
+      "palette": [
+        {
+          "hex": "#081556",
+          "coverage": 0.9581
+        },
+        {
+          "hex": "#26376e",
+          "coverage": 0.0164
+        },
+        {
+          "hex": "#a1a0c1",
+          "coverage": 0.011
+        },
+        {
+          "hex": "#646a97",
+          "coverage": 0.009
+        },
+        {
+          "hex": "#080836",
+          "coverage": 0.0055
+        }
+      ],
+      "detail": {
+        "energy": 14.3263
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "section-rule",
+      "kind": "chrome",
+      "note": "hairline white rule that opens the About section",
+      "grid": null,
+      "box": {
+        "x": 0.0508,
+        "y": 0.8359,
+        "w": 0.9492,
+        "h": 0.0078
+      },
+      "px": {
+        "x": 78,
+        "y": 856,
+        "w": 1458,
+        "h": 8
+      },
+      "aspect": 182.25,
+      "palette": [
+        {
+          "hex": "#081557",
+          "coverage": 0.6671
+        },
+        {
+          "hex": "#c9c9e0",
+          "coverage": 0.1549
+        },
+        {
+          "hex": "#9297b9",
+          "coverage": 0.0607
+        },
+        {
+          "hex": "#7175a3",
+          "coverage": 0.06
+        },
+        {
+          "hex": "#f0eff7",
+          "coverage": 0.0572
+        }
+      ],
+      "detail": {
+        "energy": 46.2968
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "about-heading",
+      "kind": "text",
+      "note": "italic section heading About",
+      "grid": null,
+      "box": {
+        "x": 0.0951,
+        "y": 0.8711,
+        "w": 0.1172,
+        "h": 0.0645
+      },
+      "px": {
+        "x": 146,
+        "y": 892,
+        "w": 180,
+        "h": 66
+      },
+      "aspect": 2.7273,
+      "palette": [
+        {
+          "hex": "#081258",
+          "coverage": 0.7598
+        },
+        {
+          "hex": "#e9e3e3",
+          "coverage": 0.1562
+        },
+        {
+          "hex": "#0b1646",
+          "coverage": 0.0416
+        },
+        {
+          "hex": "#60678e",
+          "coverage": 0.0228
+        },
+        {
+          "hex": "#b5b6c6",
+          "coverage": 0.0196
+        }
+      ],
+      "detail": {
+        "energy": 32.9106
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 47.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.627,
+          "advTall": 0.7837,
+          "advX": 0.627,
+          "gap": 0.1149,
+          "xRatio": 0.6219,
+          "stemW": 0.1334,
+          "contrast": 1.8521,
+          "serif": 1.6554,
+          "densTall": 0.3257,
+          "densX": 0.4638,
+          "weight": 0.3257
+        },
+        "widthClass": "normal",
+        "weightClass": "light"
+      }
+    },
+    {
+      "id": "about-divider",
+      "kind": "chrome",
+      "note": "short vertical hairline between the About heading and its text",
+      "grid": null,
+      "box": {
+        "x": 0.2734,
+        "y": 0.8711,
+        "w": 0.0052,
+        "h": 0.0938
+      },
+      "px": {
+        "x": 420,
+        "y": 892,
+        "w": 8,
+        "h": 96
+      },
+      "aspect": 0.0833,
+      "palette": [
+        {
+          "hex": "#081258",
+          "coverage": 0.6667
+        },
+        {
+          "hex": "#898bb2",
+          "coverage": 0.3125
+        },
+        {
+          "hex": "#081848",
+          "coverage": 0.0104
+        },
+        {
+          "hex": "#484878",
+          "coverage": 0.0104
+        }
+      ],
+      "detail": {
+        "energy": 3.3061
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "about-text",
+      "kind": "text",
+      "note": "two-line italic About sentence",
+      "grid": null,
+      "box": {
+        "x": 0.3008,
+        "y": 0.8809,
+        "w": 0.4141,
+        "h": 0.0703
+      },
+      "px": {
+        "x": 462,
+        "y": 902,
+        "w": 636,
+        "h": 72
+      },
+      "aspect": 8.8333,
+      "palette": [
+        {
+          "hex": "#081253",
+          "coverage": 0.8879
+        },
+        {
+          "hex": "#f5f3f6",
+          "coverage": 0.0487
+        },
+        {
+          "hex": "#cdc8da",
+          "coverage": 0.0269
+        },
+        {
+          "hex": "#1b2861",
+          "coverage": 0.0183
+        },
+        {
+          "hex": "#3d4675",
+          "coverage": 0.0181
+        }
+      ],
+      "detail": {
+        "energy": 59.2414
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 62,
+          "capHeightPx": 20.9,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.548,
+          "advTall": 0.4677,
+          "advX": 0.5956,
+          "gap": 0.0965,
+          "xRatio": 0.6356,
+          "stemW": 0.1302,
+          "contrast": 1.3456,
+          "serif": 2.0918,
+          "densTall": 0.3889,
+          "densX": 0.4646,
+          "weight": 0.3889
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "constellation-a",
+      "kind": "plate",
+      "note": "small engraved constellation: five stars joined by thin white lines",
+      "grid": null,
+      "box": {
+        "x": 0.7813,
+        "y": 0.0859,
+        "w": 0.1302,
+        "h": 0.0957
+      },
+      "px": {
+        "x": 1200,
+        "y": 88,
+        "w": 200,
+        "h": 98
+      },
+      "aspect": 2.0408,
+      "palette": [
+        {
+          "hex": "#081454",
+          "coverage": 0.9679
+        },
+        {
+          "hex": "#232f66",
+          "coverage": 0.0133
+        },
+        {
+          "hex": "#4e5488",
+          "coverage": 0.0115
+        },
+        {
+          "hex": "#f2f2f8",
+          "coverage": 0.0037
+        },
+        {
+          "hex": "#a6a6c2",
+          "coverage": 0.0037
+        }
+      ],
+      "detail": {
+        "energy": 13.014
+      },
+      "medium": "raster",
+      "plate": "assets/plates/constellation-a.png",
+      "text": null
+    },
+    {
+      "id": "constellation-b",
+      "kind": "plate",
+      "note": "small engraved constellation: four stars joined by thin white lines",
+      "grid": null,
+      "box": {
+        "x": 0.7461,
+        "y": 0.5781,
+        "w": 0.0833,
+        "h": 0.1328
+      },
+      "px": {
+        "x": 1146,
+        "y": 592,
+        "w": 128,
+        "h": 136
+      },
+      "aspect": 0.9412,
+      "palette": [
+        {
+          "hex": "#081557",
+          "coverage": 0.9543
+        },
+        {
+          "hex": "#30407c",
+          "coverage": 0.0269
+        },
+        {
+          "hex": "#6b709f",
+          "coverage": 0.0117
+        },
+        {
+          "hex": "#f4efef",
+          "coverage": 0.0046
+        },
+        {
+          "hex": "#c2c2d5",
+          "coverage": 0.0025
+        }
+      ],
+      "detail": {
+        "energy": 9.768
+      },
+      "medium": "raster",
+      "plate": "assets/plates/constellation-b.png",
+      "text": null
+    },
+    {
+      "id": "clouds",
+      "kind": "plate",
+      "note": "engraved cloud bank in pale blue line work running off the right edge",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.862,
+        "y": 0.207,
+        "w": 0.138,
+        "h": 0.2754
+      },
+      "px": {
+        "x": 1324,
+        "y": 212,
+        "w": 212,
+        "h": 282
+      },
+      "aspect": 0.7518,
+      "palette": [
+        {
+          "hex": "#0a185c",
+          "coverage": 0.8189
+        },
+        {
+          "hex": "#2b3c7b",
+          "coverage": 0.0887
+        },
+        {
+          "hex": "#4b5890",
+          "coverage": 0.0399
+        },
+        {
+          "hex": "#6c77a8",
+          "coverage": 0.0334
+        },
+        {
+          "hex": "#979ec1",
+          "coverage": 0.0191
+        }
+      ],
+      "detail": {
+        "energy": 31.0259
+      },
+      "medium": "raster",
+      "plate": "assets/plates/clouds.png",
+      "text": null
+    },
+    {
+      "id": "galaxy",
+      "kind": "plate",
+      "note": "engraved spiral galaxy in pale line work running off the right edge",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.8346,
+        "y": 0.5391,
+        "w": 0.1654,
+        "h": 0.1719
+      },
+      "px": {
+        "x": 1282,
+        "y": 552,
+        "w": 254,
+        "h": 176
+      },
+      "aspect": 1.4432,
+      "palette": [
+        {
+          "hex": "#0a185d",
+          "coverage": 0.8136
+        },
+        {
+          "hex": "#334181",
+          "coverage": 0.0979
+        },
+        {
+          "hex": "#5e699c",
+          "coverage": 0.0422
+        },
+        {
+          "hex": "#9195bb",
+          "coverage": 0.0314
+        },
+        {
+          "hex": "#bbb9cc",
+          "coverage": 0.0149
+        }
+      ],
+      "detail": {
+        "energy": 31.2839
+      },
+      "medium": "raster",
+      "plate": "assets/plates/galaxy.png",
+      "text": null
+    },
+    {
+      "id": "planet-limb",
+      "kind": "plate",
+      "note": "engraved curved limb of a planet rising from the bottom right corner",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.7813,
+        "y": 0.8906,
+        "w": 0.2188,
+        "h": 0.1094
+      },
+      "px": {
+        "x": 1200,
+        "y": 912,
+        "w": 336,
+        "h": 112
+      },
+      "aspect": 3,
+      "palette": [
+        {
+          "hex": "#09175f",
+          "coverage": 0.8075
+        },
+        {
+          "hex": "#2e4185",
+          "coverage": 0.0828
+        },
+        {
+          "hex": "#515d93",
+          "coverage": 0.0429
+        },
+        {
+          "hex": "#7e85b1",
+          "coverage": 0.0412
+        },
+        {
+          "hex": "#9da3c2",
+          "coverage": 0.0256
+        }
+      ],
+      "detail": {
+        "energy": 41.9256
+      },
+      "medium": "raster",
+      "plate": "assets/plates/planet-limb.png",
+      "text": null
+    },
+    {
+      "id": "sky-texture",
+      "kind": "texture",
+      "note": "ultramarine printed ground with fine grain and a few small white stars",
+      "grid": null,
+      "box": {
+        "x": 0.4036,
+        "y": 0.5078,
+        "w": 0.0781,
+        "h": 0.0879
+      },
+      "px": {
+        "x": 620,
+        "y": 520,
+        "w": 120,
+        "h": 90
+      },
+      "aspect": 1.3333,
+      "palette": [
+        {
+          "hex": "#081353",
+          "coverage": 0.9708
+        },
+        {
+          "hex": "#27386c",
+          "coverage": 0.0208
+        },
+        {
+          "hex": "#5b68a5",
+          "coverage": 0.0042
+        },
+        {
+          "hex": "#7d83a8",
+          "coverage": 0.0025
+        },
+        {
+          "hex": "#e8e8f0",
+          "coverage": 0.0017
+        }
+      ],
+      "detail": {
+        "energy": 8.0084
+      },
+      "medium": "raster",
+      "plate": "assets/plates/sky-texture.png",
+      "text": null
+    },
+    {
+      "id": "chart-rings",
+      "kind": "chrome",
+      "note": "faint concentric circles and radial hairlines of the chart grid behind the hero, CSS borders at low opacity",
+      "grid": null,
+      "codeDrawn": true,
+      "container": true,
+      "box": {
+        "x": 0.0625,
+        "y": 0.0723,
+        "w": 0.9375,
+        "h": 0.666
+      },
+      "px": {
+        "x": 96,
+        "y": 74,
+        "w": 1440,
+        "h": 682
+      },
+      "aspect": 2.1114,
+      "palette": [
+        {
+          "hex": "#091555",
+          "coverage": 0.8602
+        },
+        {
+          "hex": "#d2c9c8",
+          "coverage": 0.0512
+        },
+        {
+          "hex": "#28386f",
+          "coverage": 0.044
+        },
+        {
+          "hex": "#ada5b2",
+          "coverage": 0.024
+        },
+        {
+          "hex": "#7c7d9c",
+          "coverage": 0.0206
+        }
+      ],
+      "detail": {
+        "energy": 38.0402
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    }
+  ],
+  "compSha256": "6a88ed228d521c33c01ff22260180082bd05e2d6f60a3bcfb24b94fc80a8bcd6",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "0b77e5701a3fa5711cbc6d1a6d57d11334fd4cf60e4f638541384e3c4afcba78"
+  }
+}

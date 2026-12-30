@@ -1,0 +1,168 @@
+/* The product plate uses the reference pages' flowing bands and spine. */
+.social-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 500fr) minmax(0, 650fr);
+  align-items: center;
+  gap: calc(72 * var(--u));
+  padding: calc(120 * var(--u)) calc(90 * var(--u)) calc(58 * var(--u)) calc(146 * var(--u));
+}
+
+.social-figure {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.social-diagram {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.social-icon {
+  position: relative;
+  display: block;
+  width: 61%;
+  height: auto;
+  border-radius: 22.37%;
+  box-shadow: 0 0 0 1px #fff3;
+}
+
+.social-intro {
+  min-width: 0;
+}
+
+.social-title {
+  font-size: calc(84 * var(--u));
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.social-byline {
+  margin-top: calc(12 * var(--u));
+  font-size: max(16px, calc(22 * var(--u)));
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+.social-lead {
+  width: auto;
+  margin: calc(24 * var(--u)) 0 0;
+  max-width: 24em;
+  font-size: max(17px, calc(29 * var(--u)));
+  font-style: italic;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.social-cta {
+  position: relative;
+  left: auto;
+  top: auto;
+  margin-top: calc(36 * var(--u));
+  min-height: 48px;
+}
+
+@media (max-width: 1059px) {
+  .social-hero {
+    gap: calc(18 * var(--u));
+    padding: calc(24 * var(--u)) var(--pad-r) calc(36 * var(--u)) var(--pad-l);
+  }
+
+  .social-title {
+    font-size: max(40px, calc(46 * var(--u)));
+  }
+
+  .social-byline {
+    margin-top: calc(6 * var(--u));
+    font-size: max(16px, calc(14 * var(--u)));
+  }
+
+  .social-lead {
+    margin-top: calc(12 * var(--u));
+    max-width: 25em;
+    font-size: max(17px, calc(17 * var(--u)));
+    line-height: 1.45;
+    letter-spacing: -0.005em;
+  }
+
+  .social-cta {
+    margin-top: calc(18 * var(--u));
+  }
+}
+
+@media (max-width: 640px) {
+  .social-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .social-figure {
+    width: min(100%, 340px);
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1059px) {
+  .social-title {
+    font-size: max(40px, calc(38.5 * var(--u)));
+  }
+
+  .social-byline {
+    font-size: max(16px, calc(11 * var(--u)));
+  }
+
+  .social-lead {
+    font-size: max(19px, calc(14 * var(--u)));
+  }
+}
+
+@media print {
+  .social-hero {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 18px;
+    padding: 24px 0;
+  }
+
+  .social-diagram {
+    display: none;
+  }
+
+  .social-icon {
+    width: 100%;
+  }
+
+  .social-title {
+    font-size: 28pt;
+  }
+
+  .social-byline,
+  .social-lead {
+    font-size: 11.5pt;
+  }
+
+  .social-cta,
+  .social-cta::after {
+    display: block;
+    width: auto;
+    height: auto;
+    min-height: 0;
+    margin-top: 10px;
+    padding: 0;
+    border: 0;
+    font-size: 11.5pt;
+  }
+
+  .social-cta::after {
+    content: " (realtomfeng@gmail.com)";
+    position: static;
+    display: inline;
+    clip-path: none;
+    color: inherit;
+  }
+}

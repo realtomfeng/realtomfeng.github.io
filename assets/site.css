@@ -1,0 +1,2461 @@
+@font-face {
+  font-family: 'Poltawski Nowy';
+  src: url("fonts/poltawski-nowy/poltawski-nowy-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poltawski Nowy';
+  src: url("fonts/poltawski-nowy/poltawski-nowy-italic-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  scrollbar-color: color-mix(in srgb, var(--chalk) 45%, var(--ink)) var(--ink);
+  /* Every hue is one of the iOS app's canon anchors (AppPalette.Canon), one family per role. */
+  --ink: #000000;      /* the stage: page ground, ring fills, label on the filled button */
+  --chalk: #f2f2f7;    /* all type, rules, ticks, rings, star mark */
+  --guide: #4db8ff;    /* instrument: measuring guides, knobs, crosshair */
+  --mark: #ff1f1f;     /* instrument: the crop marks on the card's cut corners */
+  --control: #3d8bff;  /* controls: button, focus, selection, reading mark, knob ripple */
+  /* verdict: a readout's colour by the worse side of its ratio (site.js) */
+  --v-gold: #ffe81f;   /* 50/50 */
+  --v-green: #2bf58c;  /* >= 45 */
+  --v-lime: #b4f52b;   /* >= 40 */
+  --v-yellow: #ffc51a; /* >= 35 */
+  --v-orange: #ff7a14; /* >= 30 */
+  --v-red: #ff1f1f;    /* < 30 */
+  --card-ink: #081455; /* the sample card's own print ink (glint edges); not a page colour */
+  /* measured mean of sky-texture-black.png: only for washes that must vanish into the ground */
+  --ground: #050505;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--chalk);
+  font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+}
+
+::selection {
+  background: var(--control);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--control);
+  outline-offset: 4px;
+}
+
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+
+.page {
+  container-type: inline-size;
+  overflow-x: clip;
+  background: var(--ink);
+}
+
+.sheet {
+  --u: calc(min(100cqw, 2048px) / 1536);
+  position: relative;
+  max-width: 2048px;
+  margin-inline: auto;
+  /* ponytail: texture lives on .sheet, not .page — cqw on the container itself can't resolve against itself */
+  background: url("plates/sky-texture-black.png") repeat;
+  background-size: calc(512 * var(--u));
+}
+
+/* ---------- axis ---------- */
+
+.axis {
+  --major: calc(71.8 * var(--u));
+  --hair: calc(1 * var(--u));
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: calc(96 * var(--u));
+  pointer-events: none;
+  background:
+    /* spine at x76 */
+    linear-gradient(var(--chalk), var(--chalk)) calc(75.5 * var(--u)) 0 / var(--hair) 100% no-repeat,
+    /* major ticks: 9u each side, every 71.8u from y70 */
+    repeating-linear-gradient(var(--chalk) 0 var(--hair), transparent 0 var(--major))
+      calc(67 * var(--u)) calc(69.5 * var(--u)) / calc(18 * var(--u)) 100% no-repeat,
+    /* minor ticks: 5u left, 3u right, every major/3 */
+    repeating-linear-gradient(var(--chalk) 0 var(--hair), transparent 0 calc(var(--major) / 3))
+      calc(71 * var(--u)) calc(69.5 * var(--u)) / calc(8 * var(--u)) 100% no-repeat;
+}
+
+.axis-label {
+  position: absolute;
+  right: calc(36 * var(--u));
+  top: calc(70 * var(--u) + var(--i) * var(--major));
+  transform: translateY(-50%);
+  font-size: calc(19 * var(--u));
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.axis-label--end {
+  top: auto;
+  bottom: calc(20 * var(--u));
+  transform: translateY(50%);
+}
+
+.axis-ring {
+  position: absolute;
+  left: calc(67 * var(--u));
+  top: calc(70 * var(--u) + var(--i) * var(--major) - 9 * var(--u));
+  box-sizing: border-box;
+  width: calc(18 * var(--u));
+  height: calc(18 * var(--u));
+  border: calc(2 * var(--u)) solid var(--chalk);
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+/* ---------- masthead ---------- */
+
+.masthead {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(70 * var(--u));
+}
+
+.masthead::after {
+  content: "";
+  position: absolute;
+  left: calc(76 * var(--u));
+  right: 0;
+  top: calc(69 * var(--u));
+  height: calc(2 * var(--u));
+  background: var(--chalk);
+}
+
+/* the studio is the homepage's h1; the heading itself adds nothing visible */
+.masthead-title {
+  font: inherit;
+}
+
+.star-mark {
+  position: absolute;
+  left: calc(52 * var(--u));
+  top: calc(14 * var(--u));
+  width: calc(50 * var(--u));
+  height: calc(46 * var(--u));
+  fill: var(--chalk);
+}
+
+.wordmark-text {
+  position: absolute;
+  left: calc(125 * var(--u));
+  top: calc(10 * var(--u));
+  font-size: calc(45 * var(--u));
+  font-style: italic;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.nav a {
+  position: absolute;
+  top: calc(14 * var(--u));
+  font-size: calc(29 * var(--u));
+  line-height: 1.2;
+}
+
+.nav-app { left: calc(1127.5 * var(--u)); } /* "Apps": right edge 61u from About, as About is from Contact */
+.nav-about { left: calc(1255 * var(--u)); }
+.nav-contact { left: calc(1394 * var(--u)); }
+
+/* the star turns an eighth on the way in, back faster on the way out; only the mark moves */
+.star-mark {
+  transition: transform .25s cubic-bezier(.16, 1, .3, 1);
+}
+
+.wordmark:is(:hover, :focus-visible) .star-mark {
+  transform: rotate(45deg);
+  transition-duration: .5s;
+}
+
+/* masthead hover grammar: an underline ruled in from the left under the
+   wordmark and each nav link (2u, 6u under the baseline; the text is centred
+   in its box and the baseline sits about .33em below centre). Top and height
+   snap to whole pixels (height never below 1px) so the rule never gains a row
+   when it settles. */
+.wordmark-text::after,
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% + .33em + 6 * var(--u));
+  top: round(calc(50% + .33em + 6 * var(--u)), 1px);
+  height: calc(2 * var(--u));
+  height: max(1px, round(calc(2 * var(--u)), 1px));
+  background: currentColor;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path .12s ease-out;
+}
+
+.wordmark:is(:hover, :focus-visible) .wordmark-text::after,
+.nav a:is(:hover, :focus-visible)::after {
+  clip-path: inset(0);
+  transition: clip-path .2s cubic-bezier(.16, 1, .3, 1);
+}
+
+/* ---------- chart (#apps) ---------- */
+
+.chart {
+  position: relative;
+  height: calc(856 * var(--u));
+}
+
+.chart-rings {
+  position: absolute;
+  left: calc(96 * var(--u));
+  top: calc(74 * var(--u));
+  width: calc(1440 * var(--u));
+  height: calc(682 * var(--u));
+  overflow: hidden;
+  color: var(--chalk);
+  opacity: .42;
+}
+
+.horizon {
+  position: absolute;
+  left: calc(96 * var(--u));
+  top: calc(756 * var(--u));
+  width: calc(1440 * var(--u));
+  height: calc(100 * var(--u));
+  overflow: visible;
+  color: var(--chalk);
+}
+
+.horizon-labels {
+  font-size: 17px; /* SVG user units: viewBox is in comp px */
+}
+
+/* drawn once on load, with the reading: the arc left to right, then the ticks
+   rising off it together. Dashes live only in the keyframes, so when the run ends (or
+   never starts) the scale is exactly the static one. */
+.horizon-arc {
+  animation: horizon-arc .9s cubic-bezier(.16, 1, .3, 1) backwards;
+}
+
+.horizon-ticks {
+  animation: horizon-ticks .5s cubic-bezier(.16, 1, .3, 1) .4s backwards; /* after the arc, same 0.9s total */
+}
+
+@keyframes horizon-arc {
+  from { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  to { stroke-dasharray: 1; stroke-dashoffset: 0; }
+}
+
+/* every tick is a subpath ≤ 12 units starting on the arc; dashing restarts per subpath */
+@keyframes horizon-ticks {
+  from { stroke-dasharray: 13; stroke-dashoffset: 13; }
+  to { stroke-dasharray: 13; stroke-dashoffset: 0; }
+}
+
+.app-title {
+  position: absolute;
+  left: calc(738 * var(--u));
+  top: calc(180 * var(--u));
+  width: calc(600 * var(--u));
+  font-size: calc(84 * var(--u));
+  font-weight: 400;
+  line-height: calc(86 * var(--u));
+}
+
+.description,
+.app-byline {
+  position: absolute;
+  left: calc(754 * var(--u));
+  top: calc(362 * var(--u));
+  width: calc(680 * var(--u));
+  font-size: calc(29 * var(--u));
+  font-style: italic;
+  line-height: calc(36.7 * var(--u));
+  letter-spacing: -0.015em;
+}
+
+.description {
+  top: calc(404 * var(--u)); /* 362 + 42 for the byline */
+}
+
+/* byline: a credit line in the upright voice, a step below the description's size and tight
+   under the title, so it reads as part of the name and not as a first line of the description */
+.app-byline {
+  top: calc(358 * var(--u));
+  width: auto;
+  font-size: calc(22 * var(--u));
+  font-style: normal;
+  line-height: calc(28 * var(--u));
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.status {
+  position: absolute;
+  left: calc(808 * var(--u));
+  top: calc(578 * var(--u)); /* 536 + 42 for the byline */
+  font-size: calc(33 * var(--u));
+  font-style: italic;
+  line-height: calc(40 * var(--u));
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.status-ring {
+  --rw: calc(2.5 * var(--u));
+  position: absolute;
+  left: calc(-51.5 * var(--u));
+  top: calc(6.5 * var(--u));
+  box-sizing: border-box;
+  width: calc(29 * var(--u));
+  height: calc(29 * var(--u));
+  border: var(--rw) solid var(--chalk);
+  border-radius: 50%;
+}
+
+.cta {
+  position: absolute;
+  left: calc(756 * var(--u));
+  top: calc(656 * var(--u)); /* 614 + 42 for the byline */
+  width: calc(318 * var(--u));
+  height: calc(67 * var(--u));
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: calc(3 * var(--u)) solid var(--control);
+  border-radius: calc(12 * var(--u));
+  color: var(--control);
+  font-size: calc(34 * var(--u));
+  line-height: 1;
+  padding-bottom: calc(8 * var(--u));
+  isolation: isolate; /* the fill sits under the label, inside the button */
+  transition: --wipe .15s ease-out, transform .1s ease-out;
+}
+
+/* how far the fill has been ruled in from the left (0.22s in, 0.15s out);
+   registered so it transitions */
+@property --wipe {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
+}
+
+/* the fill (::before) and an ink copy of the label (::after, hidden from assistive technology)
+   share one box, the button's border box, and one clip edge at --wipe: the label turns ink
+   exactly where the fill has reached */
+.cta::before,
+.cta::after {
+  position: absolute;
+  inset: calc(-3 * var(--u));
+  box-sizing: border-box;
+  border-radius: inherit;
+  clip-path: inset(0 calc(100% - var(--wipe)) 0 0);
+}
+
+.cta::before {
+  content: "";
+  z-index: -1;
+  background: var(--control);
+}
+
+.cta::after {
+  content: attr(data-label) / "";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: inherit;
+  border-color: transparent;
+  padding: inherit;
+  color: var(--ink);
+}
+
+.cta:hover,
+.cta:active {
+  --wipe: 100%;
+  transition: --wipe .22s cubic-bezier(.16, 1, .3, 1), transform .1s ease-out;
+}
+
+.cta:active {
+  transform: scale(.97);
+}
+
+/* ---------- measurement figure ---------- */
+
+.measure {
+  /* rest: the guides sit on the sample card's printed border, measured from the image (site.js EDGE) */
+  --g-left: 57.87;
+  --g-right: 364.42;
+  --g-top: 52.62;
+  --g-bottom: 503.74;
+  position: absolute;
+  left: calc(205 * var(--u));
+  top: calc(160 * var(--u));
+  width: calc(415 * var(--u));
+  height: calc(560 * var(--u));
+  color: var(--guide);
+}
+
+.measure-marks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* crop marks on the card's cut corners: the app's corner-handle red */
+.measure-marks .corner-marks { stroke: var(--mark); }
+
+.guide {
+  --line: calc(2.5 * var(--u));
+  --knob: calc(7 * var(--u));
+  --hit: 24px;
+  position: absolute;
+  outline: none;
+}
+
+.guide::before,
+.guide::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+  transition: width .12s ease-out, height .12s ease-out;
+}
+
+/* knob: where the dashed centre line crosses the guide */
+.guide::after {
+  width: var(--knob);
+  height: var(--knob);
+  border-radius: 50%;
+  translate: -50% -50%;
+}
+
+.guide:hover,
+.guide:focus-visible,
+.guide.is-dragging {
+  --line: calc(4 * var(--u));
+  --knob: calc(11 * var(--u));
+}
+
+.guide:focus-visible::after {
+  box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--control);
+}
+
+.guide--left,
+.guide--right {
+  top: calc(12 * var(--u));
+  height: calc(546 * var(--u));
+  width: var(--hit);
+  margin-left: calc(var(--hit) / -2);
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+
+.guide--left { left: calc(var(--g-left) * var(--u)); }
+.guide--right { left: calc(var(--g-right) * var(--u)); }
+
+.guide--left::before,
+.guide--right::before {
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: var(--line);
+  transform: translateX(-50%);
+}
+
+.guide--left::after,
+.guide--right::after,
+:is(.guide--left, .guide--right) .knob-ring {
+  left: 50%;
+  top: calc((267.5 - 12) * var(--u));
+}
+
+.guide--top,
+.guide--bottom {
+  left: calc(7 * var(--u));
+  width: calc(408 * var(--u));
+  height: var(--hit);
+  margin-top: calc(var(--hit) / -2);
+  cursor: ns-resize;
+  touch-action: pan-x;
+}
+
+.guide--top { top: calc(var(--g-top) * var(--u)); }
+.guide--bottom { top: calc(var(--g-bottom) * var(--u)); }
+
+.guide--top::before,
+.guide--bottom::before {
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: var(--line);
+  transform: translateY(-50%);
+}
+
+.guide--top::after,
+.guide--bottom::after,
+:is(.guide--top, .guide--bottom) .knob-ring {
+  top: 50%;
+  left: calc((210.5 - 7) * var(--u));
+}
+
+@media (pointer: coarse) {
+  .guide { --hit: 44px; }
+}
+
+.readout {
+  position: absolute;
+  color: var(--verdict, var(--v-gold));
+  font-style: italic;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: font-weight .12s ease-out;
+}
+
+/* saber glow, from the app's SaberGlow blade: a tight core and a soft halo in the element's own
+   colour, on the instrument and the lit button only. Paint-only and static: nothing transitions it. */
+.guide, .readout, .cta {
+  --bloom: 0 0 calc(6 * var(--u)) color-mix(in srgb, currentColor 55%, transparent),
+           0 0 calc(16 * var(--u)) color-mix(in srgb, currentColor 25%, transparent);
+}
+.guide::before, .guide::after { box-shadow: var(--bloom); }
+.readout { text-shadow: var(--bloom); }
+.cta:is(:hover, :focus-visible, :active) { box-shadow: var(--bloom); }
+
+.readout output {
+  font: inherit;
+}
+
+/* the face has no tabular figures: a fixed box the width of "50/50" (start
+   aligned) keeps the "T/B" label still while the digits change */
+.readout--tb output {
+  display: inline-block;
+  width: 2.77em;
+  text-align: start;
+}
+
+/* the readout a held guide drives takes weight (boxes are fixed-width and centred, nothing shifts) */
+.measure:has(:is(.guide--left, .guide--right):is(:focus-visible, .is-dragging)) .readout--lr,
+.measure:has(:is(.guide--top, .guide--bottom):is(:focus-visible, .is-dragging)) .readout--tb {
+  font-weight: 700;
+}
+
+.readout--tb {
+  left: calc(139 * var(--u));
+  top: calc(-48 * var(--u));
+  width: calc(146 * var(--u));
+  text-align: center;
+  font-size: calc(30 * var(--u));
+  line-height: calc(40 * var(--u));
+}
+
+.readout--lr {
+  left: calc(425 * var(--u));
+  top: calc(226 * var(--u));
+  width: calc(82 * var(--u));
+  text-align: center;
+  font-size: calc(27 * var(--u));
+  line-height: calc(31 * var(--u));
+}
+
+.readout--lr output {
+  display: block;
+}
+
+/* centering grades: what the worse axis allows at each company (site.js LADDERS), stacked in the
+   gutter under L/R on the landscape plate (110u wide, clear of the card's crop marks and the
+   crosshair's arrowhead on one side and the description on the other, hence 22u), one line under
+   the caption on the others */
+.readout--grade {
+  left: calc(416 * var(--u));
+  top: calc(312 * var(--u));
+  width: calc(110 * var(--u));
+  text-align: center;
+  font-size: calc(22 * var(--u));
+  line-height: calc(27 * var(--u));
+  pointer-events: none; /* never in the way of a guide's hit area */
+}
+
+.readout--grade :is(.grade-label, .grade) {
+  display: block;
+}
+
+/* the label is lettering, not a verdict: chalk, regular weight, no glow */
+.grade-label {
+  color: var(--chalk);
+  font-weight: 400;
+  text-shadow: none;
+}
+
+.caption-hint[aria-hidden="true"] {
+  visibility: hidden; /* reserved in the line from the start; site.js reveals it */
+}
+
+.caption {
+  position: absolute;
+  left: calc(216 * var(--u));
+  top: calc(550 * var(--u));
+  transform: translateX(-50%);
+  text-align: center;
+  color: var(--chalk);
+  font-size: calc(27 * var(--u));
+  font-style: italic;
+  line-height: calc(36 * var(--u));
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+/* ---------- plates ---------- */
+
+.plate {
+  position: absolute;
+  display: block;
+  object-fit: cover;
+}
+
+.sample-card {
+  left: calc(39.5 * var(--u));
+  top: calc(33.5 * var(--u));
+  width: calc(344 * var(--u));
+  height: calc(490 * var(--u));
+}
+
+.constellation-a {
+  left: calc(1200 * var(--u));
+  top: calc(88 * var(--u));
+  width: calc(200 * var(--u));
+  height: calc(98 * var(--u));
+}
+
+.constellation-b {
+  left: calc(1146 * var(--u));
+  top: calc(634 * var(--u)); /* 592 + 42: keeps its place by the status line */
+  width: calc(128 * var(--u));
+  height: calc(136 * var(--u));
+}
+
+.clouds {
+  right: 0;
+  top: calc(212 * var(--u));
+  width: calc(212 * var(--u));
+  height: calc(282 * var(--u));
+}
+
+.galaxy {
+  right: 0;
+  top: calc(552 * var(--u));
+  width: calc(254 * var(--u));
+  height: calc(176 * var(--u));
+}
+
+/* ---------- bands: apps, about, contact, colophon ---------- */
+
+.band {
+  position: relative;
+  height: calc(168 * var(--u));
+}
+
+.chart,
+.band {
+  scroll-margin-top: calc(16 * var(--u));
+}
+
+.band::before,
+.colophon::before,
+.policy-section::before {
+  content: "";
+  position: absolute;
+  left: calc(76 * var(--u));
+  right: 0;
+  top: calc(3 * var(--u));
+  height: calc(2 * var(--u));
+  background: var(--chalk);
+}
+
+.band::after {
+  content: "";
+  position: absolute;
+  left: calc(422 * var(--u));
+  top: calc(36 * var(--u));
+  width: calc(2 * var(--u));
+  height: calc(96 * var(--u));
+  background: var(--chalk);
+  opacity: .6;
+}
+
+.band-heading {
+  position: absolute;
+  left: calc(146 * var(--u));
+  top: calc(30 * var(--u));
+  font-size: calc(68 * var(--u));
+  font-style: italic;
+  font-weight: 400;
+  line-height: calc(80 * var(--u));
+}
+
+.band-text {
+  position: absolute;
+  left: calc(464 * var(--u));
+  top: calc(44 * var(--u));
+  width: calc(660 * var(--u));
+  font-size: calc(28.5 * var(--u));
+  font-style: italic;
+  line-height: calc(34 * var(--u));
+  letter-spacing: -0.015em;
+}
+
+.about-text {
+  width: calc(700 * var(--u));
+}
+
+.app-band .band-heading {
+  top: calc(42 * var(--u));
+  width: calc(258 * var(--u));
+  font-size: calc(40 * var(--u));
+  font-style: normal;
+  line-height: 1.05;
+}
+
+.app-band-link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(16 * var(--u));
+  min-height: 44px;
+}
+
+.app-band-link span {
+  text-decoration: underline;
+  text-decoration-thickness: max(1px, calc(1.5 * var(--u)));
+  text-underline-offset: .14em;
+}
+
+.app-band-link:is(:hover, :focus-visible) span {
+  text-decoration-thickness: max(2px, calc(3 * var(--u)));
+}
+
+.app-band-icon {
+  flex: none;
+  width: calc(84 * var(--u));
+  height: auto;
+  border-radius: 22%;
+}
+
+.app-band .band-text {
+  top: calc(33 * var(--u));
+  width: calc(750 * var(--u));
+}
+
+.nb {
+  white-space: nowrap;
+}
+
+.email,
+.policy-lead a,
+.policy-text a,
+.colophon a {
+  text-decoration: underline;
+  text-decoration-thickness: calc(1.5 * var(--u));
+  text-underline-offset: calc(5 * var(--u));
+  transition: text-decoration-thickness .15s ease-out;
+}
+
+.email:hover,
+.policy-lead a:hover,
+.policy-text a:hover,
+.colophon a:hover {
+  text-decoration-thickness: calc(3 * var(--u));
+}
+
+.colophon {
+  position: relative;
+  height: calc(96 * var(--u));
+}
+
+.colophon p {
+  position: absolute;
+  left: calc(146 * var(--u));
+  top: calc(50 * var(--u));
+  transform: translateY(-50%);
+  font-size: max(14px, calc(20 * var(--u)));
+  line-height: 1.3;
+}
+
+.planet-limb {
+  right: 0;
+  bottom: 0;
+  width: calc(336 * var(--u));
+  height: calc(112 * var(--u));
+}
+
+/* Wider than the 2048px cap: ground continues around the sheet, right bleed fades. */
+@media (min-width: 2049px) {
+  .page {
+    /* 512u at the cap = 2048 * 512 / 1536; 2048 is 3 tiles, so centring lines tiles up with the sheet's */
+    background: var(--ink) url("plates/sky-texture-black.png") repeat center top / calc(2048px * 512 / 1536);
+  }
+
+  .sheet {
+    mask-image: linear-gradient(to right, #000 96%, transparent);
+  }
+}
+
+/* Engraved plates: luminance mask applied twice (intersected ≈ luminance²)
+   so the mid-grey fill drops out and only the bright line work stays. */
+.clouds,
+.galaxy,
+.planet-limb {
+  mask-mode: luminance;
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-composite: intersect;
+  filter: grayscale(1);
+}
+
+.clouds { mask-image: url("plates/clouds.png"), url("plates/clouds.png"); }
+/* galaxy: luminance mask plus a flat ~33% floor so the faint outer arms keep
+   their footprint; greyed and toned down so the core is not a white blob */
+.galaxy {
+  mask-image: url("plates/galaxy.png"), linear-gradient(#fff5, #fff5);
+  mask-composite: add;
+  filter: grayscale(1) brightness(.85) contrast(.85);
+}
+.planet-limb { mask-image: url("plates/planet-limb.png"), url("plates/planet-limb.png"); }
+
+/* ================= portrait plate (≤1059px) =================
+   390-unit artboard; text flows in a centred column, the figure keeps its
+   internal coordinates and is scaled as a unit via its own --u. */
+@media (max-width: 1059px) {
+  .sheet {
+    --u: calc(min(100cqw, 520px) / 390);
+    /* column: max 520px, centred, 32u inset both sides (right ≥ 20px).
+       cqw (page width = sheet width here) keeps these right in any context. */
+    --pad-l: calc(max(0px, (100cqw - 520px) / 2) + 32 * var(--u));
+    --pad-r: calc(max(0px, (100cqw - 520px) / 2) + max(20px, 32 * var(--u)));
+    background-size: calc(390 * var(--u));
+    --k: 0.62; /* figure scale relative to the sheet unit */
+  }
+
+  /* axis: spine at 12u, ticks only */
+  .axis {
+    --major: calc(48 * var(--u));
+    width: calc(24 * var(--u));
+    background:
+      linear-gradient(var(--chalk), var(--chalk)) calc(11.5 * var(--u)) 0 / var(--hair) 100% no-repeat,
+      repeating-linear-gradient(var(--chalk) 0 var(--hair), transparent 0 var(--major))
+        calc(5 * var(--u)) 0 / calc(14 * var(--u)) 100% no-repeat,
+      repeating-linear-gradient(var(--chalk) 0 var(--hair), transparent 0 calc(var(--major) / 3))
+        calc(8 * var(--u)) 0 / calc(7 * var(--u)) 100% no-repeat;
+  }
+
+  .axis-label,
+  .axis-ring {
+    display: none;
+  }
+
+  /* shared: section rules start at the spine, rings sit on the spine */
+  .masthead::after,
+  .band::before,
+  .colophon::before,
+  .policy-section::before {
+    left: calc(12 * var(--u));
+  }
+
+  .masthead::before,
+  .band::after,
+  .colophon::after,
+  .policy-section::after {
+    content: "";
+    position: absolute;
+    left: calc(5 * var(--u));
+    top: calc(-3 * var(--u));
+    box-sizing: border-box;
+    width: calc(14 * var(--u));
+    height: calc(14 * var(--u));
+    border: calc(1.5 * var(--u)) solid var(--chalk);
+    border-radius: 50%;
+    background: var(--ink);
+    opacity: 1;
+    z-index: 1;
+  }
+
+  /* masthead: wordmark line, nav line, rule */
+  .masthead {
+    position: relative;
+    height: auto;
+    padding: calc(10 * var(--u)) var(--pad-r) calc(2 * var(--u)) var(--pad-l);
+  }
+
+  .masthead::after {
+    top: auto;
+    bottom: calc(-1 * var(--u));
+  }
+
+  .masthead::before {
+    top: auto;
+    bottom: calc(-7 * var(--u));
+  }
+
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(10 * var(--u));
+  }
+
+  .star-mark {
+    position: static;
+  }
+
+  .wordmark-text {
+    position: relative; /* in flow; anchors its underline */
+    left: auto;
+    top: auto;
+  }
+
+  .star-mark {
+    width: calc(26 * var(--u));
+    height: calc(24 * var(--u));
+  }
+
+  .wordmark-text {
+    font-size: calc(28 * var(--u));
+  }
+
+  .nav {
+    display: flex;
+    gap: calc(28 * var(--u));
+    margin-top: calc(2 * var(--u));
+  }
+
+  .nav a {
+    position: relative; /* in flow; anchors its underline */
+    left: auto;
+    top: auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: max(16px, calc(18 * var(--u)));
+  }
+
+  /* chart: flow stack */
+  .chart {
+    height: auto;
+    padding: 0 var(--pad-r) calc(10 * var(--u)) var(--pad-l);
+  }
+
+  .measure,
+  .app-byline,
+  .app-title,
+  .description,
+  .status,
+  .cta,
+  .horizon {
+    position: relative;
+    left: auto;
+    top: auto;
+  }
+
+  /* figure scaled as a unit: --k of the sheet unit */
+  .measure {
+    --u: calc(min(100cqw, 520px) / 390 * var(--k));
+    margin: calc(52 * var(--u)) 0 calc(86 * var(--u)) calc(14 * var(--u)); /* 86 = 48 + the grades line under the caption */
+  }
+
+  /* grades: one line under the caption, at the caption's size, centred on the card */
+  .readout--grade {
+    left: calc(216 * var(--u));
+    top: calc(588 * var(--u));
+    width: auto;
+    transform: translateX(-50%);
+    font-size: calc(27 * var(--u));
+    line-height: calc(36 * var(--u));
+  }
+
+  .readout--grade :is(.grade-label, .grade) {
+    display: inline;
+  }
+
+  .grade-label::after {
+    content: ":";
+  }
+
+  .grade + .grade::before {
+    content: "· ";
+    content: "· " / ""; /* decorative: not read out where alt text is supported */
+  }
+
+  /* rings centred on the crosshair: figure crosshair sits at
+     (pad-l + (14 + 210.5)·k·u, 267.5·k·u) (its 52-unit top margin collapses through the
+     chart's top, so it is not counted); svg drawn at 0.6 scale, its centre (319.5, 353.5)
+     lands at (191.7u, 212.1u) */
+  .chart-rings {
+    left: calc(var(--pad-l) + (224.5 * var(--k) - 191.7) * var(--u));
+    top: calc((267.5 * var(--k) - 212.1) * var(--u));
+    width: calc(864 * var(--u));
+    height: calc(409.2 * var(--u));
+  }
+
+  .app-title {
+    width: auto;
+    margin-top: calc(20 * var(--u)); /* collapses with the figure's bottom margin */
+    font-size: calc(46 * var(--u));
+    line-height: 1.04;
+  }
+
+  .description,
+  .app-byline {
+    width: auto;
+    margin-top: calc(10 * var(--u));
+    font-size: max(16px, calc(17 * var(--u)));
+    line-height: 1.45;
+    letter-spacing: -0.005em;
+  }
+
+  /* the credit line sits close under the title and clear of the description */
+  .app-byline {
+    margin-top: calc(6 * var(--u));
+    font-size: max(16px, calc(14 * var(--u)));
+    letter-spacing: 0;
+  }
+
+  .app-byline + .description {
+    margin-top: calc(12 * var(--u));
+  }
+
+  .status {
+    margin-top: calc(14 * var(--u));
+    padding-left: calc(32 * var(--u));
+    font-size: max(17px, calc(19 * var(--u)));
+    line-height: 1.4;
+    white-space: normal;
+  }
+
+  .status-ring {
+    left: 0;
+    top: 50%;
+    --rw: calc(2 * var(--u));
+    width: calc(21 * var(--u));
+    height: calc(21 * var(--u));
+    transform: translateY(-50%);
+  }
+
+  .cta {
+    width: fit-content;
+    height: auto;
+    min-height: max(48px, calc(50 * var(--u)));
+    margin-top: calc(16 * var(--u));
+    padding: 0 calc(26 * var(--u)) calc(3 * var(--u));
+    border-width: calc(2.5 * var(--u));
+    border-radius: calc(10 * var(--u));
+    font-size: calc(20 * var(--u));
+  }
+
+  .cta::before,
+  .cta::after {
+    inset: calc(-2.5 * var(--u));
+  }
+
+  .horizon {
+    display: block;
+    width: calc(100cqw - 12 * var(--u));
+    height: auto;
+    aspect-ratio: 1440 / 100;
+    margin: calc(28 * var(--u)) 0 0 calc(12 * var(--u) - var(--pad-l));
+  }
+
+  .horizon-labels {
+    display: none;
+  }
+
+  /* bands: heading on its own line, text beneath, no divider */
+  .band {
+    height: auto;
+    padding: calc(26 * var(--u)) var(--pad-r) calc(30 * var(--u)) var(--pad-l);
+  }
+
+  #about {
+    padding-bottom: calc(64 * var(--u));
+  }
+
+  .band-heading,
+  .band-text,
+  .colophon p {
+    position: static;
+    width: auto;
+    transform: none;
+  }
+
+  .band-heading {
+    font-size: calc(40 * var(--u));
+    line-height: 1.15;
+  }
+
+  .band-text {
+    margin-top: calc(8 * var(--u));
+    font-size: max(16px, calc(17 * var(--u)));
+    line-height: 1.45;
+    letter-spacing: -0.005em;
+  }
+
+  .app-band .band-heading {
+    width: auto;
+    /* The constellation above the band occupies its upper-right corner. */
+    padding-right: calc(68 * var(--u));
+    font-size: max(27px, calc(32 * var(--u)));
+  }
+
+  .app-band-icon {
+    width: calc(64 * var(--u));
+  }
+
+  .app-band .band-text {
+    top: auto;
+    width: auto;
+    margin-top: calc(14 * var(--u));
+  }
+
+  .email {
+    overflow-wrap: anywhere;
+  }
+
+  .colophon {
+    height: auto;
+    padding: calc(22 * var(--u)) var(--pad-r) calc(26 * var(--u)) var(--pad-l);
+  }
+
+  .colophon p {
+    font-size: max(14px, calc(14 * var(--u)));
+    text-wrap: balance;
+  }
+
+  /* plates: smaller, clear of body text */
+  .constellation-a {
+    left: auto;
+    right: calc(8 * var(--u));
+    top: 0;
+    width: calc(88 * var(--u));
+    height: calc(43 * var(--u));
+  }
+
+  /* beside the title's second line ("Expectations"), above the description */
+  .galaxy {
+    top: calc(435 * var(--u));
+    width: calc(68 * var(--u));
+    height: calc(47 * var(--u));
+  }
+
+  .clouds {
+    top: auto;
+    bottom: calc(24 * var(--u));
+    width: calc(96 * var(--u));
+    height: calc(128 * var(--u));
+  }
+
+  /* sits in About's free top-right corner (top: 100% of #apps) */
+  .constellation-b {
+    left: auto;
+    right: calc(24 * var(--u));
+    top: calc(100% + 10 * var(--u));
+    width: calc(56 * var(--u));
+    height: calc(59.5 * var(--u));
+  }
+
+  .planet-limb {
+    width: calc(168 * var(--u));
+    height: calc(56 * var(--u));
+  }
+}
+
+/* portrait plate, wider phones / small tablets: nav on the wordmark's line */
+@media (min-width: 560px) and (max-width: 1059px) {
+  .masthead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(16 * var(--u));
+    padding-right: max(20px, calc((100cqw - 520px) / 2));
+  }
+
+  .masthead-title {
+    display: flex; /* the link stays a flex item, as before the heading wrapped it */
+  }
+
+  .wordmark-text {
+    font-size: calc(22 * var(--u));
+  }
+
+  .star-mark {
+    width: calc(22 * var(--u));
+    height: calc(20 * var(--u));
+  }
+
+  .nav {
+    margin-top: 0;
+    gap: calc(12 * var(--u)); /* 16u until "Apps" widened the row past the column */
+  }
+
+  .nav a {
+    font-size: 20px;
+  }
+}
+
+/* portrait plate: hold stars out from under the copy, as a printed chart does
+   under its labels — a feathered ground wash behind each text block.
+   One stacking context (as on the policy pages): every wash (z-index -1)
+   paints above the texture and below all lettering, so no block's wash
+   dims the heading above it. */
+@media (max-width: 1059px) {
+  .sheet {
+    isolation: isolate;
+  }
+
+  /* reference rings stay held back too: same layer, earlier in source, so washes cover them */
+  .chart-rings {
+    z-index: -1;
+  }
+
+  .app-byline,
+  .app-title,
+  .description,
+  .status,
+  .band-text,
+  .colophon p {
+    position: relative;
+    left: auto;
+    top: auto;
+  }
+
+  .app-byline::before,
+  .app-title::before,
+  .description::before,
+  .status::before,
+  .band-text::before,
+  .colophon p::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -4px -12px;
+    border-radius: 24px;
+    background: var(--ground);
+    opacity: .72;
+    filter: blur(14px);
+    pointer-events: none;
+  }
+}
+
+/* ================= policy pages (privacy.html, support.html, 404.html) =================
+   The band pattern stretched to prose: sections flow at auto height, each
+   draws its own rule (shared .band::before rule above) and its own ring, so
+   rings stay on the spine whatever the section heights. Reference prose is
+   upright (recorded extension); labels stay italic. No divider. */
+/* one stacking context: every wash (z-index -1) paints above the sheet's
+   texture and below all lettering, ticks, rules and rings */
+.sheet--policy {
+  isolation: isolate;
+  /* a short sheet (the 404) still fills the window, colophon at the foot */
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.sheet--policy main {
+  flex: 1;
+}
+
+.policy-head {
+  position: relative;
+  padding: calc(160 * var(--u)) 0 calc(88 * var(--u)) calc(146 * var(--u));
+}
+
+.policy-title {
+  font-size: calc(72 * var(--u));
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.policy-meta-date {
+  white-space: nowrap;
+}
+
+.policy-meta {
+  margin-top: calc(12 * var(--u));
+  font-size: max(17px, calc(28.5 * var(--u)));
+  font-style: italic;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.policy-lead,
+.policy-text {
+  position: relative;
+  /* 700u on the plate; 31.8em keeps ~70ch once the font floors at 17px,
+     capped 40u short of the sheet's right edge */
+  width: min(max(calc(700 * var(--u)), 31.8em), calc(100cqw - 504 * var(--u)));
+  font-size: max(17px, calc(22 * var(--u)));
+  line-height: 1.5;
+}
+
+.policy-lead,
+.policy-text p,
+.policy-text li {
+  text-wrap: pretty;
+}
+
+/* lead lines up with section text at x464 */
+.policy-lead {
+  margin: calc(56 * var(--u)) 0 0 calc(318 * var(--u));
+}
+
+.policy-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: calc(318 * var(--u)) auto;
+  align-items: start;
+  padding: calc(40 * var(--u)) 0 calc(64 * var(--u)) calc(146 * var(--u));
+  scroll-margin-top: calc(16 * var(--u));
+}
+
+.policy-section h2 {
+  font-size: calc(40 * var(--u));
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.15;
+  /* fits the 318u label column with a 22u gap; longer labels break onto two balanced lines */
+  max-width: calc(296 * var(--u));
+  text-wrap: balance;
+}
+
+.policy-text p + p,
+.policy-text ul + p {
+  margin-top: .6em;
+}
+
+.policy-text ul {
+  margin: .4em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.policy-text li {
+  position: relative;
+  padding-left: 1.5em;
+}
+
+.policy-text li + li {
+  margin-top: .2em;
+}
+
+/* plotted mark: small open chalk ring */
+.policy-text li::before {
+  content: "";
+  position: absolute;
+  left: .36em;
+  top: .68em;
+  box-sizing: border-box;
+  width: .34em;
+  height: .34em;
+  border: .065em solid var(--chalk);
+  border-radius: 50%;
+}
+
+/* held-back stars at every width: feathered ground-ink wash behind the prose */
+.policy-lead::before,
+.policy-text::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -8px -20px;
+  border-radius: 40px;
+  background: var(--ground);
+  opacity: .66;
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+@media (min-width: 1060px) {
+  .policy-section::after,
+  .sheet--policy .colophon::after {
+    content: "";
+    position: absolute;
+    left: calc(67 * var(--u));
+    top: calc(-5 * var(--u));
+    box-sizing: border-box;
+    width: calc(18 * var(--u));
+    height: calc(18 * var(--u));
+    border: calc(2 * var(--u)) solid var(--chalk);
+    border-radius: 50%;
+    background: var(--ink);
+  }
+}
+
+/* colophon link: 44px hit area on touch without moving the line */
+.colophon a[aria-current="page"] {
+  text-decoration: none;
+}
+
+@media (pointer: coarse) {
+  .colophon a {
+    padding: 14px 4px; /* side pad < half the " · " gap, so adjacent links' hit areas don't overlap */
+    margin: 0 -4px;
+  }
+}
+
+@media (max-width: 1059px) {
+  .policy-head {
+    padding: calc(40 * var(--u)) var(--pad-r) calc(40 * var(--u)) var(--pad-l);
+  }
+
+  .policy-title {
+    font-size: calc(42 * var(--u));
+  }
+
+  .policy-meta-sep {
+    display: none;
+  }
+
+  .policy-meta-date {
+    display: block;
+  }
+
+  .policy-meta {
+    margin-top: calc(6 * var(--u));
+    font-size: max(16px, calc(17 * var(--u)));
+    letter-spacing: -0.005em;
+  }
+
+  .policy-lead,
+  .policy-text {
+    width: auto;
+    font-size: max(16px, calc(17 * var(--u)));
+  }
+
+  .policy-lead {
+    margin: calc(20 * var(--u)) 0 0;
+  }
+
+  .policy-section {
+    display: block;
+    padding: calc(26 * var(--u)) var(--pad-r) calc(40 * var(--u)) var(--pad-l);
+  }
+
+  .policy-section h2 {
+    max-width: none;
+    font-size: calc(30 * var(--u));
+  }
+
+  .policy-text {
+    margin-top: calc(10 * var(--u));
+  }
+
+  .policy-text a {
+    overflow-wrap: anywhere;
+  }
+
+  .sheet--policy .constellation-a {
+    display: none;
+  }
+
+  /* portrait wash: also behind title, date line and labels; homepage side inset */
+  .policy-title,
+  .policy-meta,
+  .policy-section h2 {
+    position: relative;
+  }
+
+  .policy-title::before,
+  .policy-meta::before,
+  .policy-section h2::before,
+  .policy-lead::before,
+  .policy-text::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -8px -12px;
+    border-radius: 40px;
+    background: var(--ground);
+    opacity: .66;
+    filter: blur(18px);
+    pointer-events: none;
+  }
+}
+
+/* ================= tablet plate (561–1059px) =================
+   The portrait pattern re-set on a wider, 640-unit artboard so nothing is a
+   magnified phone: --u runs 0.88–1.65px and type lands between the phone and
+   landscape sizes. Single column to 640px (two columns cannot hold the title at
+   40px there); from 641px the hero sets the figure left and the copy right. */
+@media (min-width: 561px) and (max-width: 1059px) {
+  .sheet {
+    --u: calc(100cqw / 640);
+    --pad-l: calc(32 * var(--u));
+    --pad-r: calc(28 * var(--u));
+    --k: .7;
+    background-size: calc(320 * var(--u));
+  }
+
+  /* a tablet window is taller than the homepage: fill it, colophon at the foot (as the reference sheets do) */
+  .sheet:not(.sheet--policy) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+
+  .sheet:not(.sheet--policy) main {
+    flex: 1;
+  }
+
+  .measure {
+    --u: calc(100cqw / 640 * var(--k));
+  }
+
+  .masthead {
+    padding-right: var(--pad-r);
+  }
+
+  .nav {
+    gap: calc(24 * var(--u));
+  }
+
+  /* floors: a zoomed desktop window lands on this plate, and a pixel floor is what grows with zoom (the landscape plate cannot) */
+  .nav a {
+    font-size: max(19px, calc(15 * var(--u)));
+  }
+
+  @media (pointer: coarse) {
+    .wordmark {
+      min-height: 44px; /* the masthead is already 44px tall; nothing moves */
+    }
+  }
+
+  /* rings scaled with the figure (k), centred on its crosshair (210.5, 267.5);
+     the rings' centre sits at (319.5, 353.5) of their 1440 x 682 box. The figure's
+     52-unit top margin collapses through the chart's top, so it is not counted. */
+  .chart-rings {
+    left: calc(var(--pad-l) + (14 + 210.5 - 319.5) * var(--k) * var(--u));
+    top: calc((267.5 - 353.5) * var(--k) * var(--u));
+    width: calc(1440 * var(--k) * var(--u));
+    height: calc(682 * var(--k) * var(--u));
+  }
+
+  .app-title {
+    font-size: max(40px, calc(38.5 * var(--u)));
+  }
+
+  .description,
+  .band-text {
+    font-size: max(19px, calc(14 * var(--u)));
+    text-wrap: pretty;
+  }
+
+  .app-byline {
+    font-size: max(16px, calc(11 * var(--u)));
+  }
+
+  .status {
+    padding-left: calc(28 * var(--u));
+    font-size: max(20px, calc(15.5 * var(--u)));
+  }
+
+  .status-ring {
+    width: calc(18 * var(--u));
+    height: calc(18 * var(--u));
+  }
+
+  .cta {
+    min-height: max(48px, calc(46 * var(--u)));
+    padding: 0 calc(22 * var(--u)) calc(3 * var(--u));
+    font-size: max(20px, calc(16 * var(--u)));
+  }
+
+  /* plates in the open sky right of the figure, as on the landscape plate */
+  .constellation-a {
+    top: calc(16 * var(--u));
+  }
+
+  .galaxy {
+    top: calc(210 * var(--u));
+    right: calc(40 * var(--u));
+  }
+
+  .constellation-b {
+    top: calc(330 * var(--u));
+  }
+
+  /* bands: heading | text, as on the landscape plate (no divider: the ring holds
+     ::after); text held to the landscape measure, leaving the right of the band open */
+  .band {
+    display: grid;
+    grid-template-columns: calc(140 * var(--u)) minmax(0, 1fr);
+    align-items: baseline;
+  }
+
+  .band-heading {
+    font-size: calc(32 * var(--u));
+  }
+
+  .band-text {
+    max-width: 21em;
+    margin-top: 0;
+  }
+
+  .app-band {
+    grid-template-columns: calc(215 * var(--u)) minmax(0, 1fr);
+    align-items: center;
+    column-gap: calc(20 * var(--u));
+  }
+
+  .app-band .band-heading {
+    padding-right: 0;
+  }
+
+  .app-band .band-text {
+    margin-top: 0;
+  }
+
+  .colophon p {
+    font-size: max(14px, calc(11 * var(--u)));
+  }
+
+  /* reference pages: label over prose, prose held to about 70 characters */
+  .policy-title {
+    font-size: calc(36 * var(--u));
+  }
+
+  .policy-meta {
+    font-size: max(16px, calc(14 * var(--u)));
+  }
+
+  .policy-lead,
+  .policy-text {
+    max-width: 32em;
+    font-size: max(17px, calc(14 * var(--u)));
+  }
+
+  .policy-section h2 {
+    font-size: calc(24 * var(--u));
+  }
+
+  .sheet--policy .constellation-a {
+    display: block;
+    left: auto;
+    right: calc(8 * var(--u));
+    top: calc(16 * var(--u));
+    width: calc(88 * var(--u));
+    height: calc(43 * var(--u));
+  }
+}
+
+/* tablet, two columns: the figure left, the copy right, its title's cap line on the
+   card's top edge (figure units: margin 60 + card top 33.5; the cap sits .155em into
+   the title's line box) */
+@media (min-width: 641px) and (max-width: 1059px) {
+  .sheet {
+    --k: .55;
+  }
+
+  .chart {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: repeat(5, auto) 1fr auto;
+    align-items: start;
+    padding-top: calc(44 * var(--u)); /* room above the title for the two constellations */
+  }
+
+  /* plates: the constellations above the title, the galaxy right of the button, the
+     clouds in About's open right side (top: 100% of #apps) */
+  .constellation-b {
+    top: calc(16 * var(--u));
+    left: calc(400 * var(--u));
+    right: auto;
+    width: calc(40 * var(--u));
+    height: calc(42.5 * var(--u));
+  }
+
+  .galaxy {
+    top: auto;
+    bottom: calc(62 * var(--u));
+    right: 0;
+  }
+
+  .clouds {
+    top: calc(100% + 6 * var(--u));
+    bottom: auto;
+    width: calc(72 * var(--u));
+    height: calc(96 * var(--u));
+  }
+
+  .app-band .band-text {
+    margin-right: calc(64 * var(--u));
+  }
+
+  /* right margin: the L/R readout (92 figure units past the box) and a 20u gutter; bottom margin: the grades line under the caption */
+  .measure {
+    grid-area: 1 / 1 / 7 / 2;
+    margin: calc(60 * var(--u)) calc(92 * var(--u) + 20 * var(--u) / var(--k)) calc(38 * var(--u)) 0;
+  }
+
+  .app-title,
+  .app-byline,
+  .description,
+  .status,
+  .cta {
+    grid-column: 2;
+  }
+
+  .app-title {
+    margin-top: calc(93.5 * var(--k) * var(--u) - .155em);
+  }
+
+  .cta {
+    justify-self: start;
+  }
+
+  .horizon {
+    grid-area: 7 / 1 / 8 / 3;
+  }
+
+  .chart-rings {
+    left: calc(var(--pad-l) + (210.5 - 319.5) * var(--k) * var(--u));
+    top: calc(44 * var(--u) + (60 + 267.5 - 353.5) * var(--k) * var(--u));
+  }
+}
+
+/* ================= motion: continuity and scroll ================= */
+
+/* page to page (@view-transition at the top): one quick cross-fade of the
+   whole page. Nothing is named: the masthead is identical on every page, so
+   at the top the cross-fade leaves it still; a named masthead or spine would
+   pop in or jump when the old page was scrolled. */
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: .22s;
+}
+
+/* homepage: each band's opening rule is ruled out from the spine as the band
+   comes up, finishing as the band comes wholly into view. Bands already in view at load are drawn (site.js adds .is-ruled). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sheet:not(.sheet--policy) :is(.band, .colophon) {
+      view-timeline: --band block;
+    }
+
+    .sheet:not(.sheet--policy) :is(.band, .colophon):not(.is-ruled)::before {
+      transform-origin: left;
+      animation: rule-out linear both;
+      animation-timeline: --band;
+      animation-range: entry 0% entry 100%;
+    }
+
+    /* the last two cannot climb a third of the way up before the page ends:
+       each finishes as it is fully in view, so it is drawn at the bottom */
+    .sheet:not(.sheet--policy) #contact:not(.is-ruled)::before {
+      animation-range: entry 0% entry 100%;
+    }
+
+    .sheet:not(.sheet--policy) .colophon:not(.is-ruled)::before {
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}
+
+@keyframes rule-out {
+  from { transform: scaleX(0); }
+}
+
+/* reading mark: a control-blue tick with an arrowhead on the spine, carried from
+   just under the masthead rule (scroll 0) to the foot of the sheet (scroll 1).
+   The box spans the whole travel and never moves (no overflow, no extra
+   scroll height); the clip-path carries the mark down it. A measurement of the
+   visitor's own position, so it stays under reduced motion. With no scroll
+   range the timeline is inactive and the mark rests at the top. */
+@supports (animation-timeline: scroll()) {
+  .axis::after {
+    --mark-top: calc(80 * var(--u)); /* centre at scroll 0 */
+    --mark-end: calc(20 * var(--u)); /* centre at scroll 1, up from the foot */
+    --mark-h: calc(10 * var(--u)); /* arrowhead height */
+    --mark-line: calc(19 * var(--u)); /* line length; the arrowhead takes the rest */
+    --mark-weight: calc(2.5 * var(--u)); /* guide line weight */
+    content: "";
+    position: absolute;
+    left: calc(62 * var(--u));
+    width: calc(30 * var(--u));
+    top: calc(var(--mark-top) - var(--mark-h) / 2);
+    bottom: calc(var(--mark-end) - var(--mark-h) / 2);
+    background: var(--control);
+    clip-path: polygon(
+      0 calc(var(--mark-y) + var(--mark-h) / 2 - var(--mark-weight) / 2),
+      var(--mark-line) calc(var(--mark-y) + var(--mark-h) / 2 - var(--mark-weight) / 2),
+      var(--mark-line) var(--mark-y),
+      100% calc(var(--mark-y) + var(--mark-h) / 2),
+      var(--mark-line) calc(var(--mark-y) + var(--mark-h)),
+      var(--mark-line) calc(var(--mark-y) + var(--mark-h) / 2 + var(--mark-weight) / 2),
+      0 calc(var(--mark-y) + var(--mark-h) / 2 + var(--mark-weight) / 2)
+    );
+    animation: read-down linear both;
+    animation-timeline: scroll(root block);
+  }
+
+  @media (max-width: 1059px) {
+    .axis::after {
+      --mark-top: calc(59 * var(--u) + 44px); /* under the masthead rule and its ring */
+      --mark-end: calc(12 * var(--u));
+      --mark-h: calc(7 * var(--u));
+      --mark-line: calc(11.5 * var(--u));
+      --mark-weight: calc(2 * var(--u));
+      left: calc(3 * var(--u));
+      width: calc(19 * var(--u));
+    }
+  }
+
+  @media (min-width: 560px) and (max-width: 1059px) {
+    .axis::after {
+      --mark-top: calc(25 * var(--u) + 44px);
+    }
+  }
+}
+
+/* top of the mark inside its box; registered so it interpolates */
+@property --mark-y {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes read-down {
+  to { --mark-y: calc(100% - var(--mark-h)); }
+}
+
+/* ================= motion: the sky is alive, the instrument answers =================
+   The homepage plate assembles itself once per load and ends in the reading; afterwards the
+   sky keeps moving quietly (rings turn, stars twinkle, the odd meteor, the cloud drifts) and
+   whatever the pointer or the scroll touches answers. The masthead never animates: it is the
+   anchor across pages. Only transform, translate, scale, opacity and clip-path move, plus the
+   glint's gradient position. All of it is gated on no-preference; site.js and sky.js check
+   the same query. Entrances fill backwards only, so the page is whole without them. */
+
+/* chart rings: the clip box (.chart-rings) stays put; inside it a square disc, 2336 units
+   across (the clip box's farthest corner is 1168 from the card's centre), turns on its own
+   layer about the centre. Same scale as before: 1 viewBox unit = 1u. The pointer shift goes on
+   a wrapper: on the svg itself, next to the turning transform, it would not composite. */
+.chart-rings-drift {
+  position: absolute;
+  inset: 0;
+}
+
+.chart-rings-turn {
+  position: absolute;
+  display: block;
+  left: -58.9236%; /* (319.5 - 1168) / 1440 */
+  top: -119.4282%; /* (353.5 - 1168) / 682 */
+  width: 162.2222%; /* 2336 / 1440 */
+  height: auto;
+}
+
+/* light on the card, masked layer by layer to the card's own alpha (its rounded corners; no
+   mask on the wrapper, which would isolate the blends). Chalk layers screen over the dark art
+   window; the card-ink edges carry the band across the pale paper, where chalk cannot show.
+   .card-glint::before is the light under a fine pointer (--mx/--my, site.js; chalk only: a card-ink
+   ring there read as a grey smudge on the pale text box); the ::after layers are the band at
+   --gx, which rests off the face (-30%) and is moved only by the timed sweep (site.js). */
+@property --gx {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: -30%;
+}
+
+.card-glint,
+.card-glint-edge {
+  position: absolute;
+  pointer-events: none;
+}
+
+.card-glint {
+  left: calc(39.5 * var(--u));
+  top: calc(33.5 * var(--u));
+  width: calc(344 * var(--u));
+  height: calc(490 * var(--u));
+}
+
+.card-glint-edge {
+  inset: 0;
+}
+
+.card-glint::before,
+.card-glint::after,
+.card-glint-edge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mask: url("plates/sample-card.png") 0 0 / 100% 100% no-repeat;
+}
+
+.card-glint::before,
+.card-glint::after {
+  mix-blend-mode: screen;
+}
+
+.card-glint::before {
+  opacity: 0;
+  transition: opacity .5s cubic-bezier(.16, 1, .3, 1);
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--chalk) 95%, transparent), color-mix(in srgb, var(--chalk) 45%, transparent) 9%, transparent 24%);
+}
+
+.card-glint::after {
+  background: linear-gradient(105deg, transparent calc(var(--gx) - 6%), color-mix(in srgb, var(--chalk) 95%, transparent) var(--gx), transparent calc(var(--gx) + 6%));
+}
+
+.card-glint-edge::after {
+  background: linear-gradient(105deg,
+    transparent calc(var(--gx) - 10%), color-mix(in srgb, var(--card-ink) 30%, transparent) calc(var(--gx) - 7%), transparent calc(var(--gx) - 4.5%),
+    transparent calc(var(--gx) + 4.5%), color-mix(in srgb, var(--card-ink) 30%, transparent) calc(var(--gx) + 7%), transparent calc(var(--gx) + 10%));
+}
+
+/* the sky (built by sky.js): a clipped layer under everything on the sheet */
+.sky,
+.sky-drift {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sky {
+  contain: strict; /* clips, and nothing in it can add scroll width or height */
+}
+
+/* a small four-point star, the peak brightness in its fill */
+.sky-star {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  background: color-mix(in srgb, var(--chalk) calc(var(--o) * 100%), transparent);
+  clip-path: polygon(50% 0, 56% 44%, 100% 50%, 56% 56%, 50% 100%, 44% 56%, 0 50%, 44% 44%);
+}
+
+/* a thin chalk streak, head at the right end; sky.js turns it and sends it along */
+.meteor {
+  position: absolute;
+  height: max(1.5px, calc(2 * var(--u)));
+  margin-top: calc(max(1.5px, calc(2 * var(--u))) / -2);
+  border-radius: 1px;
+  background: linear-gradient(to right, transparent, color-mix(in srgb, var(--chalk) 80%, transparent) 75%, var(--chalk));
+  transform-origin: 100% 50%;
+  opacity: 0;
+}
+
+/* the knobs' invitation: a control ring under each knob (index.html .knob-ring), shown by the ripple */
+.knob-ring {
+  position: absolute;
+  width: calc(7 * var(--u));
+  height: calc(7 * var(--u));
+  box-sizing: border-box;
+  border: max(1.5px, calc(2 * var(--u))) solid var(--control);
+  border-radius: 50%;
+  translate: -50% -50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* the status ring's ripple sits on this */
+.status-ring::after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--rw));
+  border: calc(var(--rw) * .6) solid var(--chalk);
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.guide--left { --nth: 0; }
+.guide--top { --nth: 1; }
+.guide--right { --nth: 2; }
+.guide--bottom { --nth: 3; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A. entrance, homepage, once per load (about 1.6s; the reading and the glint follow) */
+  .chart-rings-turn {
+    animation: rings-turn 150s linear infinite; /* B1: one turn in two and a half minutes, from the first frame */
+  }
+
+  /* the rings arrive near full chalk while they spread, then settle to their rest opacity (.42) */
+  .chart-rings {
+    animation: rings-glow 2.6s cubic-bezier(.45, 0, .2, 1) backwards;
+  }
+
+  .chart-rings-turn :is(circle, path) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ring-spread .8s cubic-bezier(.16, 1, .3, 1) calc(var(--n) * 90ms) backwards;
+  }
+
+  .sample-card {
+    animation: card-develop .5s cubic-bezier(.16, 1, .3, 1) backwards;
+  }
+
+  .app-title {
+    animation: rule-in .6s cubic-bezier(.16, 1, .3, 1) .12s backwards;
+  }
+
+  .app-byline { animation: fade-in .5s cubic-bezier(.16, 1, .3, 1) .2s backwards; }
+  .description { animation: fade-in .5s cubic-bezier(.16, 1, .3, 1) .27s backwards; }
+  .status { animation: fade-in .5s cubic-bezier(.16, 1, .3, 1) .34s backwards; }
+  .cta { animation: fade-in .5s cubic-bezier(.16, 1, .3, 1) .41s backwards; }
+
+  /* plates come out like stars at dusk */
+  .sheet:not(.sheet--policy) .constellation-a { animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) .3s backwards; }
+  .galaxy { animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) .55s backwards; }
+  .constellation-b { animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) 1.05s backwards; }
+
+  /* B5: the cloud drifts ±20u, 30s each way; the negative delay starts it at rest, already moving */
+  .clouds {
+    animation:
+      plate-dusk .8s cubic-bezier(.16, 1, .3, 1) .8s backwards,
+      cloud-drift 30s ease-in-out -15s infinite alternate;
+  }
+
+  /* B2: the sky fades in with the plates, then each star keeps its own time */
+  .sky { animation: fade-in 1.6s ease-out backwards; }
+
+  .sky-star {
+    animation: twinkle var(--t) ease-in-out var(--d) infinite alternate;
+  }
+
+  /* B4: a soft ripple off the coming-soon ring every 3s */
+  .status-ring::after {
+    animation: ripple 3s cubic-bezier(.16, 1, .3, 1) 1.4s infinite;
+  }
+
+  /* B5: until the visitor first takes or focuses a guide (site.js), a control ring ripples off
+     one knob at a time, left, top, right, bottom, then a pause: 1.2s each to 2.8x, 0.8s apart, 4.4s a round */
+  .measure.is-live:not(.is-handled) .guide:not(:hover) .knob-ring {
+    animation: knob-ripple 4.4s cubic-bezier(.25, .6, .4, 1) calc(2s + var(--nth) * .8s) infinite;
+  }
+}
+
+@keyframes rings-turn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rings-glow {
+  0%, 40% { opacity: .95; }
+}
+
+@keyframes ring-spread {
+  from { opacity: 0; scale: .6; }
+}
+
+/* .01, not 0: the card counts as painted from the first frame (LCP ignores opacity 0) */
+@keyframes card-develop {
+  from { opacity: .01; scale: .96; }
+}
+
+/* ruled in from the left; the open insets keep italic overhang and descenders whole */
+@keyframes rule-in {
+  from { clip-path: inset(-.3em 100% -.3em -.3em); }
+  to { clip-path: inset(-.3em -.3em -.3em -.3em); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+}
+
+@keyframes plate-dusk {
+  from { opacity: 0; scale: .98; }
+}
+
+@keyframes cloud-drift {
+  from { transform: translateX(calc(-20 * var(--u))); }
+  to { transform: translateX(calc(20 * var(--u))); }
+}
+
+@keyframes twinkle {
+  from { opacity: .06; scale: .4; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes ripple {
+  0% { opacity: .6; scale: 1; }
+  55%, 100% { opacity: 0; scale: 2.2; }
+}
+
+@keyframes knob-ripple {
+  0% { opacity: 1; scale: 1; }
+  12% { opacity: .85; }
+  27%, 100% { opacity: 0; scale: 2.8; }
+}
+
+/* C1/C3: pointer depth and the card under a light, fine pointers only. sky.js sets --px/--py
+   (−1…1 from the viewport centre) on each moving layer; plates shift by depth through `translate`,
+   which composes with their other transforms. site.js sets --tx/--ty/--mx/--my on the figure. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .chart-rings-drift { --depth: 3; }
+  .sky-drift { --depth: 5; }
+  .constellation-a,
+  .constellation-b { --depth: 14; }
+  /* the planet limb stays put: it sits flush on the band rule and the sheet edge, so any shift
+     shows its cut edges (it still rises on scroll) */
+  .clouds { --depth: 22; }
+  .galaxy { --depth: 30; }
+
+  /* portrait and tablet plates sit closer to the lettering and the masthead rule: depths held to
+     what each one's clearance allows with the pointer in a window corner. A plate nestled against
+     the copy at rest stays put, like the limb. */
+  @media (min-width: 641px) and (max-width: 1059px) {
+    .constellation-a,
+    .constellation-b { --depth: 7; }
+    .galaxy { --depth: 20; }
+  }
+
+  @media (max-width: 640px) {
+    .clouds { --depth: 0; }
+  }
+
+  @media (max-width: 560px) {
+    .galaxy { --depth: 0; }
+  }
+
+  :is(.chart-rings-drift, .sky-drift, .constellation-a, .constellation-b, .clouds, .galaxy) {
+    translate: calc(var(--px, 0) * var(--depth) * var(--u) * -1) calc(var(--py, 0) * var(--depth) * var(--u) * -1);
+    transition: translate .6s cubic-bezier(.16, 1, .3, 1);
+  }
+
+  /* the figure tilts toward the pointer (the side under it dips away), max 8°; the guides
+     and readouts tilt with it, so registration holds */
+  .measure {
+    transition: transform .5s cubic-bezier(.16, 1, .3, 1);
+  }
+
+  .measure.is-tilting {
+    transform: perspective(calc(1400 * var(--u))) rotateX(calc(var(--ty) * -8deg)) rotateY(calc(var(--tx) * 8deg));
+  }
+
+  .measure.is-tilting .card-glint::before {
+    opacity: 1;
+  }
+
+  /* a guide under the hand or focused: the figure settles flat in 120ms; a drag is flat at once,
+     so it tracks the pointer 1:1 */
+  .measure:has(.guide:is(:hover, :focus)) {
+    transform: none;
+    transition: transform .12s ease-out;
+  }
+
+  .measure:has(.guide.is-dragging) {
+    transition: none;
+  }
+
+  .measure:has(.guide:is(:hover, :focus, .is-dragging)) .card-glint::before {
+    opacity: 0;
+    transition: opacity .15s ease-out;
+  }
+}
+
+/* C2/C4/C5: scroll-linked, where scroll timelines exist. Sections already in view at load
+   are simply shown (.is-ruled: site.js on the homepage, sky.js on reference pages). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sheet:not(.sheet--policy) {
+      timeline-scope: --social, --about, --contact, --colophon;
+    }
+
+    .sheet:not(.sheet--policy) .chart { view-timeline: --hero block; }
+    .sheet:not(.sheet--policy) #social-medium { view-timeline: --band block, --social block; }
+    .sheet:not(.sheet--policy) #about { view-timeline: --band block, --about block; }
+    .sheet:not(.sheet--policy) #contact { view-timeline: --band block, --contact block; }
+    .sheet:not(.sheet--policy) .colophon { view-timeline: --band block, --colophon block; }
+
+    /* the far plates lag the text as the hero scrolls away (landscape only: on the portrait
+       plate they sit against the copy) */
+    @media (min-width: 1060px) {
+      .sheet:not(.sheet--policy) .constellation-a {
+        --lag: 36;
+        animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) .3s backwards, lag linear both;
+        animation-timeline: auto, --hero;
+        animation-range: normal, exit 0% exit 100%;
+      }
+
+      .sheet:not(.sheet--policy) .galaxy {
+        --lag: 64;
+        animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) .55s backwards, lag linear both;
+        animation-timeline: auto, --hero;
+        animation-range: normal, exit 0% exit 100%;
+      }
+
+      .sheet:not(.sheet--policy) .constellation-b {
+        --lag: 48;
+        animation: plate-dusk .8s cubic-bezier(.16, 1, .3, 1) 1.05s backwards, lag linear both;
+        animation-timeline: auto, --hero;
+        animation-range: normal, exit 0% exit 100%;
+      }
+    }
+
+    /* the planet limb rises into About as it enters */
+    .sheet:not(.sheet--policy) .band:not(.is-ruled) .planet-limb {
+      animation: limb-rise linear both;
+      animation-timeline: --band;
+      animation-range: entry 0% entry 100%;
+    }
+
+    /* each band: its spine ring plots in, the heading is ruled in, then the text fades in, all
+       finished by the time the band is wholly in view (entry 100%), so a stopped scroll never
+       leaves half a word or dim copy on screen */
+    .sheet:not(.sheet--policy) .band:not(.is-ruled) .band-heading {
+      animation: rule-in linear both;
+      animation-timeline: --band;
+      animation-range: entry 0% entry 60%;
+    }
+
+    .sheet:not(.sheet--policy) .band:not(.is-ruled) .band-text {
+      animation: fade-in linear both;
+      animation-timeline: --band;
+      animation-range: entry 35% entry 100%;
+    }
+
+    .sheet:has(#social-medium:not(.is-ruled)) .axis-ring--social {
+      animation: ring-plot linear both;
+      animation-timeline: --social;
+      animation-range: entry 0% entry 70%;
+    }
+
+    .sheet:has(#about:not(.is-ruled)) .axis-ring--about {
+      animation: ring-plot linear both;
+      animation-timeline: --about;
+      animation-range: entry 0% entry 70%;
+    }
+
+    /* Contact and the colophon cannot climb far before the page ends: they finish early in
+       their entry, so they are whole at the bottom */
+
+    .sheet:has(#contact:not(.is-ruled)) .axis-ring--contact {
+      animation: ring-plot linear both;
+      animation-timeline: --contact;
+      animation-range: entry 0% entry 60%;
+    }
+
+    .sheet:has(.colophon:not(.is-ruled)) .axis-ring--colophon {
+      animation: ring-plot linear both;
+      animation-timeline: --colophon;
+      animation-range: entry 0% entry 60%;
+    }
+
+    /* portrait: the rings live on the bands themselves */
+    @media (max-width: 1059px) {
+      .sheet:not(.sheet--policy) :is(.band, .colophon):not(.is-ruled)::after {
+        animation: ring-plot linear both;
+        animation-timeline: --band;
+        animation-range: entry 0% entry 70%;
+      }
+
+      .sheet:not(.sheet--policy) :is(#contact, .colophon):not(.is-ruled)::after {
+        animation-range: entry 0% entry 60%;
+      }
+
+      /* the fading text becomes its own layer, so its wash would rise over the heading's
+         descenders; the heading is lifted above it */
+      .sheet:not(.sheet--policy) .band:not(.is-ruled) .band-heading {
+        position: relative;
+        left: auto;
+        top: auto;
+        z-index: 1;
+      }
+    }
+
+    /* portrait and tablet, any input: the far plates lag a little as the hero leaves. The lag is
+       on `transform` (lag), so it adds to a fine pointer's depth shift on `translate`; on the cloud
+       its drift (also transform) is added on top of it. */
+    @media (max-width: 1059px) {
+      .sheet:not(.sheet--policy) :is(.constellation-a, .constellation-b, .galaxy, .clouds) {
+        animation-name: plate-dusk, lag;
+        animation-duration: .8s, auto;
+        animation-timing-function: cubic-bezier(.16, 1, .3, 1), linear;
+        animation-iteration-count: 1;
+        animation-direction: normal;
+        animation-fill-mode: backwards, both;
+        animation-timeline: auto, --hero;
+        animation-range: normal, exit 0% exit 100%;
+      }
+
+      .sheet:not(.sheet--policy) .constellation-a { --lag: 12; animation-delay: .3s, 0s; }
+      .sheet:not(.sheet--policy) .constellation-b { --lag: 16; animation-delay: 1.05s, 0s; }
+      .sheet:not(.sheet--policy) .galaxy { --lag: 22; animation-delay: .55s, 0s; }
+
+      .sheet:not(.sheet--policy) .clouds {
+        --lag: 18;
+        animation-name: plate-dusk, lag, cloud-drift;
+        animation-composition: replace, replace, add;
+        animation-duration: .8s, auto, 30s;
+        animation-timing-function: cubic-bezier(.16, 1, .3, 1), linear, ease-in-out;
+        animation-delay: .8s, 0s, -15s;
+        animation-iteration-count: 1, 1, infinite;
+        animation-direction: normal, normal, alternate;
+        animation-fill-mode: backwards, both, none;
+        animation-timeline: auto, --hero, auto;
+        animation-range: normal, exit 0% exit 100%, normal;
+      }
+    }
+
+    /* every input but a fine hover pointer (which tilts the figure instead), at any width: the
+       figure, flat at rest, tips back up to 6° as it scrolls up and out. A focused or dragged
+       guide drops the tip at once, so a drag tracks the finger 1:1 at any scroll position. */
+    @media not all and (hover: hover) and (pointer: fine) {
+      .measure {
+        view-timeline: --figure block;
+        animation: card-tip linear both;
+        animation-timeline: --figure;
+        animation-range: exit 0% exit 100%;
+      }
+
+      .measure:has(.guide:is(:focus, .is-dragging)) {
+        animation: none;
+      }
+    }
+
+    /* C5 reference pages: text never waits; each section's spine ring plots in as it enters */
+    .sheet--policy :is(.policy-section, .colophon) {
+      view-timeline: --sec block;
+    }
+
+    .sheet--policy .policy-section:not(.is-ruled)::after {
+      animation: ring-plot linear both;
+      animation-timeline: --sec;
+      animation-range: entry 0% entry 160px;
+    }
+
+    .sheet--policy .colophon:not(.is-ruled)::after {
+      animation: ring-plot linear both;
+      animation-timeline: --sec;
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes lag {
+  to { transform: translateY(calc(var(--lag) * var(--u))); }
+}
+
+@keyframes card-tip {
+  to { transform: perspective(calc(1400 * var(--u))) rotateX(6deg); }
+}
+
+@keyframes limb-rise {
+  from { transform: translateY(calc(50 * var(--u))); }
+}
+
+@keyframes ring-plot {
+  from { opacity: 0; scale: .3; }
+}
+
+/* reduced motion (ruling is gated above): no drawing, rotation, sliding or press scale; colour,
+   weight and thickness feedback, the reading mark and the page cross-fade stay. The entrance,
+   ambient loops, meteors, parallax, tilt, glint, ripple and knob rings are all gated on
+   no-preference above (and in sky.js / site.js); stars stay, still, at a modest brightness. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  .sky-star { opacity: .6; }
+
+
+  .guide::before,
+  .guide::after,
+  .star-mark,
+  .wordmark-text::after,
+  .nav a::after,
+  .wordmark:is(:hover, :focus-visible) .wordmark-text::after,
+  .nav a:is(:hover, :focus-visible)::after { transition: none; }
+
+  .cta,
+  .cta:hover,
+  .cta:active { transition: none; } /* the fill and the ink label arrive at once */
+
+  .cta:active,
+  .wordmark:is(:hover, :focus-visible) .star-mark { transform: none; }
+
+  .horizon-arc,
+  .horizon-ticks { animation: none; }
+}
+
+/* ================= print =================
+   Paper is a white page with dark type: the night-sky ground, its stars, washes and glows are
+   dropped, every entrance and scroll reveal is shown at rest, and the rules and instrument print
+   whether or not background graphics are on. Both US Letter and A4 land in the tablet plate. */
+@media print {
+  @page { margin: 16mm 18mm; }
+
+  :root {
+    color-scheme: light;
+    print-color-adjust: exact; /* rules and guides are backgrounds; nothing dark is left to waste ink */
+    --ink: #fff;
+    --chalk: #111;
+    --guide: #1a6fd0; /* the instrument stays blue, dark enough for paper */
+    --control: var(--chalk);
+  }
+
+  *, ::before, ::after {
+    animation: none !important; /* also resets every scroll and view timeline */
+    transition: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .page .sheet { background: none; min-height: 0; }
+  .measure { transform: none !important; }
+  .readout { color: var(--chalk); }
+  /* room kept for the hidden constellations and the planet limb: the homepage fits one Letter page */
+  .chart { padding-top: 0; }
+  #about { padding-bottom: calc(30 * var(--u)); }
+
+  /* night-sky decoration; the spine goes, so the rings that sit on it go too */
+  .axis, .sky, .chart-rings, .plate:not(.sample-card), .card-glint, .knob-ring, .nav { display: none; }
+  .status-ring::after,
+  .masthead::before,
+  :is(.band, .colophon, .policy-section)::after,
+  :is(.app-title, .app-byline, .description, .status, .band-text, .colophon p,
+      .policy-title, .policy-meta, .policy-section h2, .policy-lead, .policy-text)::before { content: none; }
+
+  .policy-lead, .policy-text { font-size: 11.5pt; }
+  .app-band { break-inside: avoid; }
+  .app-band .band-text { margin-right: 0; }
+  .policy-section { break-inside: avoid; }
+  .policy-section h2, .band-heading { break-after: avoid; }
+  :is(.policy-lead, .policy-text) a[href^="http"] { overflow-wrap: anywhere; }
+  :is(.policy-lead, .policy-text) a[href^="http"]::after { content: " (" attr(href) ")"; }
+}
