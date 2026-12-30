@@ -6,5 +6,44 @@
       "maxChars": 8000
     }
   },
-  "buildPath": "comp"
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-30T03:55:01.880Z",
+        "reason": "user confirmed: picked 'Inter variable, self-hosted' in the 2026-12-29 restyle typeface question"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-30T04:00:14.829Z",
+        "reason": "user confirmed: chose the 'Deep-space violet' palette and 'CSS nebula over the starfield' hero in the 2026-12-29 restyle questions"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-30T04:00:14.873Z",
+        "reason": "false positive: .band has padding-block var(--section-gap) = clamp(64px, 96px); the rendered scan reports no cramped padding"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "grade-expectations.html"
+        ],
+        "createdAt": "2026-12-30T04:00:17.799Z",
+        "reason": "intentional: the card demo's readout glow mirrors the iOS app's SaberGlow and was kept from the prior approved design (restyle plan keeps the demo as is)"
+      }
+    ]
+  }
 }

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grade Expectations · Made of Stardust</title>
   <meta name="description" content="Measure left/right and top/bottom centering on Pokémon, sports and TCG cards and see how it stacks up against PSA, BGS and CGC standards before you send it in.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0a0b14">
   <link rel="canonical" href="https://www.realtomfeng.com/grade-expectations.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
@@ -16,67 +16,40 @@
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
   <meta property="og:image:alt" content="Grade Expectations app icon">
-  <link rel="preload" href="assets/fonts/poltawski-nowy/poltawski-nowy-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/poltawski-nowy/poltawski-nowy-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
-  <link rel="stylesheet" href="assets/grade-expectations.css">
   <script src="assets/site.js" defer></script>
   <script src="assets/sky.js" defer></script>
 </head>
 <body id="top">
-  <div class="page">
-    <div class="sheet sheet--app">
-      <div class="axis" aria-hidden="true">
-        <span class="axis-label" style="--i: 0">+90°</span>
-        <span class="axis-label" style="--i: 1">+75°</span>
-        <span class="axis-label" style="--i: 2">+60°</span>
-        <span class="axis-label" style="--i: 3">+45°</span>
-        <span class="axis-label" style="--i: 4">+30°</span>
-        <span class="axis-label" style="--i: 5">+15°</span>
-        <span class="axis-label" style="--i: 6">0°</span>
-        <span class="axis-label" style="--i: 7">−15°</span>
-        <span class="axis-label" style="--i: 8">−30°</span>
-        <span class="axis-label" style="--i: 9">−45°</span>
-        <span class="axis-label" style="--i: 10">−60°</span>
-        <span class="axis-label" style="--i: 11">−75°</span>
-        <span class="axis-label axis-label--end">−90°</span>
-        <span class="axis-ring" style="--i: 6"></span>
-      </div>
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="./">
+        <svg class="star-mark" viewBox="0 0 50 46" aria-hidden="true" focusable="false"><polygon points="25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97"/></svg>
+        <span class="wordmark-text">Made of Stardust</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./#apps">Apps</a>
+        <a href="./#about">About</a>
+        <a href="./#contact">Contact</a>
+      </nav>
+      <a class="btn btn--small" href="mailto:realtomfeng@gmail.com">Email the studio</a>
+    </div>
+  </header>
 
-      <header class="masthead">
-        <a class="wordmark" href="./">
-          <svg class="star-mark" viewBox="0 0 50 46" aria-hidden="true" focusable="false"><polygon points="25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97"/></svg>
-          <span class="wordmark-text">Made of Stardust</span>
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <a class="nav-app" href="./#apps">Apps</a>
-          <a class="nav-about" href="./#about">About</a>
-          <a class="nav-contact" href="./#contact">Contact</a>
-        </nav>
-      </header>
-
-      <main>
-        <section id="app" class="chart" aria-label="Grade Expectations">
-          <div class="chart-rings" aria-hidden="true"><div class="chart-rings-drift">
-            <svg class="chart-rings-turn" viewBox="-848.5 -814.5 2336 2336" focusable="false">
-              <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1.5 5" stroke-linecap="round" vector-effect="non-scaling-stroke">
-                <circle cx="319.5" cy="353.5" r="225" style="--n: 0"/>
-                <circle cx="319.5" cy="353.5" r="310" style="--n: 1"/>
-                <circle cx="319.5" cy="353.5" r="520" style="--n: 2"/>
-                <circle cx="319.5" cy="353.5" r="760" style="--n: 3"/>
-                <circle cx="319.5" cy="353.5" r="1000" style="--n: 4"/>
-                <path d="M537 412L1768 742M479 513L1380 1414M378 571L708 1802M261 571L-69 1802M160 513L-741 1414M102 412L-1129 742M102 295L-1129 -35M160 194L-741 -707M261 136L-69 -1095M378 136L708 -1095M479 194L1380 -707M537 295L1768 -35" style="--n: 5"/>
-              </g>
-            </svg>
-          </div></div>
-
-          <img class="plate constellation-a" src="assets/plates/constellation-a.png" width="400" height="196" alt="">
-          <img class="plate constellation-b" src="assets/plates/constellation-b.png" width="256" height="272" alt="">
-          <img class="plate clouds" src="assets/plates/clouds.png" width="424" height="564" alt="">
-          <img class="plate galaxy" src="assets/plates/galaxy.png" width="508" height="352" alt="">
-
+  <main>
+    <section class="hero hero--split">
+      <div class="container">
+        <div class="hero-copy">
+          <h1 class="display">Grade Expectations</h1>
+          <p class="byline">An iOS app by Made of Stardust</p>
+          <p class="lead">Measure left/right and top/bottom centering on Pokémon, sports and TCG cards and see how it stacks up against PSA, BGS and CGC standards before you send it in.</p>
+          <span class="pill">Coming soon to the App Store</span>
+          <a class="btn btn--primary" href="mailto:realtomfeng@gmail.com">Email the studio</a>
+        </div>
+        <div class="hero-card glass demo">
           <figure class="measure">
-            <img class="plate sample-card" src="assets/plates/sample-card.png" width="668" height="952" alt="Sample trading card: Moonridge Drake, an engraved dragon on a rock before a full moon">
+            <img class="sample-card" src="assets/plates/sample-card.png" width="668" height="952" alt="Sample trading card: Moonridge Drake, an engraved dragon on a rock before a full moon">
             <span class="card-glint" aria-hidden="true"><span class="card-glint-edge"></span></span>
             <svg class="measure-marks" viewBox="0 0 415 560" aria-hidden="true" focusable="false">
               <g fill="none" stroke="currentColor" stroke-width="2.5">
@@ -97,74 +70,46 @@
             <p class="readout readout--grade"><output id="grade-readout"><span class="grade-label">Centering</span> <span class="grade">PSA 10</span> <span class="grade">BGS 10</span> <span class="grade">CGC 10</span></output></p>
             <figcaption class="caption">Sample card<span class="caption-hint" aria-hidden="true">: drag the guides</span></figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
 
-          <h1 class="app-title">Grade Expectations</h1>
-          <p class="app-byline">An iOS app by Made of Stardust</p>
-          <p class="description">Measure left/right and top/bottom centering on&nbsp;Pokémon, sports and TCG cards and see how it&nbsp;stacks up against PSA, BGS and CGC standards before you send it in.</p>
-          <p class="status"><span class="status-ring" aria-hidden="true"></span>Coming soon to the App Store</p>
-          <a class="cta" href="mailto:realtomfeng@gmail.com" data-label="Email the studio">Email the studio</a>
-
-          <svg class="horizon" viewBox="0 0 1440 100" aria-hidden="true" focusable="false">
-            <g fill="none" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke">
-              <path class="horizon-arc" pathLength="1" d="M0 85.2 A3000 3000 0 0 1 1440 100.5" stroke-opacity=".6"/>
-              <path class="horizon-ticks" d="M1.0 85.0l-2.75 -11.68M28.0 78.7l-1.32 -5.85M55.0 72.8l-1.27 -5.86M82.0 67.0l-1.21 -5.88M109.0 61.6l-1.16 -5.89M136.0 56.4l-2.21 -11.79M163.0 51.5l-1.05 -5.91M190.0 46.8l-1.00 -5.92M217.0 42.4l-0.94 -5.93M244.0 38.2l-0.89 -5.93M271.0 34.3l-1.67 -11.88M297.6 30.6l-0.78 -5.95M324.2 27.3l-0.73 -5.96M350.8 24.1l-0.68 -5.96M377.4 21.2l-0.62 -5.97M404.0 18.6l-1.14 -11.95M431.4 16.1l-0.52 -5.98M458.8 13.8l-0.46 -5.98M486.2 11.9l-0.41 -5.99M513.6 10.1l-0.35 -5.99M541.0 8.7l-0.59 -11.99M568.0 7.4l-0.24 -6.00M595.0 6.5l-0.19 -6.00M622.0 5.7l-0.13 -6.00M649.0 5.3l-0.08 -6.00M676.0 5.0l-0.05 -12.00M702.8 5.0l0.03 -6.00M729.6 5.3l0.08 -6.00M756.4 5.8l0.13 -6.00M783.2 6.5l0.19 -6.00M810.0 7.4l0.48 -11.99M838.2 8.7l0.30 -5.99M866.4 10.2l0.35 -5.99M894.6 12.1l0.41 -5.99M922.8 14.1l0.47 -5.98M951.0 16.5l1.05 -11.95M978.2 19.0l0.58 -5.97M1005.4 21.7l0.63 -5.97M1032.6 24.7l0.69 -5.96M1059.8 28.0l0.74 -5.95M1087.0 31.5l1.59 -11.89M1112.6 35.1l0.85 -5.94M1138.2 38.8l0.90 -5.93M1163.8 42.8l0.95 -5.92M1189.4 47.0l1.00 -5.92M1215.0 51.5l2.10 -11.81M1240.6 56.1l1.10 -5.90M1266.2 61.1l1.15 -5.89M1291.8 66.2l1.21 -5.88M1317.4 71.6l1.26 -5.87M1343.0 77.2l2.62 -11.71M1368.6 83.0l1.36 -5.84M1394.2 89.1l1.41 -5.83M1419.8 95.4l1.46 -5.82" stroke-opacity=".6"/>
-            </g>
-            <g class="horizon-labels" fill="currentColor" text-anchor="middle">
-              <text x="136" y="78.4">300°</text>
-              <text x="271" y="56.3">315°</text>
-              <text x="404" y="40.6">330°</text>
-              <text x="541" y="30.7">345°</text>
-              <text x="676" y="27.0">0°</text>
-              <text x="810" y="29.4">15°</text>
-              <text x="951" y="38.5">30°</text>
-              <text x="1087" y="53.5">45°</text>
-              <text x="1215" y="73.5">60°</text>
-            </g>
-          </svg>
-        </section>
-
-        <section id="curved-edges" class="policy-section media-section">
-          <h2>Curved edges</h2>
-          <div class="policy-text">
-            <p>Auto Detect finds the card’s four corners and checks for a curve. Where an edge bows, drag its handle to follow the bow, and the corrected view straightens.</p>
-          </div>
-          <figure class="preview">
+    <div class="section">
+      <div class="container section-stack">
+        <section id="curved-edges" aria-labelledby="curved-edges-title">
+          <h2 id="curved-edges-title" class="heading-lg">Curved edges</h2>
+          <p class="lead">Auto Detect finds the card’s four corners and checks for a curve. Where an edge bows, drag its handle to follow the bow, and the corrected view straightens.</p>
+          <figure class="media-card">
             <video controls muted playsinline preload="none" width="1920" height="886" poster="assets/grade-expectations/curved-edges.jpg" aria-label="Screen recording: Auto Detect outlines a card with bowed sides, its handles are dragged to follow the bow, and the corrected view straightens.">
               <source src="assets/grade-expectations/curved-edges.mp4" type="video/mp4">
             </video>
           </figure>
         </section>
 
-        <section id="border-precision" class="policy-section media-section">
-          <h2>Border precision</h2>
-          <div class="policy-text">
-            <p>A loupe magnifies the line where the printed artwork meets the border. Arrows move a guide one image pixel at a time, and the ratios update as it moves.</p>
-          </div>
-          <figure class="preview">
+        <section id="border-precision" aria-labelledby="border-precision-title">
+          <h2 id="border-precision-title" class="heading-lg">Border precision</h2>
+          <p class="lead">A loupe magnifies the line where the printed artwork meets the border. Arrows move a guide one image pixel at a time, and the ratios update as it moves.</p>
+          <figure class="media-card">
             <video controls muted playsinline preload="none" width="1920" height="886" poster="assets/grade-expectations/border-precision.jpg" aria-label="Screen recording: a guide is lined up with the printed border under the loupe, then moved one pixel at a time with the arrows while the centering ratios change.">
               <source src="assets/grade-expectations/border-precision.mp4" type="video/mp4">
             </video>
           </figure>
         </section>
 
-        <section id="surface-assist" class="policy-section media-section">
-          <h2>Surface Assist</h2>
-          <div class="policy-text">
-            <p>A slider moves through views that bring out contrast and texture, so an edge is easier to find. The measured ratios do not change.</p>
-          </div>
-          <figure class="preview">
+        <section id="surface-assist" aria-labelledby="surface-assist-title">
+          <h2 id="surface-assist-title" class="heading-lg">Surface Assist</h2>
+          <p class="lead">A slider moves through views that bring out contrast and texture, so an edge is easier to find. The measured ratios do not change.</p>
+          <figure class="media-card">
             <video controls muted playsinline preload="none" width="1920" height="886" poster="assets/grade-expectations/surface-assist.jpg" aria-label="Screen recording: the Surface Assist slider moves a card photo through contrast and edge views, then the photo returns to full color.">
               <source src="assets/grade-expectations/surface-assist.mp4" type="video/mp4">
             </video>
           </figure>
         </section>
 
-        <section id="iphone" class="policy-section media-section">
-          <h2>On iPhone</h2>
-          <div class="policy-text">
-            <p>The same steps on an iPhone: outline the card, place the guides, measure both sides, then save and share the result.</p>
-            <p>Pro tools require an in-app purchase.</p>
-          </div>
+        <section id="iphone" aria-labelledby="iphone-title">
+          <h2 id="iphone-title" class="heading-lg">On iPhone</h2>
+          <p class="lead">The same steps on an iPhone: outline the card, place the guides, measure both sides, then save and share the result.</p>
+          <p class="lead">Pro tools require an in-app purchase.</p>
           <div class="shots" tabindex="0" role="group" aria-label="Grade Expectations on iPhone, ten screenshots">
             <img src="assets/grade-expectations/iphone-01.jpg" width="660" height="1434" alt="Check centering from a photo: the start screen with Take Photo and Choose from Library" loading="lazy" decoding="async">
             <img src="assets/grade-expectations/iphone-02.jpg" width="660" height="1434" alt="Find corners with Auto Detect" loading="lazy" decoding="async">
@@ -179,18 +124,47 @@
           </div>
         </section>
 
-        <section id="privacy" class="policy-section">
-          <h2>Privacy and support</h2>
-          <div class="policy-text">
-            <p>Your card photos stay on your device, and there is no account. Read the <a href="grade-expectations-privacy.html">privacy policy</a>, or visit <a href="support.html">Support</a> for help.</p>
-          </div>
+        <section id="privacy" class="card" aria-labelledby="privacy-title">
+          <h2 id="privacy-title" class="heading-sm">Privacy and support</h2>
+          <p>Your card photos stay on your device, and there is no account. Read the <a href="grade-expectations-privacy.html">privacy policy</a>, or visit <a href="support.html">Support</a> for help.</p>
         </section>
-      </main>
-
-      <footer class="colophon">
-        <p>© 2026 Made of Stardust LLC&nbsp;· Not affiliated with PSA, BGS or CGC&nbsp;· <a href="support.html">Support</a>&nbsp;· <a href="grade-expectations-privacy.html">Privacy</a></p>
-      </footer>
+      </div>
     </div>
-  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-cols" aria-label="Footer">
+        <div>
+          <h2>Apps</h2>
+          <ul>
+            <li><a href="grade-expectations.html" aria-current="page">Grade Expectations</a></li>
+            <li><a href="social-medium.html">Social Medium</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support</h2>
+          <ul>
+            <li><a href="support.html">Grade Expectations support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="grade-expectations-privacy.html">Grade Expectations privacy</a></li>
+            <li><a href="social-medium-privacy.html">Social Medium privacy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Studio</h2>
+          <ul>
+            <li><a href="./#about">About</a></li>
+            <li><a href="mailto:realtomfeng@gmail.com">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p class="footer-legal">© 2026 Made of Stardust LLC&nbsp;· Not affiliated with PSA, BGS or CGC</p>
+    </div>
+  </footer>
 </body>
 </html>

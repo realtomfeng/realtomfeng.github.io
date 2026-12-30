@@ -1,13 +1,223 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-29T00:00:00Z",
   "title": "Design System: Made of Stardust",
   "extensions": {
     "colorMeta": {
-      "ink": {
+      "deep-space": {
         "role": "neutral",
-        "displayName": "Stage Black",
-        "canonical": "#000000",
+        "displayName": "Deep Space",
+        "canonical": "#0a0b14",
+        "tonalRamp": [
+          "oklch(15% 0.007 279)",
+          "oklch(28% 0.011 279)",
+          "oklch(42% 0.016 279)",
+          "oklch(56% 0.019 279)",
+          "oklch(70% 0.019 279)",
+          "oklch(82% 0.015 279)",
+          "oklch(90% 0.009 279)",
+          "oklch(96% 0.005 279)"
+        ]
+      },
+      "nebula-slate": {
+        "role": "neutral",
+        "displayName": "Nebula Slate",
+        "canonical": "#141729",
+        "tonalRamp": [
+          "oklch(15% 0.013 276)",
+          "oklch(28% 0.022 276)",
+          "oklch(42% 0.031 276)",
+          "oklch(56% 0.036 276)",
+          "oklch(70% 0.036 276)",
+          "oklch(82% 0.029 276)",
+          "oklch(90% 0.018 276)",
+          "oklch(96% 0.009 276)"
+        ]
+      },
+      "orbit-line": {
+        "role": "neutral",
+        "displayName": "Orbit Line",
+        "canonical": "#272b45",
+        "tonalRamp": [
+          "oklch(15% 0.017 276)",
+          "oklch(28% 0.029 276)",
+          "oklch(42% 0.041 276)",
+          "oklch(56% 0.048 276)",
+          "oklch(70% 0.048 276)",
+          "oklch(82% 0.038 276)",
+          "oklch(90% 0.024 276)",
+          "oklch(96% 0.012 276)"
+        ]
+      },
+      "starlight": {
+        "role": "neutral",
+        "displayName": "Starlight",
+        "canonical": "#ecebf5",
+        "tonalRamp": [
+          "oklch(15% 0.005 291)",
+          "oklch(28% 0.008 291)",
+          "oklch(42% 0.011 291)",
+          "oklch(56% 0.013 291)",
+          "oklch(70% 0.013 291)",
+          "oklch(82% 0.01 291)",
+          "oklch(90% 0.006 291)",
+          "oklch(96% 0.003 291)"
+        ]
+      },
+      "moon-dust": {
+        "role": "neutral",
+        "displayName": "Moon Dust",
+        "canonical": "#9d9fb8",
+        "tonalRamp": [
+          "oklch(15% 0.013 282)",
+          "oklch(28% 0.022 282)",
+          "oklch(42% 0.031 282)",
+          "oklch(56% 0.036 282)",
+          "oklch(70% 0.036 282)",
+          "oklch(82% 0.029 282)",
+          "oklch(90% 0.018 282)",
+          "oklch(96% 0.009 282)"
+        ]
+      },
+      "nebula-violet": {
+        "role": "secondary",
+        "displayName": "Nebula Violet",
+        "canonical": "#a995ff",
+        "tonalRamp": [
+          "oklch(15% 0.053 291)",
+          "oklch(28% 0.091 291)",
+          "oklch(42% 0.128 291)",
+          "oklch(56% 0.151 291)",
+          "oklch(70% 0.151 291)",
+          "oklch(82% 0.121 291)",
+          "oklch(90% 0.075 291)",
+          "oklch(96% 0.038 291)"
+        ]
+      },
+      "lilac-mist": {
+        "role": "primary",
+        "displayName": "Lilac Mist",
+        "canonical": "#d4c7ff",
+        "tonalRamp": [
+          "oklch(15% 0.027 295)",
+          "oklch(28% 0.047 295)",
+          "oklch(42% 0.066 295)",
+          "oklch(56% 0.078 295)",
+          "oklch(70% 0.078 295)",
+          "oklch(82% 0.062 295)",
+          "oklch(90% 0.039 295)",
+          "oklch(96% 0.019 295)"
+        ]
+      },
+      "event-horizon": {
+        "role": "neutral",
+        "displayName": "Event Horizon",
+        "canonical": "#05060c",
+        "tonalRamp": [
+          "oklch(15% 0.005 275)",
+          "oklch(28% 0.009 275)",
+          "oklch(42% 0.013 275)",
+          "oklch(56% 0.015 275)",
+          "oklch(70% 0.015 275)",
+          "oklch(82% 0.012 275)",
+          "oklch(90% 0.007 275)",
+          "oklch(96% 0.004 275)"
+        ]
+      },
+      "nebula-indigo": {
+        "role": "tertiary",
+        "displayName": "Nebula Indigo",
+        "canonical": "#1a1442",
+        "tonalRamp": [
+          "oklch(15% 0.029 284)",
+          "oklch(28% 0.05 284)",
+          "oklch(42% 0.071 284)",
+          "oklch(56% 0.083 284)",
+          "oklch(70% 0.083 284)",
+          "oklch(82% 0.066 284)",
+          "oklch(90% 0.042 284)",
+          "oklch(96% 0.021 284)"
+        ]
+      },
+      "glow-violet": {
+        "role": "tertiary",
+        "displayName": "Violet glow",
+        "canonical": "#7c5cff",
+        "tonalRamp": [
+          "oklch(15% 0.081 286)",
+          "oklch(28% 0.138 286)",
+          "oklch(42% 0.196 286)",
+          "oklch(56% 0.23 286)",
+          "oklch(70% 0.23 286)",
+          "oklch(82% 0.184 286)",
+          "oklch(90% 0.115 286)",
+          "oklch(96% 0.058 286)"
+        ]
+      },
+      "glow-blue": {
+        "role": "tertiary",
+        "displayName": "Blue glow",
+        "canonical": "#3b6cff",
+        "tonalRamp": [
+          "oklch(15% 0.079 266)",
+          "oklch(28% 0.135 266)",
+          "oklch(42% 0.191 266)",
+          "oklch(56% 0.225 266)",
+          "oklch(70% 0.225 266)",
+          "oklch(82% 0.18 266)",
+          "oklch(90% 0.113 266)",
+          "oklch(96% 0.056 266)"
+        ]
+      },
+      "glow-pink": {
+        "role": "tertiary",
+        "displayName": "Pink glow",
+        "canonical": "#d457c8",
+        "tonalRamp": [
+          "oklch(15% 0.071 332)",
+          "oklch(28% 0.122 332)",
+          "oklch(42% 0.173 332)",
+          "oklch(56% 0.204 332)",
+          "oklch(70% 0.204 332)",
+          "oklch(82% 0.163 332)",
+          "oklch(90% 0.102 332)",
+          "oklch(96% 0.051 332)"
+        ]
+      },
+      "glow-cyan": {
+        "role": "tertiary",
+        "displayName": "Cyan glow",
+        "canonical": "#35c8e8",
+        "tonalRamp": [
+          "oklch(15% 0.044 216)",
+          "oklch(28% 0.076 216)",
+          "oklch(42% 0.107 216)",
+          "oklch(56% 0.126 216)",
+          "oklch(70% 0.126 216)",
+          "oklch(82% 0.101 216)",
+          "oklch(90% 0.063 216)",
+          "oklch(96% 0.032 216)"
+        ]
+      },
+      "glass-fill": {
+        "role": "neutral",
+        "displayName": "Glass fill",
+        "canonical": "rgb(20 23 41 / .6)",
+        "tonalRamp": [
+          "oklch(15% 0.013 276)",
+          "oklch(28% 0.022 276)",
+          "oklch(42% 0.031 276)",
+          "oklch(56% 0.036 276)",
+          "oklch(70% 0.036 276)",
+          "oklch(82% 0.029 276)",
+          "oklch(90% 0.018 276)",
+          "oklch(96% 0.009 276)"
+        ]
+      },
+      "glass-line": {
+        "role": "neutral",
+        "displayName": "Glass line",
+        "canonical": "rgb(255 255 255 / .12)",
         "tonalRamp": [
           "oklch(15% 0 0)",
           "oklch(28% 0 0)",
@@ -19,319 +229,269 @@
           "oklch(96% 0 0)"
         ]
       },
-      "chalk": {
+      "canvas-veil": {
         "role": "neutral",
-        "displayName": "Ahsoka White",
-        "canonical": "#f2f2f7",
+        "displayName": "Canvas veil",
+        "canonical": "rgb(10 11 20 / .72)",
         "tonalRamp": [
-          "oklch(15% 0.002 286)",
-          "oklch(28% 0.004 286)",
-          "oklch(42% 0.005 286)",
-          "oklch(56% 0.006 286)",
-          "oklch(70% 0.006 286)",
-          "oklch(82% 0.005 286)",
-          "oklch(90% 0.003 286)",
-          "oklch(96% 0.002 286)"
+          "oklch(15% 0.007 279)",
+          "oklch(28% 0.011 279)",
+          "oklch(42% 0.016 279)",
+          "oklch(56% 0.019 279)",
+          "oklch(70% 0.019 279)",
+          "oklch(82% 0.015 279)",
+          "oklch(90% 0.009 279)",
+          "oklch(96% 0.005 279)"
         ]
       },
-      "guide": {
-        "role": "primary",
-        "displayName": "Kenobi Blue",
+      "instrument-guide": {
+        "role": "tertiary",
+        "displayName": "Guide blue",
         "canonical": "#4db8ff",
         "tonalRamp": [
-          "oklch(15% 0.049 240)",
-          "oklch(28% 0.084 240)",
-          "oklch(42% 0.119 240)",
-          "oklch(56% 0.14 240)",
-          "oklch(70% 0.14 240)",
-          "oklch(82% 0.112 240)",
-          "oklch(90% 0.07 240)",
-          "oklch(96% 0.035 240)"
+          "oklch(15% 0.049 241)",
+          "oklch(28% 0.085 241)",
+          "oklch(42% 0.12 241)",
+          "oklch(56% 0.141 241)",
+          "oklch(70% 0.141 241)",
+          "oklch(82% 0.113 241)",
+          "oklch(90% 0.07 241)",
+          "oklch(96% 0.035 241)"
         ]
       },
-      "mark": {
-        "role": "primary",
-        "displayName": "Sith Red",
+      "instrument-mark": {
+        "role": "tertiary",
+        "displayName": "Crop-mark red",
         "canonical": "#ff1f1f",
         "tonalRamp": [
-          "oklch(15% 0.084 28)",
-          "oklch(28% 0.144 28)",
-          "oklch(42% 0.204 28)",
-          "oklch(56% 0.24 28)",
-          "oklch(70% 0.24 28)",
-          "oklch(82% 0.192 28)",
-          "oklch(90% 0.12 28)",
-          "oklch(96% 0.06 28)"
-        ]
-      },
-      "control": {
-        "role": "secondary",
-        "displayName": "Jedi Blue",
-        "canonical": "#3d8bff",
-        "tonalRamp": [
-          "oklch(15% 0.066 258)",
-          "oklch(28% 0.114 258)",
-          "oklch(42% 0.162 258)",
-          "oklch(56% 0.19 258)",
-          "oklch(70% 0.19 258)",
-          "oklch(82% 0.152 258)",
-          "oklch(90% 0.095 258)",
-          "oklch(96% 0.048 258)"
+          "oklch(15% 0.087 28)",
+          "oklch(28% 0.149 28)",
+          "oklch(42% 0.212 28)",
+          "oklch(56% 0.249 28)",
+          "oklch(70% 0.249 28)",
+          "oklch(82% 0.199 28)",
+          "oklch(90% 0.124 28)",
+          "oklch(96% 0.062 28)"
         ]
       },
       "verdict-gold": {
         "role": "tertiary",
-        "displayName": "Crawl Gold",
+        "displayName": "Verdict gold",
         "canonical": "#ffe81f",
         "tonalRamp": [
-          "oklch(15% 0.066 103)",
-          "oklch(28% 0.114 103)",
-          "oklch(42% 0.162 103)",
-          "oklch(56% 0.19 103)",
-          "oklch(70% 0.19 103)",
-          "oklch(82% 0.152 103)",
-          "oklch(90% 0.095 103)",
-          "oklch(96% 0.048 103)"
+          "oklch(15% 0.066 102)",
+          "oklch(28% 0.113 102)",
+          "oklch(42% 0.16 102)",
+          "oklch(56% 0.188 102)",
+          "oklch(70% 0.188 102)",
+          "oklch(82% 0.15 102)",
+          "oklch(90% 0.094 102)",
+          "oklch(96% 0.047 102)"
         ]
       },
       "verdict-green": {
         "role": "tertiary",
-        "displayName": "Luke Green",
+        "displayName": "Verdict green",
         "canonical": "#2bf58c",
         "tonalRamp": [
-          "oklch(15% 0.073 155)",
-          "oklch(28% 0.126 155)",
-          "oklch(42% 0.178 155)",
-          "oklch(56% 0.21 155)",
-          "oklch(70% 0.21 155)",
-          "oklch(82% 0.168 155)",
-          "oklch(90% 0.105 155)",
-          "oklch(96% 0.052 155)"
+          "oklch(15% 0.073 154)",
+          "oklch(28% 0.125 154)",
+          "oklch(42% 0.177 154)",
+          "oklch(56% 0.208 154)",
+          "oklch(70% 0.208 154)",
+          "oklch(82% 0.166 154)",
+          "oklch(90% 0.104 154)",
+          "oklch(96% 0.052 154)"
         ]
       },
       "verdict-lime": {
         "role": "tertiary",
-        "displayName": "Lime",
+        "displayName": "Verdict lime",
         "canonical": "#b4f52b",
         "tonalRamp": [
-          "oklch(15% 0.077 128)",
-          "oklch(28% 0.132 128)",
-          "oklch(42% 0.187 128)",
-          "oklch(56% 0.22 128)",
-          "oklch(70% 0.22 128)",
-          "oklch(82% 0.176 128)",
-          "oklch(90% 0.11 128)",
-          "oklch(96% 0.055 128)"
+          "oklch(15% 0.077 127)",
+          "oklch(28% 0.132 127)",
+          "oklch(42% 0.187 127)",
+          "oklch(56% 0.22 127)",
+          "oklch(70% 0.22 127)",
+          "oklch(82% 0.176 127)",
+          "oklch(90% 0.11 127)",
+          "oklch(96% 0.055 127)"
         ]
       },
       "verdict-yellow": {
         "role": "tertiary",
-        "displayName": "Temple Yellow",
+        "displayName": "Verdict yellow",
         "canonical": "#ffc51a",
         "tonalRamp": [
-          "oklch(15% 0.059 85)",
-          "oklch(28% 0.102 85)",
-          "oklch(42% 0.145 85)",
-          "oklch(56% 0.17 85)",
-          "oklch(70% 0.17 85)",
-          "oklch(82% 0.136 85)",
-          "oklch(90% 0.085 85)",
-          "oklch(96% 0.043 85)"
+          "oklch(15% 0.059 86)",
+          "oklch(28% 0.102 86)",
+          "oklch(42% 0.145 86)",
+          "oklch(56% 0.17 86)",
+          "oklch(70% 0.17 86)",
+          "oklch(82% 0.136 86)",
+          "oklch(90% 0.085 86)",
+          "oklch(96% 0.043 86)"
         ]
       },
       "verdict-orange": {
         "role": "tertiary",
-        "displayName": "Kestis Orange",
+        "displayName": "Verdict orange",
         "canonical": "#ff7a14",
         "tonalRamp": [
-          "oklch(15% 0.066 50)",
-          "oklch(28% 0.114 50)",
-          "oklch(42% 0.162 50)",
-          "oklch(56% 0.19 50)",
-          "oklch(70% 0.19 50)",
-          "oklch(82% 0.152 50)",
-          "oklch(90% 0.095 50)",
-          "oklch(96% 0.048 50)"
+          "oklch(15% 0.066 49)",
+          "oklch(28% 0.113 49)",
+          "oklch(42% 0.16 49)",
+          "oklch(56% 0.188 49)",
+          "oklch(70% 0.188 49)",
+          "oklch(82% 0.15 49)",
+          "oklch(90% 0.094 49)",
+          "oklch(96% 0.047 49)"
         ]
       },
       "verdict-red": {
         "role": "tertiary",
-        "displayName": "Sith Red (verdict)",
+        "displayName": "Verdict red",
         "canonical": "#ff1f1f",
         "tonalRamp": [
-          "oklch(15% 0.084 28)",
-          "oklch(28% 0.144 28)",
-          "oklch(42% 0.204 28)",
-          "oklch(56% 0.24 28)",
-          "oklch(70% 0.24 28)",
-          "oklch(82% 0.192 28)",
-          "oklch(90% 0.12 28)",
-          "oklch(96% 0.06 28)"
+          "oklch(15% 0.087 28)",
+          "oklch(28% 0.149 28)",
+          "oklch(42% 0.212 28)",
+          "oklch(56% 0.249 28)",
+          "oklch(70% 0.249 28)",
+          "oklch(82% 0.199 28)",
+          "oklch(90% 0.124 28)",
+          "oklch(96% 0.062 28)"
         ]
       },
-      "ground": {
-        "role": "neutral",
-        "displayName": "Printed Ground",
-        "canonical": "#050505",
+      "card-ink": {
+        "role": "tertiary",
+        "displayName": "Card ink",
+        "canonical": "#081455",
         "tonalRamp": [
-          "oklch(15% 0 0)",
-          "oklch(28% 0 0)",
-          "oklch(42% 0 0)",
-          "oklch(56% 0 0)",
-          "oklch(70% 0 0)",
-          "oklch(82% 0 0)",
-          "oklch(90% 0 0)",
-          "oklch(96% 0 0)"
+          "oklch(15% 0.041 267)",
+          "oklch(28% 0.07 267)",
+          "oklch(42% 0.099 267)",
+          "oklch(56% 0.117 267)",
+          "oklch(70% 0.117 267)",
+          "oklch(82% 0.094 267)",
+          "oklch(90% 0.059 267)",
+          "oklch(96% 0.029 267)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "The app name, \"Grade Expectations\"; an h2 on the homepage, where the wordmark is the h1. Upright. One per sheet. Tablet: max(40px, 38.5u), line 1.04. Portrait: 46u, line 1.04.",
-        "fontStyle": "normal"
+        "purpose": "The h1 of a hero: the studio line on the home page, the app name on an app page. --text-display, clamp(2.5rem, 1.78rem + 2.96vw, 4rem): 40px on a 390px screen, 64px from 1200px. Tracking -.028em, balanced."
       },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Band headings. Italic. Tablet: 32u, line 1.15. Portrait: 40u, line 1.15.",
-        "fontStyle": "italic"
+      "heading-lg": {
+        "displayName": "Heading large",
+        "purpose": "Section headings (About, Contact, the Grade Expectations feature sections) and the title of a reference page. --text-heading-lg, clamp(2.125rem, 1.675rem + 1.85vw, 3.0625rem): 34px to 49px. Tracking -.027em, balanced."
       },
-      "title": {
-        "displayName": "Title",
-        "purpose": "The wordmark, which is the homepage's h1. Italic. Tablet: 22u. Portrait: 28u.",
-        "fontStyle": "italic"
+      "heading-sm": {
+        "displayName": "Heading small",
+        "purpose": "Headings inside surface cards and the h2 of a prose section. --text-heading-sm, clamp(1.5rem, 1.38rem + .5vw, 1.75rem): 24px to 28px. Tracking -.022em, balanced."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The paragraph under a heading. --text-lead, clamp(1.1875rem, 1.16rem + .11vw, 1.25rem): 19px to 20px. Starlight at 85%, at most 36em wide (28.8em in a page head), text-wrap: pretty."
+      },
+      "label-bold": {
+        "displayName": "Label bold",
+        "purpose": "The app name in a glass app card, weight 700, Starlight, linking to the app's page."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Description, band text, status, caption. Italic. Tablet: max(19px, 14u), line 1.45, tracking -0.005em, text-wrap: pretty, band text at most 21em; status max(20px, 15.5u). Portrait: max(16px, 17u), line 1.45, tracking -0.005em; status max(17px, 19u).",
-        "fontStyle": "italic"
+        "purpose": "Body text, long prose, navigation, buttons (line height 1.375) and the Moon Dust byline under a title. Prose is held to 36em."
       },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Navigation (\"Apps\", \"About\", \"Contact\") and the primary button (34u). Upright. Tablet: nav max(19px, 15u), button max(20px, 16u). Portrait: nav max(16px, 18u), button 20u.",
-        "fontStyle": "normal"
-      },
-      "byline": {
-        "displayName": "Byline",
-        "purpose": "Upright 400, 22u, line 28u, tracking 0; tablet max(16px, 11u) and portrait max(16px, 14u), both line 1.45. \"An iOS app by Made of Stardust\", one line directly below the app title, stating that the studio makes the app. It is a credit, so it takes the upright voice a step below the description's size and sits closer to the title than to the description (landscape: 18u above the description; other plates: 6u under the title, 12u above the description). It always follows the title; it is never a label set above the heading, and never set in the description's italic.",
-        "fontStyle": "normal"
-      },
-      "readout": {
-        "displayName": "Readout",
-        "purpose": "Measurement values, each in its verdict colour with the saber glow. Italic 500, 700 while the readout's guide is held or focused; L/R is 27u over 31u. The grades line is the same role at 22u over 27u in the landscape plate's gutter and at the caption's 27u over 36u (figure units) on the other plates; its \"Centering\" label is italic 400 chalk with no glow.",
-        "fontStyle": "italic"
-      },
-      "scale": {
-        "displayName": "Scale",
-        "purpose": "Degree labels on the axis and horizon; colophon at max(14px, 20u), tablet max(14px, 11u) with text-wrap: balance, portrait max(14px, 14u). Upright.",
-        "fontStyle": "normal"
-      },
-      "reference": {
-        "displayName": "Reference",
-        "purpose": "Policy prose and lead. Upright. max(17px, 22u), line 1.5; 65 to 75 characters a line on landscape; tablet max(17px, 14u), at most 32em; portrait max(16px, 17u). Policy title is upright 72u (tablet 36u, portrait 42u); date line italic max(17px, 28.5u) (tablet max(16px, 14u), portrait max(16px, 17u)); margin label italic 40u, max-width 296u with text-wrap: balance (tablet 24u, portrait 30u, no max-width). Prose, lead and list items use text-wrap: pretty.",
-        "fontStyle": "normal"
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "The status pill and the footer: link columns, weight 700 column headings, and the Moon Dust legal line."
       }
-    },
-    "units": {
-      "note": "Frontmatter px values are comp units: equal to CSS px when the sheet is 1536 wide. Three artboards: landscape from 1060px, tablet 561 to 1059px, portrait 560px and below.",
-      "landscape": "--u: calc(min(100cqw, 2048px) / 1536)",
-      "tablet": "--u: calc(100cqw / 640); --pad-l: calc(32 * var(--u)); --pad-r: calc(28 * var(--u))",
-      "tabletFigureScale": "--k: 0.7 (561 to 640px, one column); --k: 0.55 (641 to 1059px, two columns)",
-      "portrait": "--u: calc(min(100cqw, 520px) / 390)",
-      "portraitFigureScale": "--k: 0.62"
     },
     "shadows": [
       {
-        "name": "saber-glow",
+        "name": "instrument-bloom",
         "value": "0 0 calc(6 * var(--u)) color-mix(in srgb, currentColor 55%, transparent), 0 0 calc(16 * var(--u)) color-mix(in srgb, currentColor 25%, transparent)",
-        "purpose": "Two-layer bloom in the element's own colour, from the app's SaberGlow blade: box-shadow on the guides and their knobs and on the hovered, focused or pressed button; text-shadow on the readouts. Static paint, never transitioned. Light, not elevation; nothing else glows."
+        "purpose": "Inside the card-measuring demo only: box-shadow on the guides and knobs, text-shadow on the readouts, in the element's own color. The instrument's light, kept from the iOS app. Not elevation; nothing outside the demo glows. Removed in print."
       },
       {
         "name": "guide-focus-ring",
-        "value": "0 0 0 2px var(--ink), 0 0 0 4px var(--control)",
-        "purpose": "Keyboard focus ring on a guide knob. A focus indicator, not elevation; the system has no shadow for depth."
+        "value": "0 0 0 2px var(--color-deep-space), 0 0 0 4px var(--color-lilac-mist)",
+        "purpose": "Keyboard focus ring on a guide's knob, drawn as spread shadows because the knob is a pseudo-element. A focus indicator, not elevation. The system has no shadow for depth."
       }
     ],
     "motion": [
       {
-        "name": "entrance-rings",
-        "value": "each ring: ring-spread .8s cubic-bezier(.16, 1, .3, 1) calc(var(--n) * 90ms) backwards (from opacity 0, scale .6); group: rings-glow 2.6s cubic-bezier(.45, 0, .2, 1) backwards (opacity .95 until 40%, then to .42)",
-        "purpose": "Homepage entrance, once per load: the chart rings spread and glow from the card, innermost first, radials last."
+        "name": "link-feedback",
+        "value": "transition: color .2s ease, text-decoration-color .2s ease",
+        "purpose": "Every link. The underline is always present and only its color changes: transparent (or currentColor at 50% in running text) to currentColor on hover. Kept under reduced motion."
       },
       {
-        "name": "entrance-card",
+        "name": "button-feedback",
+        "value": "transition: background-color .2s ease, scale .12s ease-out; :hover background color-mix(in srgb, var(--color-lilac-mist) 60%, var(--color-starlight)); :active scale .98",
+        "purpose": "Primary and small buttons. The press scale is removed under reduced motion; the color change stays."
+      },
+      {
+        "name": "header-edge",
+        "value": "animation: header-edge linear both; animation-timeline: scroll(); animation-range: 0 64px (from border-bottom-color: transparent, background-color: transparent)",
+        "purpose": "The sticky header's tint and 1px border fade in over the first 64px of scroll. Gated on scroll-timeline support and no-preference; otherwise the tint and border are always on."
+      },
+      {
+        "name": "page-cross-fade",
+        "value": "@view-transition { navigation: auto } ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .22s }",
+        "purpose": "Cross-fade between pages. Off under reduced motion (navigation: none)."
+      },
+      {
+        "name": "anchor-scroll",
+        "value": "scroll-behavior: smooth; scroll-padding-top: var(--header-height)",
+        "purpose": "In-page navigation, under no-preference only."
+      },
+      {
+        "name": "sky-in",
+        "value": "sky-in 1.6s ease-out backwards (from opacity 0)",
+        "purpose": "The live sky layer fades in once on load. Under no-preference only."
+      },
+      {
+        "name": "star-twinkle",
+        "value": "twinkle var(--t) ease-in-out var(--d) infinite alternate (opacity .06, scale .4 to opacity 1, scale 1); --t 2.5s to 7s, --d a random phase, peak fill --o .7 to 1; 6 to 28 stars (one per 40,000 square px of head) of 10 to 20px, at least 56px apart (32px at 1059px and below), 12px clear of text, buttons, cards and pictures",
+        "purpose": "Ambient, in the hero or page head of every page: four-point Starlight stars built by sky.js from a seed per path. Still points at opacity .6 under reduced motion."
+      },
+      {
+        "name": "meteor",
+        "value": "Web Animations: translate along 20 to 35deg for 1.1x its length, scaleX .15 to 1, opacity 0, 1 at 20%, .85 at 60%, 0; 500 to 900ms cubic-bezier(.3, .6, .5, 1); length 120 to 260px (half at 1059px and below); first at 2.5 to 4s, then every 7 to 16s, retry after 1s",
+        "purpose": "Ambient: a 2px Starlight streak over open sky while the head is in view, 16px clear of the h1, paragraphs, buttons and glass cards, never below the head. None while the tab is hidden or under reduced motion."
+      },
+      {
+        "name": "card-develop",
         "value": "card-develop .5s cubic-bezier(.16, 1, .3, 1) backwards (from opacity .01, scale .96)",
-        "purpose": "Homepage entrance: the sample card develops. Starts at .01 opacity so it counts as painted from the first frame. The reading waits for it."
-      },
-      {
-        "name": "entrance-lettering",
-        "value": "app title: rule-in (clip-path from the left) .6s cubic-bezier(.16, 1, .3, 1) .12s backwards; byline, description, status, button: fade-in .5s cubic-bezier(.16, 1, .3, 1) at .2s, .27s, .34s, .41s, backwards",
-        "purpose": "Homepage entrance: the title is ruled in, then the rest of the hero lettering fades in 70ms apart. Fills backwards only, so the page is whole without it. Never on reference pages."
-      },
-      {
-        "name": "entrance-plates",
-        "value": "plate-dusk .8s cubic-bezier(.16, 1, .3, 1) backwards (from opacity 0, scale .98): constellation-a .3s, galaxy .55s, clouds .8s, constellation-b 1.05s; sky layer: fade-in 1.6s ease-out backwards",
-        "purpose": "Homepage entrance: plates come out like stars at dusk. The sky layer fade is the one load fade reference pages share."
-      },
-      {
-        "name": "horizon-draw",
-        "value": "arc: stroke-dashoffset .9s cubic-bezier(.16, 1, .3, 1); ticks: .5s cubic-bezier(.16, 1, .3, 1) .4s",
-        "purpose": "Horizon scale drawn once on load, arc then ticks. Removed under reduced motion."
+        "purpose": "The demo's sample card on load. Starts at .01 opacity so it counts as painted from the first frame. Under no-preference only."
       },
       {
         "name": "reading",
         "value": "requestAnimationFrame: open 280ms cubic ease-in-out, then close 800ms exponential ease-out (top and bottom +120ms)",
-        "purpose": "Homepage focal moment, once per load: guides sweep in over the card (L/R 55/45, T/B 38/62) and draw back onto its printed border, the card's own reading (L/R 50/50, T/B 50/50), readouts recomputed live. Starts when the figure is on screen, the card image has loaded and developed and any page cross-fade has finished. A guide the visitor takes leaves the sequence. Not under reduced motion."
+        "purpose": "The demo's focal moment, once per load: the guides sweep in over the card (L/R 55/45, T/B 38/62) and draw back onto its printed border (L/R 50/50, T/B 50/50), readouts recomputed live. Starts when the figure is on screen and the card has loaded and developed. A guide the visitor takes leaves the sequence. Not under reduced motion."
       },
       {
         "name": "card-glint-sweep",
-        "value": "--gx: -25% to 125%, 700ms cubic-bezier(.45, 0, .2, 1) (Web Animations); band: linear-gradient(105deg, chalk 95% at --gx, transparent at +/-6%), mix-blend-mode: screen, edged by --card-ink 30% at +/-7%, masked to the card's alpha; rests at --gx: -30%",
-        "purpose": "One band of light across the card: once when the reading settles (every input), and again on re-entry at 40% visibility for inputs without a fine hover pointer. Never while a guide is dragged, never scroll-linked. Not under reduced motion."
+        "value": "--gx: -25% to 125%, 700ms cubic-bezier(.45, 0, .2, 1) (Web Animations); band: linear-gradient(105deg, Starlight 95% at --gx, transparent at +/-6%), mix-blend-mode: screen, edged by --card-ink 30% at +/-7%, masked to the card's alpha; rests at --gx: -30%",
+        "purpose": "One band of light across the sample card: once when the reading settles, and again each time the figure returns to 40% visibility on inputs without a fine hover pointer. Never while a guide is held. Not under reduced motion."
       },
       {
         "name": "pointer-light",
-        "value": "radial-gradient(circle at var(--mx) var(--my), chalk 95%, chalk 45% 9%, transparent 24%), mix-blend-mode: screen; opacity .5s cubic-bezier(.16, 1, .3, 1) in, .15s ease-out out",
-        "purpose": "Fine hover pointers only: a chalk spot follows the pointer on the card while the figure tilts; out when a guide is hovered, focused or dragged. Chalk only, no card-ink ring."
-      },
-      {
-        "name": "rings-turn",
-        "value": "rings-turn 150s linear infinite (rotate 360deg about the card centre)",
-        "purpose": "Ambient: the chart rings turn inside their fixed clip box. Not under reduced motion."
-      },
-      {
-        "name": "star-twinkle",
-        "value": "twinkle var(--t) ease-in-out var(--d) infinite alternate (opacity .06, scale .4 to opacity 1, scale 1); --t 2.5s to 7s, --d a random phase, peak fill --o .7 to 1; up to 28 stars of 10 to 20u, 56u apart (32u at 1059px and below), 12u clear of lettering, the instrument and the constellations",
-        "purpose": "Ambient, every page: four-point chalk stars built by sky.js, seeded per path. Still points at opacity .6 under reduced motion."
-      },
-      {
-        "name": "meteor",
-        "value": "Web Animations: translate along 20 to 35deg for 1.1x its length, scaleX .15 to 1, opacity 0, 1 at 20%, .85 at 60%, 0; 500 to 900ms cubic-bezier(.3, .6, .5, 1); length 120 to 260u (half at 1059px and below); first at 2.5 to 4s, then every 7 to 16s, retry after 1s",
-        "purpose": "Ambient, every page: a chalk streak over open sky only. Homepage: while the chart is at least 40% in view, never below it, 16u clear of the masthead, figure, hero lettering and button. Reference pages: while the head is in view, never below it. None while the tab is hidden or under reduced motion."
-      },
-      {
-        "name": "status-ripple",
-        "value": "ripple 3s cubic-bezier(.16, 1, .3, 1) 1.4s infinite (opacity .6, scale 1 to opacity 0, scale 2.2 at 55%)",
-        "purpose": "Ambient: a thinner chalk ring leaves the coming-soon ring. Not under reduced motion."
+        "value": "radial-gradient(circle at var(--mx) var(--my), Starlight 95%, Starlight 45% 9%, transparent 24%), mix-blend-mode: screen; opacity .5s cubic-bezier(.16, 1, .3, 1) in, .15s ease-out out",
+        "purpose": "Fine hover pointers only: a spot of light follows the pointer on the card while the figure tilts; out when a guide is hovered, focused or dragged."
       },
       {
         "name": "knob-invitation",
         "value": "knob-ripple 4.4s cubic-bezier(.25, .6, .4, 1) calc(2s + var(--nth) * .8s) infinite (opacity 1, scale 1 to opacity 0, scale 2.8 at 27%); order left, top, right, bottom",
-        "purpose": "A control-blue ring ripples off one knob at a time until the visitor first presses or focuses a guide; the hovered guide holds still. Needs the script. Not under reduced motion."
-      },
-      {
-        "name": "cloud-drift",
-        "value": "cloud-drift 30s ease-in-out -15s infinite alternate (translateX -20u to 20u)",
-        "purpose": "Ambient: the clouds drift, starting mid-swing. Not under reduced motion."
-      },
-      {
-        "name": "pointer-depth",
-        "value": "translate: calc(var(--px) * var(--depth) * var(--u) * -1) calc(var(--py) * var(--depth) * var(--u) * -1); transition: translate .6s cubic-bezier(.16, 1, .3, 1); --depth: rings 3, sky 5, constellations 14, clouds 22, galaxy 30; 641 to 1059px: constellations 7, galaxy 20; 640px and below: clouds 0; 560px and below: galaxy 0; planet limb none",
-        "purpose": "Fine hover pointers, every page, any width: plates shift against the pointer by depth (--px/--py are -1 to 1 from the window centre, written at most every 100ms on the moving layers). Reference pages: the sky and their one constellation. Not under reduced motion."
+        "purpose": "A guide-blue ring ripples off one knob at a time until the visitor first takes or focuses a guide; a hovered guide holds still. Needs the script. Not under reduced motion."
       },
       {
         "name": "figure-tilt",
         "value": "transform: perspective(calc(1400 * var(--u))) rotateX(calc(var(--ty) * -8deg)) rotateY(calc(var(--tx) * 8deg)); transition: transform .5s cubic-bezier(.16, 1, .3, 1)",
-        "purpose": "Media (hover: hover) and (pointer: fine), any width: the figure turns up to 8 degrees toward a mouse pointer over it. Chosen by input, never by width."
+        "purpose": "Media (hover: hover) and (pointer: fine): the demo's figure turns up to 8 degrees toward the pointer. Chosen by input, never by width."
       },
       {
         "name": "figure-flatten",
@@ -340,203 +500,65 @@
       },
       {
         "name": "figure-tip",
-        "value": "card-tip linear both; animation-timeline: view() of the figure; animation-range: exit 0% exit 100% (to perspective(1400u) rotateX(6deg))",
-        "purpose": "Media not ((hover: hover) and (pointer: fine)), any width: the figure tips back as it scrolls up and out. Absent without scroll-timeline support and under reduced motion."
+        "value": "card-tip linear both; animation-timeline: view(); animation-range: exit 0% exit 100% (to perspective(1400u) rotateX(6deg))",
+        "purpose": "Every input without a fine hover pointer: the figure tips back as it scrolls up and out. Absent without view-timeline support and under reduced motion."
       },
       {
-        "name": "plate-lag",
-        "value": "lag linear both on the hero view timeline, animation-range: exit 0% exit 100% (translateY): landscape constellation-a 36u, constellation-b 48u, galaxy 64u; 1059px and below 12u, 16u, galaxy 22u, clouds 18u; planet limb: limb-rise from translateY(50u), entry 0% entry 100% of About",
-        "purpose": "Homepage, any input: far plates fall behind the hero as it leaves; the planet limb rises into About. Gated on scroll-timeline support and no-preference."
+        "name": "guide-emphasis",
+        "value": "width .12s ease-out, height .12s ease-out (line 2.5u to 4u, knob 7u to 11u)",
+        "purpose": "A guide's line and knob thicken on hover, focus and drag. Instant under reduced motion."
       },
       {
-        "name": "band-reveal",
-        "value": "on each band view timeline, linear both: rule scaleX(0) to 1 from the left, entry 0% entry 100% (colophon entry 0% entry 80%); spine ring ring-plot (opacity 0, scale .3), entry 0% entry 70% (contact, colophon 60%); heading rule-in clip, entry 0% entry 60%; text fade-in, entry 35% entry 100%",
-        "purpose": "Homepage only: a band is ruled, plotted and revealed as it enters, complete by the time it is wholly in view. Bands in view at load are whole (.is-ruled). The colophon line is never delayed. Gated on scroll-timeline support and no-preference."
-      },
-      {
-        "name": "section-ring-plot",
-        "value": "ring-plot linear both on each section view timeline; animation-range: entry 0% entry 160px (colophon entry 0% entry 60%)",
-        "purpose": "Reference pages: each section's spine ring is plotted as it scrolls in. The text never waits."
+        "name": "readout-weight",
+        "value": "font-weight .12s ease-out (600 to 700)",
+        "purpose": "The readout a held or focused guide drives takes weight. Kept under reduced motion."
       },
       {
         "name": "guide-glide",
         "value": "260ms exponential ease-out",
-        "purpose": "Double-click reset and Home/End. A jump under reduced motion."
-      },
-      {
-        "name": "reading-mark",
-        "value": "clip-path position on animation-timeline: scroll(root block), linear",
-        "purpose": "Control-blue tick with arrowhead on the spine, every page, showing scroll position. Kept under reduced motion; absent without scroll-timeline support."
-      },
-      {
-        "name": "page-cross-fade",
-        "value": "@view-transition { navigation: auto } ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .22s }",
-        "purpose": "Whole-sheet cross-fade between pages. Nothing is named, because a named masthead or spine jumps when the old page was scrolled. Kept under reduced motion."
-      },
-      {
-        "name": "masthead-underline",
-        "value": "clip-path .2s cubic-bezier(.16, 1, .3, 1) in, .12s ease-out out",
-        "purpose": "Rule ruled in from the left under the wordmark and nav links on hover and keyboard focus. Instant under reduced motion. The masthead takes no other motion."
-      },
-      {
-        "name": "star-turn",
-        "value": "transform: rotate(45deg) .5s cubic-bezier(.16, 1, .3, 1) in, .25s out",
-        "purpose": "Wordmark star on hover and keyboard focus. Removed under reduced motion."
-      },
-      {
-        "name": "link-thickness",
-        "value": "text-decoration-thickness .15s ease-out",
-        "purpose": "Text links and colophon links thicken on hover. Kept under reduced motion."
-      },
-      {
-        "name": "button-wipe",
-        "value": "@property --wipe (<percentage>, 0%); :hover, :active { --wipe: 100% }; fill and ink label clip-path: inset(0 calc(100% - var(--wipe)) 0 0); transition: --wipe .22s cubic-bezier(.16, 1, .3, 1) in, .15s ease-out out; transform .1s ease-out; :active { transform: scale(.97) }",
-        "purpose": "Primary button: the fill is ruled in from the left and the label turns ink along the same edge. Under reduced motion the fill arrives at once and the press scale is removed."
-      },
-      {
-        "name": "guide-emphasis",
-        "value": "width .12s ease-out, height .12s ease-out",
-        "purpose": "Guide line and knob thicken on hover, focus and drag. Instant under reduced motion."
-      },
-      {
-        "name": "readout-weight",
-        "value": "font-weight .12s ease-out (500 to 700)",
-        "purpose": "The readout a dragged or focused guide drives. Kept under reduced motion."
-      },
-      {
-        "name": "anchor-scroll",
-        "value": "scroll-behavior: smooth",
-        "purpose": "In-page navigation. Auto under prefers-reduced-motion."
+        "purpose": "Double-click reset and Home/End on a guide."
       },
       {
         "name": "reduced-motion",
-        "value": "@media (prefers-reduced-motion: reduce); every entrance, loop, depth, tilt, tip, glint and scroll-linked reveal sits under no-preference in site.css and is checked again in site.js and sky.js",
-        "purpose": "No entrance, reading, glint, meteors, twinkle, ripples, drift, depth, tilt, tip or scroll-linked motion; bands whole at every scroll position; stars still at opacity .6. Colour, weight and thickness feedback, the reading mark and the page cross-fade stay."
+        "value": "@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none } .btn:active { scale: none } .sky-star { opacity: .6 } .guide::before, .guide::after { transition: none } }; every animation sits under no-preference",
+        "purpose": "No twinkle, meteors, sky fade, header fade, card entrance, reading, glint, ripple, tilt, tip, cross-fade or smooth scroll. Color and weight feedback stay; the header keeps its tint and border."
       }
     ],
     "breakpoints": [
       {
-        "name": "landscape-plate",
-        "value": "min-width: 1060px"
+        "name": "gutter",
+        "value": "min-width: 640px",
+        "purpose": "--page-gutter and --card-padding go from 16px to 24px."
       },
       {
-        "name": "tablet-plate",
-        "value": "min-width: 561px and max-width: 1059px"
+        "name": "columns",
+        "value": "min-width: 720px",
+        "purpose": "Card grid two across, header button shown and nav gap 32px, banner in a row, footer four columns, screenshots 240px."
       },
       {
-        "name": "tablet-two-column",
-        "value": "min-width: 641px and max-width: 1059px"
-      },
-      {
-        "name": "portrait-plate",
-        "value": "max-width: 560px"
-      },
-      {
-        "name": "portrait-and-tablet-shared",
-        "value": "max-width: 1059px"
-      },
-      {
-        "name": "sheet-cap",
-        "value": "min-width: 2049px"
+        "name": "split",
+        "value": "min-width: 900px",
+        "purpose": "Split hero and feature band in two columns; the demo centers in its column."
       },
       {
         "name": "coarse-pointer",
-        "value": "pointer: coarse"
+        "value": "pointer: coarse",
+        "purpose": "Small button 44px tall, guide hit area 44px, footer link gaps become padding."
       },
       {
         "name": "fine-hover-pointer",
-        "value": "(hover: hover) and (pointer: fine)"
+        "value": "(hover: hover) and (pointer: fine)",
+        "purpose": "The demo tilts toward the pointer; other inputs get the scroll tip."
+      },
+      {
+        "name": "demo-narrow",
+        "value": "@container (max-width: 339.98px)",
+        "purpose": "The demo's grades move to one line under the caption."
       },
       {
         "name": "print",
-        "value": "@media print; @page { margin: 16mm 18mm }; Letter (about 680px) and A4 (about 658px) both land in tablet-two-column"
-      }
-    ],
-    "opacity": [
-      {
-        "name": "reference-rings",
-        "value": "0.42",
-        "purpose": "Dotted rings and radials behind the figure."
-      },
-      {
-        "name": "secondary-line",
-        "value": "0.6",
-        "purpose": "Band divider and horizon arc and ticks."
-      }
-    ],
-    "ground": [
-      {
-        "name": "sky-texture",
-        "value": "url(plates/sky-texture-black.png) repeat; background-size: calc(512 * var(--u)); tablet calc(320 * var(--u)); portrait calc(390 * var(--u))",
-        "purpose": "One 640px square tile carrying the star field and print mottle, neutral on black; the original blue tile (sky-texture.png) stays in the repository as its source. Three tiles across the landscape artboard, two across the tablet one, one per sheet width on portrait. Above the 2048px cap it continues on the page, centred, at calc(2048px * 512 / 1536)."
-      },
-      {
-        "name": "held-back-stars-wash",
-        "value": "::before { inset: -4px -12px; border-radius: 24px; background: var(--ground); opacity: .72; filter: blur(14px); z-index: -1; pointer-events: none }",
-        "purpose": "Portrait and tablet plates (max-width: 1059px): a feathered wash of the printed ground (--ground, #050505) behind the app name, description, status line, band text and colophon line. The sheet is isolated so washes sit above the texture and below all lettering. Not elevation and never a visible panel."
-      },
-      {
-        "name": "policy-prose-wash",
-        "value": "::before { inset: -8px -20px; border-radius: 40px; background: var(--ground); opacity: .66; filter: blur(18px); z-index: -1; pointer-events: none }",
-        "purpose": "Reference pages, every width: behind the lead and section prose, in the printed ground so no lighter field shows. Portrait and tablet (max-width: 1059px): inset -8px -12px, and also behind the title, date line and margin labels."
-      }
-    ],
-    "browserChrome": [
-      {
-        "name": "color-scheme",
-        "value": "dark",
-        "purpose": "Native controls and scrollbars render for a dark page."
-      },
-      {
-        "name": "scrollbar-color",
-        "value": "color-mix(in srgb, var(--chalk) 45%, var(--ink)) var(--ink)",
-        "purpose": "A thumb mixed from chalk and ink on an ink track. Browser furniture, not a plate colour; do not use this mix on the sheet."
-      }
-    ],
-    "masks": [
-      {
-        "name": "engraving-luminance",
-        "value": "mask-mode: luminance; mask-image: url(plate), url(plate); mask-composite: intersect; mask-size: 100% 100%; filter: grayscale(1)",
-        "purpose": "Clouds and planet limb: drops the mid-tone fill so only bright line work prints on the ground; greyed so it prints neutral on black."
-      },
-      {
-        "name": "galaxy-floor",
-        "value": "mask-mode: luminance; mask-image: url(galaxy), linear-gradient(#fff5, #fff5); mask-composite: add; mask-size: 100% 100%; filter: grayscale(1) brightness(.85) contrast(.85)",
-        "purpose": "Galaxy only: luminance mask plus a flat floor of about one third so the faint outer arms keep their footprint; greyed and toned down so the core is not a white blob."
-      },
-      {
-        "name": "sheet-edge-fade",
-        "value": "mask-image: linear-gradient(to right, #000 96%, transparent)",
-        "purpose": "Right edge of the sheet above the 2048px cap."
-      }
-    ],
-    "measure": [
-      {
-        "name": "reference-prose-width",
-        "value": "min(max(calc(700 * var(--u)), 31.8em), calc(100cqw - 504 * var(--u)))",
-        "purpose": "Policy prose on the landscape plate: 700u, held at 31.8em once the font floors at 17px (65 to 75 characters a line), stopped 40u short of the sheet's right edge. Portrait: auto."
-      }
-    ],
-    "print": [
-      {
-        "name": "paper-tokens",
-        "value": ":root { color-scheme: light; print-color-adjust: exact; --ink: #fff; --chalk: #111; --guide: #1a6fd0; --control: var(--chalk) } .readout { color: var(--chalk) }",
-        "purpose": "White paper, near-black type, a guide blue dark enough for paper, control as text colour. Readouts print in the text colour, not their verdict colour; corner marks keep --mark red. Exact colour adjustment because rules and guides are backgrounds."
-      },
-      {
-        "name": "print-reset",
-        "value": "*, ::before, ::after { animation: none !important; transition: none !important; box-shadow: none !important; text-shadow: none !important } .measure { transform: none !important } .page .sheet { background: none; min-height: 0 }",
-        "purpose": "No animation, scroll or view timeline, transition or glow; the figure prints flat, every reveal at rest, and the ground texture is dropped."
-      },
-      {
-        "name": "print-hidden",
-        "value": ".axis, .sky, .chart-rings, .plate:not(.sample-card), .card-glint, .knob-ring, .nav { display: none }; status ripple, masthead and section rings, and every ground wash: content: none",
-        "purpose": "Night-sky decoration, the spine with its rings and reading mark, and the navigation do not print. The sample card, guides, readouts, horizon arc, section rules and the full colophon do."
-      },
-      {
-        "name": "print-reference-prose",
-        "value": ".policy-lead, .policy-text { font-size: 11.5pt } .policy-section { break-inside: avoid } .policy-section h2, .band-heading { break-after: avoid } a[href^=\"http\"]::after { content: \" (\" attr(href) \")\" } with overflow-wrap: anywhere",
-        "purpose": "Reference pages on paper: sections kept whole, headings kept with their sections, outside links print their address."
+        "value": "@media print",
+        "purpose": "Light ground, dark text, sky, glows and navigation hidden, buttons outlined, the demo flat with guides in #1a6fd0."
       }
     ]
   },
@@ -545,170 +567,101 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The one outlined control-blue action on the sheet. On hover the fill is ruled in from the left and the label turns ink along the same edge; it glows while hovered, focused or pressed and scales to 0.97 on press. The build drives one registered property (--wipe); this snippet clips the two layers directly.",
-      "html": "<a class=\"ds-cta\" href=\"#\" data-label=\"Email the studio\">Email the studio</a>",
-      "css": ".ds-cta { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; width: 318px; height: 67px; box-sizing: border-box; padding-bottom: 8px; border: 3px solid var(--control); border-radius: 12px; color: var(--control); background: transparent; font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; font-size: 34px; line-height: 1; text-decoration: none; transition: transform .1s ease-out; } .ds-cta::before, .ds-cta::after { position: absolute; inset: -3px; box-sizing: border-box; border-radius: inherit; clip-path: inset(0 100% 0 0); transition: clip-path .15s ease-out; } .ds-cta::before { content: ''; z-index: -1; background: var(--control); } .ds-cta::after { content: attr(data-label); display: flex; align-items: center; justify-content: center; border: 3px solid transparent; padding-bottom: 8px; color: var(--ink); } .ds-cta:is(:hover, :active)::before, .ds-cta:is(:hover, :active)::after { clip-path: inset(0); transition: clip-path .22s cubic-bezier(.16, 1, .3, 1); } .ds-cta:active { transform: scale(.97); } .ds-cta:focus-visible { outline: 2px solid var(--control); outline-offset: 4px; } .ds-cta:is(:hover, :focus-visible, :active) { box-shadow: 0 0 6px color-mix(in srgb, currentColor 55%, transparent), 0 0 16px color-mix(in srgb, currentColor 25%, transparent); } @media (prefers-reduced-motion: reduce) { .ds-cta, .ds-cta::before, .ds-cta::after { transition: none !important; } .ds-cta:active { transform: none; } }"
+      "description": "The one filled action: lilac fill, deep-space label, 16px radius, 48px tall. Moves toward Starlight on hover and scales to .98 when pressed.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Email the studio</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border: 1px solid transparent; border-radius: var(--radius-buttons); background: var(--color-lilac-mist); color: var(--color-deep-space); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.375; text-decoration: none; transition: background-color .2s ease, scale .12s ease-out; } .ds-btn-primary:hover { background: color-mix(in srgb, var(--color-lilac-mist) 60%, var(--color-starlight)); } .ds-btn-primary:active { scale: .98; } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-btn-primary:active { scale: none; } }"
     },
     {
-      "name": "Masthead Navigation",
+      "name": "Small Button",
+      "kind": "button",
+      "refersTo": "button-small",
+      "description": "The header's action: the same fill and label at 8px radius, 36px tall (44px on touch screens). Hidden under 720px.",
+      "html": "<a class=\"ds-btn-small\" href=\"#\">Email the studio</a>",
+      "css": ".ds-btn-small { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 6px 16px; border: 1px solid transparent; border-radius: var(--radius-small-buttons); background: var(--color-lilac-mist); color: var(--color-deep-space); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.375; text-decoration: none; transition: background-color .2s ease, scale .12s ease-out; } .ds-btn-small:hover { background: color-mix(in srgb, var(--color-lilac-mist) 60%, var(--color-starlight)); } .ds-btn-small:active { scale: .98; } .ds-btn-small:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; } @media (pointer: coarse) { .ds-btn-small { min-height: 44px; } }"
+    },
+    {
+      "name": "Navigation Header",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "Star mark and italic wordmark at left (the homepage's h1), upright text links \"Apps\", \"About\", \"Contact\" at right, closed by a chalk rule. On hover a rule is ruled in from the left under the text and the star turns an eighth. The masthead takes no other motion.",
-      "html": "<div class=\"ds-masthead\"><a class=\"ds-wordmark\" href=\"#\"><svg viewBox=\"0 0 50 46\" aria-hidden=\"true\"><polygon points=\"25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97\"/></svg><span>Made of Stardust</span></a><nav class=\"ds-nav\"><a href=\"#\">Apps</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav></div>",
-      "css": ".ds-masthead { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 10px 24px; background: var(--ink); color: var(--chalk); border-bottom: 2px solid var(--chalk); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; } .ds-wordmark { display: inline-flex; align-items: center; gap: 23px; color: inherit; text-decoration: none; font-size: 45px; font-style: italic; letter-spacing: -0.015em; line-height: 1.1; white-space: nowrap; } .ds-wordmark svg { width: 50px; height: 46px; fill: var(--chalk); } .ds-nav { display: flex; gap: 56px; } .ds-nav a { color: inherit; text-decoration: none; font-size: 29px; line-height: 1.2; } .ds-wordmark span, .ds-nav a { position: relative; } .ds-wordmark span::after, .ds-nav a::after { content: ''; position: absolute; left: 0; right: 0; top: calc(50% + .33em + 6px); height: 2px; background: currentColor; clip-path: inset(0 100% 0 0); transition: clip-path .12s ease-out; } .ds-wordmark:is(:hover, :focus-visible) span::after, .ds-nav a:is(:hover, :focus-visible)::after { clip-path: inset(0); transition: clip-path .2s cubic-bezier(.16, 1, .3, 1); } .ds-wordmark svg { transition: transform .25s cubic-bezier(.16, 1, .3, 1); } .ds-wordmark:is(:hover, :focus-visible) svg { transform: rotate(45deg); transition-duration: .5s; } .ds-masthead a:focus-visible { outline: 2px solid var(--control); outline-offset: 4px; }"
+      "description": "Sticky 64px header over a 12px backdrop blur: lilac star mark and weight-600 name left, links at 16px weight 460, small button right. Shown here in its scrolled state, with the canvas tint and the 1px Orbit Line border; at the top of a page both are clear.",
+      "html": "<div class=\"ds-header\"><a class=\"ds-wordmark\" href=\"#\"><svg class=\"ds-star\" viewBox=\"0 0 50 46\" aria-hidden=\"true\"><polygon points=\"25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97\"/></svg><span>Made of Stardust</span></a><nav class=\"ds-nav\"><a href=\"#\">Apps</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav></div>",
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 64px; padding-inline: 24px; border-bottom: 1px solid var(--color-orbit-line); background: color-mix(in srgb, var(--color-deep-space) 72%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: var(--color-starlight); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.5; } .ds-wordmark { display: flex; align-items: center; gap: 8px; color: inherit; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; text-decoration: none; } .ds-star { flex: none; width: 24px; height: 22px; fill: var(--color-lilac-mist); } .ds-nav { display: flex; gap: 32px; } .ds-nav a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: inherit; text-decoration: underline transparent; text-underline-offset: .2em; transition: text-decoration-color .2s ease; } .ds-nav a:hover { text-decoration-color: currentColor; } .ds-header a:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; }"
     },
     {
-      "name": "Status Mark (coming soon)",
-      "kind": "custom",
-      "refersTo": "status-mark-open",
-      "description": "Open plotted ring beside an italic status line. State as a mark, never a badge. Every 3s a thinner chalk ring ripples off it; no ripple under reduced motion.",
-      "html": "<p class=\"ds-status\"><span class=\"ds-status-ring\" aria-hidden=\"true\"></span>Coming soon to the App Store</p>",
-      "css": ".ds-status { display: flex; align-items: center; gap: 22px; margin: 0; padding: 12px; background: var(--ink); color: var(--chalk); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; font-size: 33px; font-style: italic; line-height: 40px; letter-spacing: -0.015em; } .ds-status-ring { position: relative; box-sizing: border-box; flex: none; width: 29px; height: 29px; border: 2.5px solid var(--chalk); border-radius: 50%; } .ds-status-ring::after { content: ''; position: absolute; inset: -2.5px; border: 1.5px solid var(--chalk); border-radius: 50%; opacity: 0; } @media (prefers-reduced-motion: no-preference) { .ds-status-ring::after { animation: ds-ripple 3s cubic-bezier(.16, 1, .3, 1) 1.4s infinite; } } @keyframes ds-ripple { 0% { opacity: .6; scale: 1; } 55%, 100% { opacity: 0; scale: 2.2; } }"
+      "name": "Glass App Card",
+      "kind": "card",
+      "refersTo": "glass-card",
+      "description": "The signature: a glass card floating over the hero's sky. App icon at the iOS radius, name at 19px weight 700 linking to the app's page, the approved description, an optional status pill, and a violet Learn more link. No shadow. The icon here is a stand-in tile; the build uses the app's own icon image.",
+      "html": "<article class=\"ds-app-card\"><span class=\"ds-app-icon\"><svg class=\"ds-star\" viewBox=\"0 0 50 46\" aria-hidden=\"true\"><polygon points=\"25.00,0.00 25.84,20.97 31.36,16.64 27.03,22.16 50.00,23.00 27.03,23.84 31.36,29.36 25.84,25.03 25.00,46.00 24.16,25.03 18.64,29.36 22.97,23.84 0.00,23.00 22.97,22.16 18.64,16.64 24.16,20.97\"/></svg></span><h3 class=\"ds-app-name\"><a href=\"#\">Grade Expectations</a></h3><p>Measure left/right and top/bottom centering on Pokémon, sports and TCG cards and see how it stacks up against PSA, BGS and CGC standards before you send it in.</p><span class=\"ds-pill\">Coming soon to the App Store</span><a class=\"ds-learn-more\" href=\"#\">Learn more</a></article>",
+      "css": ".ds-app-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; max-width: 468px; padding: 16px; border: 1px solid var(--glass-line); border-radius: var(--radius-cards); background: var(--glass-fill); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: var(--color-starlight); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.5; } .ds-app-card p, .ds-app-name { margin: 0; } .ds-app-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 22.37%; background: var(--color-deep-space); outline: 1px solid var(--glass-line); outline-offset: -1px; } .ds-app-icon .ds-star { width: 28px; fill: var(--color-lilac-mist); } .ds-app-name { font-size: 19px; font-weight: 700; line-height: 1.5; } .ds-app-name a { color: inherit; } .ds-app-card a { text-decoration: underline transparent; text-underline-offset: .2em; transition: text-decoration-color .2s ease; } .ds-app-card a:hover { text-decoration-color: currentColor; } .ds-app-card a:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; } .ds-pill { display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: var(--radius-pills); background: color-mix(in srgb, var(--color-lilac-mist) 12%, transparent); color: var(--color-lilac-mist); font-size: 14px; } .ds-pill::before { content: ''; flex: none; width: 8px; height: 8px; border: 1.5px solid; border-radius: 50%; } .ds-learn-more { display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; color: var(--color-nebula-violet); }"
     },
     {
-      "name": "Band",
-      "kind": "custom",
-      "refersTo": "band-heading",
-      "description": "A section as a strip of the plate: opening rule, italic heading, short divider, italic text. No box. Tablet: heading | text on one baseline, no divider; portrait: stacked. On the homepage it is ruled, plotted and revealed on scroll, complete by the time it is wholly in view.",
-      "html": "<section class=\"ds-band\"><h2>About</h2><p>An iOS developer in New York City and the founder of the studio. Write to <a href=\"#\">the studio</a>.</p></section>",
-      "css": ".ds-band { display: grid; grid-template-columns: 276px 1fr; align-items: start; padding: 30px 24px 36px 70px; background: var(--ink); color: var(--chalk); border-top: 2px solid var(--chalk); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; } .ds-band h2 { margin: 0; font-size: 68px; font-style: italic; font-weight: 400; line-height: 80px; } .ds-band p { margin: 6px 0 0; padding: 8px 0 20px 40px; border-left: 2px solid color-mix(in srgb, var(--chalk) 60%, transparent); max-width: 660px; font-size: 28.5px; font-style: italic; line-height: 34px; letter-spacing: -0.015em; } .ds-band a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; } .ds-band a:hover { text-decoration-thickness: 3px; } .ds-band a:focus-visible { outline: 2px solid var(--control); outline-offset: 4px; }"
+      "name": "Surface Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Content on the plain canvas: Nebula Slate, 1px Orbit Line border, 16px radius, 24px padding (16px under 640px). A link in its text is violet and underlined at rest at half strength, full on hover.",
+      "html": "<article class=\"ds-card\"><h3>Privacy and support</h3><p>Your card photos stay on your device, and there is no account. Read the <a href=\"#\">privacy policy</a>, or visit <a href=\"#\">Support</a> for help.</p></article>",
+      "css": ".ds-card { max-width: calc(36em + 48px); padding: 24px; border: 1px solid var(--color-orbit-line); border-radius: var(--radius-cards); background: var(--color-nebula-slate); color: var(--color-starlight); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.5; } .ds-card h3 { margin: 0; font-size: 28px; font-weight: 460; line-height: 1.14; letter-spacing: -.022em; text-wrap: balance; } .ds-card p { margin: 12px 0 0; } .ds-card a { color: var(--color-nebula-violet); text-decoration: underline color-mix(in srgb, currentColor 50%, transparent); text-underline-offset: .2em; transition: text-decoration-color .2s ease; } .ds-card a:hover { text-decoration-color: currentColor; } .ds-card a:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; }"
     },
     {
-      "name": "Measurement Readout",
-      "kind": "custom",
-      "refersTo": "readout",
-      "description": "Centering ratio in its verdict colour (crawl gold at 50/50, as shown) with the saber glow, italic 500, 700 while its guide is held or focused; recomputed and recoloured as the guides move. The value sits in a fixed-width box so the label holds still.",
-      "html": "<p class=\"ds-readout\">T/B <output>50/50</output></p>",
-      "css": ".ds-readout { margin: 0; padding: 12px; background: var(--ink); color: var(--v-gold); text-shadow: 0 0 6px color-mix(in srgb, currentColor 55%, transparent), 0 0 16px color-mix(in srgb, currentColor 25%, transparent); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; font-size: 30px; font-style: italic; font-weight: 500; line-height: 40px; white-space: nowrap; transition: font-weight .12s ease-out; } .ds-readout:hover { font-weight: 700; } .ds-readout output { font: inherit; display: inline-block; width: 2.77em; text-align: start; }"
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "States a fact, such as an app's availability. Lilac text at 14px on lilac at 12%, with a small ring before the text. Not a button.",
+      "html": "<span class=\"ds-status-pill\">Coming soon to the App Store</span>",
+      "css": ".ds-status-pill { display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: var(--radius-pills); background: color-mix(in srgb, var(--color-lilac-mist) 12%, transparent); color: var(--color-lilac-mist); font-family: var(--font-inter); font-weight: 460; font-size: 14px; line-height: 1.5; } .ds-status-pill::before { content: ''; flex: none; width: 8px; height: 8px; border: 1.5px solid; border-radius: 50%; }"
     },
     {
-      "name": "Measurement Guide",
+      "name": "Prose Section",
       "kind": "custom",
-      "description": "A draggable guide-blue line with a knob, both carrying the saber glow; thickens on hover, focus and drag. Slider semantics in the build. Until first touch a control-blue ring ripples off the knobs in turn, and the figure is flat whenever a guide is hovered, focused or dragged.",
-      "html": "<div class=\"ds-guide-stage\"><div class=\"ds-guide\" tabindex=\"0\" role=\"slider\" aria-label=\"Left guide\" aria-valuemin=\"4\" aria-valuemax=\"58\" aria-valuenow=\"32\"></div></div>",
-      "css": ".ds-guide-stage { position: relative; height: 160px; background: var(--ink); } .ds-guide { --line: 2.5px; --knob: 7px; position: absolute; left: 50%; top: 12px; bottom: 12px; width: 24px; margin-left: -12px; cursor: ew-resize; outline: none; color: var(--guide); } .ds-guide::before, .ds-guide::after { content: ''; position: absolute; left: 50%; background: currentColor; box-shadow: 0 0 6px color-mix(in srgb, currentColor 55%, transparent), 0 0 16px color-mix(in srgb, currentColor 25%, transparent); transition: width .12s ease-out, height .12s ease-out; } .ds-guide::before { top: 0; bottom: 0; width: var(--line); transform: translateX(-50%); } .ds-guide::after { top: 50%; width: var(--knob); height: var(--knob); border-radius: 50%; transform: translate(-50%, -50%); } .ds-guide:hover, .ds-guide:focus-visible { --line: 4px; --knob: 11px; } .ds-guide:focus-visible::after { box-shadow: 0 0 0 2px var(--ink), 0 0 0 4px var(--control); }"
+      "refersTo": "text-link",
+      "description": "Reference pages: one column 36em wide, 28px headings, 16px text at 1.5, sections divided by a 1px Orbit Line with 40px of space each side, Moon Dust list markers, links underlined at rest at half strength.",
+      "html": "<div class=\"ds-prose\"><section><h2>Camera and photos</h2><p>If the app cannot use the camera or your photos, open Settings, find Grade Expectations, and allow Camera or Photos.</p></section><section><h2>Privacy</h2><p>Your card photos stay on your device. The <a href=\"#\">privacy policy</a> has the detail.</p><ul><li>No account.</li><li>No server for the app.</li></ul></section></div>",
+      "css": ".ds-prose { max-width: 36em; color: var(--color-starlight); font-family: var(--font-inter); font-weight: 460; font-size: 16px; line-height: 1.5; } .ds-prose section { padding-block: 40px; } .ds-prose section + section { border-top: 1px solid var(--color-orbit-line); } .ds-prose h2 { margin: 0; font-size: 28px; font-weight: 460; line-height: 1.14; letter-spacing: -.022em; text-wrap: balance; } .ds-prose p, .ds-prose ul { margin: 16px 0 0; } .ds-prose ul { padding-left: 1.25em; } .ds-prose li + li { margin-top: 8px; } .ds-prose li::marker { color: var(--color-moon-dust); } .ds-prose a { color: var(--color-nebula-violet); text-decoration: underline color-mix(in srgb, currentColor 50%, transparent); text-underline-offset: .2em; transition: text-decoration-color .2s ease; } .ds-prose a:hover { text-decoration-color: currentColor; } .ds-prose a:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; }"
     },
     {
-      "name": "Declination Axis",
-      "kind": "custom",
-      "refersTo": "axis-ring",
-      "description": "Left-edge coordinate spine with major and minor ticks, degree labels, and rings where section rules meet it.",
-      "html": "<div class=\"ds-axis\"><span class=\"ds-axis-label\" style=\"top:36px\">+15°</span><span class=\"ds-axis-label\" style=\"top:107.8px\">0°</span><span class=\"ds-axis-ring\" style=\"top:98.8px\"></span><span class=\"ds-axis-label\" style=\"top:179.6px\">−15°</span></div>",
-      "css": ".ds-axis { position: relative; width: 96px; height: 216px; color: var(--chalk); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; background: linear-gradient(var(--chalk), var(--chalk)) 75.5px 0 / 1px 100% no-repeat, repeating-linear-gradient(var(--chalk) 0 1px, transparent 0 71.8px) 67px 35.5px / 18px 100% no-repeat, repeating-linear-gradient(var(--chalk) 0 1px, transparent 0 23.933px) 71px 35.5px / 8px 100% no-repeat, var(--ink); } .ds-axis-label { position: absolute; right: 36px; transform: translateY(-50%); font-size: 19px; line-height: 1; white-space: nowrap; } .ds-axis-ring { position: absolute; left: 67px; box-sizing: border-box; width: 18px; height: 18px; border: 2px solid var(--chalk); border-radius: 50%; background: var(--ink); }"
+      "name": "Footer",
+      "kind": "nav",
+      "refersTo": "footer",
+      "description": "Full-bleed Event Horizon with a 1px Orbit Line top border and 64px padding. Link columns with weight 700 headings; links at 70% Starlight, full on hover, and the current page's link at full Starlight. The legal line sits in Moon Dust beneath a hairline.",
+      "html": "<footer class=\"ds-footer\"><nav class=\"ds-footer-cols\"><div><h2>Apps</h2><ul><li><a href=\"#\" aria-current=\"page\">Grade Expectations</a></li><li><a href=\"#\">Social Medium</a></li></ul></div><div><h2>Legal</h2><ul><li><a href=\"#\">Grade Expectations privacy</a></li><li><a href=\"#\">Social Medium privacy</a></li></ul></div></nav><p class=\"ds-footer-legal\">© 2026 Made of Stardust LLC · Not affiliated with PSA, BGS or CGC</p></footer>",
+      "css": ".ds-footer { padding: 64px 24px; border-top: 1px solid var(--color-orbit-line); background: var(--color-event-horizon); color: var(--color-starlight); font-family: var(--font-inter); font-weight: 460; font-size: 14px; line-height: 1.5; } .ds-footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; } .ds-footer-cols h2 { margin: 0; font-size: inherit; font-weight: 700; } .ds-footer-cols ul { display: grid; gap: 12px; margin: 12px 0 0; padding: 0; list-style: none; } .ds-footer-cols a { display: block; width: fit-content; color: color-mix(in srgb, var(--color-starlight) 70%, transparent); text-decoration: underline transparent; text-underline-offset: .2em; transition: color .2s ease, text-decoration-color .2s ease; } .ds-footer-cols a:hover { color: var(--color-starlight); text-decoration-color: currentColor; } .ds-footer-cols a[aria-current] { color: var(--color-starlight); } .ds-footer-cols a:focus-visible { outline: 2px solid var(--color-lilac-mist); outline-offset: 3px; } .ds-footer-legal { margin: 48px 0 0; padding-top: 24px; border-top: 1px solid var(--color-orbit-line); color: var(--color-moon-dust); }"
     },
     {
-      "name": "Policy Section",
+      "name": "Demo Readout",
       "kind": "custom",
-      "refersTo": "policy-text",
-      "description": "The band stretched to prose: opening rule with a ring on the spine, italic margin label that may balance onto two lines, upright reference prose at auto height, no divider. Open-ring list markers and underlined links. Tablet and portrait stack the label over the prose (tablet prose at most 32em). The ring is plotted on scroll; the text never waits.",
-      "html": "<section class=\"ds-policy\"><h2>Permissions</h2><div class=\"ds-policy-text\"><p>The app asks for access only when a feature needs it:</p><ul><li>Camera, to photograph a card.</li><li>Photo library, to choose a photo.</li></ul><p>Google describes this in its <a href=\"#\">privacy policy</a>.</p></div></section>",
-      "css": ".ds-policy { position: relative; display: grid; grid-template-columns: 318px auto; align-items: start; padding: 40px 24px 64px 70px; background: var(--ink); color: var(--chalk); border-top: 2px solid var(--chalk); font-family: 'Poltawski Nowy', Georgia, 'Times New Roman', serif; } .ds-policy::after { content: ''; position: absolute; left: -9px; top: -10px; box-sizing: border-box; width: 18px; height: 18px; border: 2px solid var(--chalk); border-radius: 50%; background: var(--ink); } .ds-policy h2 { margin: 0; max-width: 296px; font-size: 40px; font-style: italic; font-weight: 400; line-height: 1.15; text-wrap: balance; } .ds-policy-text { max-width: 700px; font-size: 22px; line-height: 1.5; } .ds-policy-text p { margin: 0; } .ds-policy-text p, .ds-policy-text li { text-wrap: pretty; } .ds-policy-text p + p, .ds-policy-text ul + p { margin-top: .6em; } .ds-policy-text ul { margin: .4em 0 0; padding: 0; list-style: none; } .ds-policy-text li { position: relative; padding-left: 1.5em; } .ds-policy-text li + li { margin-top: .2em; } .ds-policy-text li::before { content: ''; position: absolute; left: .36em; top: .68em; box-sizing: border-box; width: .34em; height: .34em; border: .065em solid var(--chalk); border-radius: 50%; } .ds-policy-text a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; } .ds-policy-text a:hover { text-decoration-thickness: 3px; } .ds-policy-text a:focus-visible { outline: 2px solid var(--control); outline-offset: 4px; }"
-    },
-    {
-      "name": "Reading Mark",
-      "kind": "custom",
-      "description": "Control-blue tick with an arrowhead crossing the axis spine; travels down the spine with scroll position on every page.",
-      "html": "<div class=\"ds-mark-stage\"><span class=\"ds-mark\"></span></div>",
-      "css": ".ds-mark-stage { position: relative; width: 96px; height: 96px; background: linear-gradient(var(--chalk), var(--chalk)) 75.5px 0 / 1px 100% no-repeat, var(--ink); } .ds-mark { position: absolute; left: 62px; top: 43px; width: 30px; height: 10px; background: var(--control); clip-path: polygon(0 3.75px, 19px 3.75px, 19px 0, 100% 5px, 19px 10px, 19px 6.25px, 0 6.25px); }"
-    },
-    {
-      "name": "Sky Star and Meteor",
-      "kind": "custom",
-      "description": "The living sky, on every page: four-point chalk stars that twinkle on their own periods, and a thin chalk streak over open sky. In the build sky.js places up to 28 stars clear of all lettering and sends one meteor every 7 to 16s; the loop on the streak here only stands in for that timing.",
-      "html": "<div class=\"ds-sky\" aria-hidden=\"true\"><i class=\"ds-sky-star\" style=\"left:22%;top:34%;--s:18px;--o:.95;--t:3.4s;--d:-1.2s\"></i><i class=\"ds-sky-star\" style=\"left:58%;top:68%;--s:12px;--o:.8;--t:5.6s;--d:-3s\"></i><i class=\"ds-sky-star\" style=\"left:80%;top:24%;--s:15px;--o:.9;--t:2.6s;--d:-.4s\"></i><i class=\"ds-meteor\"></i></div>",
-      "css": ".ds-sky { position: relative; height: 160px; overflow: hidden; background: var(--ink); } .ds-sky-star { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); background: color-mix(in srgb, var(--chalk) calc(var(--o) * 100%), transparent); clip-path: polygon(50% 0, 56% 44%, 100% 50%, 56% 56%, 50% 100%, 44% 56%, 0 50%, 44% 44%); opacity: .6; } .ds-meteor { position: absolute; left: 30%; top: 30px; width: 180px; height: 2px; margin-top: -1px; border-radius: 1px; background: linear-gradient(to right, transparent, color-mix(in srgb, var(--chalk) 80%, transparent) 75%, var(--chalk)); transform-origin: 100% 50%; opacity: 0; } @media (prefers-reduced-motion: no-preference) { .ds-sky-star { animation: ds-twinkle var(--t) ease-in-out var(--d) infinite alternate; } .ds-meteor { animation: ds-meteor 9s cubic-bezier(.3, .6, .5, 1) 2.5s infinite; } } @keyframes ds-twinkle { from { opacity: .06; scale: .4; } to { opacity: 1; scale: 1; } } @keyframes ds-meteor { 0% { transform: translate(0, 0) rotate(26deg) scaleX(.15); opacity: 0; } 1.6% { opacity: 1; } 4.8% { opacity: .85; } 8%, 100% { transform: translate(178px, 87px) rotate(26deg) scaleX(1); opacity: 0; } }"
+      "refersTo": "demo-card",
+      "description": "Inside the card-measuring demo only. A centering ratio in its verdict color (gold at 50/50, as shown) with the instrument bloom, weight 600 and 700 while its guide is held, tabular figures, on the demo's darker glass. The value sits in a fixed-width box so the label holds still.",
+      "html": "<div class=\"ds-demo\"><p class=\"ds-readout\">T/B <output>50/50</output></p></div>",
+      "css": ".ds-demo { width: fit-content; padding: 16px; border: 1px solid var(--glass-line); border-radius: var(--radius-cards); background: color-mix(in srgb, var(--color-deep-space) 72%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); } .ds-readout { margin: 0; color: #ffe81f; text-shadow: 0 0 6px color-mix(in srgb, currentColor 55%, transparent), 0 0 16px color-mix(in srgb, currentColor 25%, transparent); font-family: var(--font-inter); font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 40px; white-space: nowrap; transition: font-weight .12s ease-out; } .ds-readout:hover { font-weight: 700; } .ds-readout output { display: inline-block; width: 3em; text-align: start; }"
     }
   ],
   "narrative": {
-    "northStar": "The Printed Star-Chart Plate",
-    "overview": "The whole site is a single plate from a star atlas, printed white on black: a black stage carrying a tiled field of stars and print mottle, chalk-white engraving and lettering, and a coordinate system that runs the full height of the sheet. A trading card sits on the plate and is measured the way a star is plotted, with lit blue guides and ratio readouts that take the colour of their verdict. The colours are those of the studio's iOS app, so the page and the app read as one instrument. The measurement is demonstrated on the page; nothing is explained with feature cards or a phone mockup.\n\nEvery size and position on the desktop plate is a multiple of one comp-pixel unit, so the plate scales as a print does: proportions never reflow, they enlarge. The plate is set three times, on three artboards. From 1060px it is the 1536-unit landscape plate. From 561 to 1059px it is re-set on a 640-unit tablet artboard: one column up to 640px, and from 641px a two-column hero with the figure on the left and the lettering on the right. At 560px and below it is a 390-unit portrait sheet with text in a flowing column. On the two smaller plates the measurement figure keeps its own coordinates and is scaled as one object.\n\nThe plate develops, the instrument takes its reading, and afterwards the sky stays quietly alive and answers the visitor. This grammar replaced \"the plate moves once\" at the owner's request: \"it doesnt really feel polished. the website feels static. Make it more animated, responsive.\" On the homepage, once per load and in about two and a half seconds, the chart rings spread and glow from the card, the card develops, the app title is ruled in from the left, the byline, description, status and button fade in one after another, the plates come out like stars at dusk and the horizon is drawn; then the four guides sweep in over the card like calipers and draw back onto its printed border while the readouts recompute, and one band of light sweeps the card's face. After that, motion is either ambient or an answer. Ambient: the rings turn once in 150 seconds, small chalk stars twinkle on every page, a meteor crosses open sky every 7 to 16 seconds, the coming-soon ring ripples, the clouds drift, and a control-blue ring ripples off the guide knobs until the first touch. Answer: under a mouse or trackpad the plates shift at their own depths and the card tilts under a point of light; under touch the card tips back as it scrolls away and the light sweeps it again when it returns; on scroll each band is ruled, plotted and revealed, finishing before the band is fully in view. Reference pages share the sky, the pointer depth and the plotted section rings, and their text is never delayed. It is all plain CSS and script with no libraries and no canvas: transform, translate, scale, opacity and clip-path, plus three registered custom properties. Scroll-linked effects use CSS scroll timelines and are simply absent where unsupported. Under reduced motion none of it runs: the page is whole at every scroll position, the stars are still points, and only colour, weight and thickness feedback, the reading mark and the page cross-fade remain.",
-    "keyCharacteristics": [
-      "One stage colour, one line colour, and one colour family for each working role: instrument, controls, verdict. No tints, no gradients, no surfaces.",
-      "One typeface for everything, upright for names and controls, italic for the running voice.",
-      "Geometry in comp units on three artboards: a 1536-unit landscape plate, a 640-unit tablet plate (561 to 1059px) and a 390-unit portrait plate (560px and below).",
-      "Hairline rules, ticks and degree labels are the layout's structure, not decoration laid over it.",
-      "Flat. Depth comes from engraved rasters and line weight, never from shadow. The instrument and the lit button glow; that is light, not lift.",
-      "State is carried by plotted marks, not by badges or pills.",
-      "One authored entrance, on the homepage. After it the sky is faintly alive and the instrument answers the hand; nothing loud keeps running."
-    ],
-    "rules": [
-      {
-        "name": "The One Family Per Role Rule",
-        "body": "Colour says what a thing is for. Black is the stage and chalk is every letter and line. Kenobi blue is the instrument, with Sith red for its crop marks. Jedi blue is what the visitor operates or where the visitor is: the button, focus, selection, the reading mark, the knobs' invitation. The verdict ladder is what the measurement found. No family does another's job, and none of them is ever used for a heading, a rule, body text or an ornament.",
-        "section": "colors"
-      },
-      {
-        "name": "The Verdict Rule",
-        "body": "Verdict colours appear only on the figure's readouts. Each ratio's colour is computed from the digits beside it, and the grades line takes the colour of the worse of the two ratios, so the colour can never disagree with the numbers. Crawl gold appears only at 50/50; on the grades line, only when both ratios read 50/50. The digits remain the signal; colour never stands alone.",
-        "section": "colors"
-      },
-      {
-        "name": "The App's Anchors Rule",
-        "body": "No colour is mixed for the site. Every hue is one of the app's canon anchors; lime, which has no anchor, is the app's own verdict step between Luke green and Temple yellow. Hierarchy within chalk is made with size, weight of line and opacity on background line work; text is always full-strength chalk.",
-        "section": "colors"
-      },
-      {
-        "name": "The Two Voices Rule",
-        "body": "Upright is for names, credits and things you operate: the app name and its byline, navigation, the button, scale figures, the colophon. Italic is for everything the plate says: the wordmark, descriptions, status, captions, readouts and band headings. Do not mix the two inside one role. **Policy page extension:** long reference prose is set upright, because the calligraphic italic reads poorly at length; it is the one running text that is not italic. Its margin labels and date line stay italic, and its title is upright, as a name.",
-        "section": "typography"
-      },
-      {
-        "name": "The One Face Rule",
-        "body": "There is no second typeface, no sans, no mono. Figures and symbols (°, −, /) are set in the same serif.",
-        "section": "typography"
-      },
-      {
-        "name": "The Plate Scales Rule",
-        "body": "On the landscape plate nothing reflows; it enlarges. New landscape elements are placed in comp units against the 1536 artboard, not with rem, percentages or a column grid.",
-        "section": "layout"
-      },
-      {
-        "name": "The Rule Meets Spine Rule",
-        "body": "Every horizontal section rule starts at the axis spine and runs to the right edge. A ring marks the junction.",
-        "section": "layout"
-      },
-      {
-        "name": "The Held-Back Stars Rule",
-        "body": "On the portrait and tablet plates (1059px and below), where text flows over the texture, stars are held back under lettering the way a printed chart clears its ground under a label. A feathered wash of the printed ground sits behind the app name, description, status line, band text and colophon line (`ground` at 0.72, blurred 14px, bleeding 4px above and below and 12px to the sides). It is the ground thickening, never a visible panel: no edge, no tint, no lighter or darker shade than the printed ground itself. The portrait and tablet sheets and every reference sheet are each one isolated layer, so each wash sits above the texture and below all lettering, rules, ticks and rings, and never dims the heading above it. The landscape homepage carries no wash. **Policy page extension:** reference prose flows over the texture at every width, so its lead and section text are washed at every width with their own recipe: `ground` at 0.66, blurred 18px, bleeding 8px above and below and 20px to the sides. At 1059px and below the same wash also sits behind the title, date line and margin labels, with the side bleed at 12px.",
-        "section": "elevation"
-      }
-    ],
+    "northStar": "Deep-space editorial",
+    "overview": "The site pairs editorial layout with software UI. A near-black blue canvas holds quiet text, hairline borders and generous spacing. The hero carries the atmosphere: nebula glows over a star texture, with a few live stars twinkling and the occasional meteor. Product cards float over it as glass.\n\nHeadlines are set at weight 460, large and tightly tracked. Color is rationed. One lilac fill marks an action, one violet marks a link, and everything else is starlight or moon dust on the canvas. Depth comes from layering and backdrop blur, never from drop shadows.\n\nThe system was adopted on 2026-12-29, when the owner replaced the earlier printed star-chart design with a Superhuman-style reference re-coloured to a deep-space violet palette, set in Inter, with CSS nebula over the star texture. The live sky and the card-measuring demo were carried over; everything else from the earlier design is retired.\n\n`PRODUCT.md` is the source of truth for copy and claims. This file covers appearance only. The implementation is `assets/site.css`.",
+    "keyCharacteristics": [],
+    "rules": [],
     "dos": [
-      "Do place landscape elements in comp units (`calc(N * var(--u))`) against the 1536 artboard, tablet elements against the 640 artboard and portrait elements against the 390 artboard.",
-      "Do keep the ground black edge to edge, with the star-and-mottle texture tiled at 512u (320u on tablet, 390u on portrait).",
-      "Do set everything in Poltawski Nowy: upright for names and controls, italic for the plate's voice, upright again for long reference prose on a policy page.",
-      "Do keep each colour family to its role: guide blue and mark red on the instrument; control blue on the button, focus, selection and the reading mark; verdict colours on the readouts.",
-      "Do keep the saber glow to the guides, their knobs, the readouts and the lit button, static and in the element's own colour.",
-      "Do start every section rule at the axis spine and mark the junction with a ring.",
-      "Do carry state with a plotted mark beside plain text.",
-      "Do keep portrait text at 16px or above and touch targets at 44px or above; on the tablet plate hold body text and navigation at 19px, the status line and button label at 20px, the app title at 40px and reference prose at 17px.",
-      "Do hold stars back under portrait and tablet text, and under policy prose at every width, with the feathered wash of the printed ground, kept edgeless so it never reads as a box.",
-      "Do label authored demonstration imagery as a sample in visible text.",
-      "Do keep one authored entrance, on the homepage only, once per load. Its steps are 0.5 to 0.8s on `cubic-bezier(.16, 1, .3, 1)`, staggered 70 to 90ms within a group, with the lettering in by about 0.9s; the reading and one glint sweep close it. Every entrance animation fills backwards only, so the page is whole without it.",
-      "Do keep ambient motion faint, slow and chalk: rings at 150s a turn, stars at 2.5 to 7s a swell, clouds at 30s each way, the status ripple every 3s, a meteor every 7 to 16s. The one coloured loop is the control-blue knob invitation, and it ends at the first press or focus.",
-      "Do choose tilt or tip by input, never by width: `(hover: hover) and (pointer: fine)` tilts the figure and gives it the pointer light; every other input tips it on scroll and gets the timed glint sweeps.",
-      "Do keep the figure flat whenever a guide is hovered, focused or dragged: 0.12s to settle for hover and focus, at once for a drag, so measuring tracks the hand 1:1.",
-      "Do finish a band's reveal inside its entry, so the band is complete by the time it is fully in view, and show whole anything already in view at load.",
-      "Do keep feedback short: 0.1 to 0.25s (0.5s for the star's turn), ease-out or `cubic-bezier(.16, 1, .3, 1)`; guide glides are 260ms, pointer depth eases over 0.6s and the tilt over 0.5s.",
-      "Do move only transform, translate, scale, opacity and clip-path, plus the registered custom properties behind the button wipe, the glint and the reading mark. No libraries, no canvas; write pointer depth at most every 100ms, on the moving layers only.",
-      "Do gate every entrance, loop, meteor, depth shift, tilt, tip, glint, ripple and scroll-linked reveal on `prefers-reduced-motion: no-preference`, in the stylesheet and in both scripts. Under reduced motion keep colour, weight and thickness feedback, the reading mark and the page cross-fade, show the stars as still points at 0.6 opacity, and keep every band whole at every scroll position.",
-      "Do make every new piece print: a new decoration is hidden in the print block, a new reveal or tilt prints at rest, and anything painted as a background relies on the exact colour adjustment already set."
+      "Use weight 460 for every headline at 28px and above.",
+      "Set body text in Starlight `#ecebf5` on Deep Space `#0a0b14`.",
+      "Use Lilac Mist `#d4c7ff` as the single button fill.",
+      "Reserve Nebula Violet `#a995ff` for links.",
+      "Float product UI on glass at 16px radius and let the sky provide depth.",
+      "Keep tracking tight on headings and at zero on body text.",
+      "Underline links in running text at rest, at half strength, and bring the underline to full on hover.",
+      "Hold running text to the prose measure, 36em of 16px text, including a lead above a prose column and a card of text in a section stack.",
+      "Mark the current page's footer link with `aria-current`.",
+      "Respect reduced motion: stars hold still at 60% opacity, meteors stop, the page cross-fade and the press scale are off, and what remains is color feedback."
     ],
     "donts": [
-      "Don't introduce a colour from outside the app's palette, a tint of the ground, or a gradient fill.",
-      "Don't put content in cards, panels or filled surfaces; the plate has no boxes other than the one outlined button.",
-      "Don't use shadows or blur for depth. The saber glow is light on the instrument and the lit button, never lift, and the only blur filter in the build feathers the ground wash under portrait text and policy prose; it lifts nothing.",
-      "Don't add a second typeface.",
-      "Don't use an instrument, control or verdict colour for headings, rules, body text or ornament; those are chalk.",
-      "Don't show a verdict colour without its digits, and don't use crawl gold for anything but a 50/50 readout.",
-      "Don't add a second focal moment, or an ambient loop that is brighter, faster or more coloured than the stars. Ambient motion never moves the layout and never runs under reduced motion.",
-      "Don't let a meteor cross running text, the masthead, the figure or the button, or fly below the chart (below the head on a reference page), and don't let a sky star sit on a word, the instrument or a constellation.",
-      "Don't loop, drift or shift lettering. Text moves only twice, both on the homepage: in the entrance and in a band's reveal. It never takes pointer depth, and nothing may leave it part-shown at rest.",
-      "Don't link the card's light to scroll, or let anything scroll-linked park a highlight on the card. The band rests off the face and moves only in its timed 700ms sweep, never while a guide is held.",
-      "Don't shift a plate that sits flush on a rule, the sheet edge or the copy: the planet limb never takes pointer depth, the clouds take none at 640px and below, and the galaxy none at 560px and below.",
-      "Don't animate the masthead or its rule, and don't put load choreography on reference pages or delay their text: they get the ambient sky, pointer depth on their plate, the plotted section rings, the reading mark, the page cross-fade and link feedback only.",
-      "Don't reflow the landscape plate into columns at intermediate widths; it scales down to 1060px. Below that the plate is re-set on the 640-unit tablet artboard, and at 560px and below on the 390-unit portrait one. Don't magnify the phone layout to fill a tablet.",
-      "Don't print the night: no black ground, texture, sky, plates, glow or verdict colour on paper, and no content that exists only in a hidden layer."
+      "Do not set headlines at weight 700.",
+      "Do not add drop shadows to cards. The bloom on the demo's guides and readouts is the instrument's light and stays inside the demo.",
+      "Do not add another accent color. Instrument colors stay inside the demo.",
+      "Do not center running text longer than a short lead. Left-align descriptions.",
+      "Do not use pure `#000000` for a surface or `#ffffff` for text. White appears only as the 12% Glass line.",
+      "Do not use Nebula Indigo `#1a1442` for cards or components.",
+      "Do not put glows behind long text or on cards.",
+      "Do not invent customers, ratings, prices or dates to fill a section."
     ]
   }
 }
